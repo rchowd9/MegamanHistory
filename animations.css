@@ -8,3 +8,7 @@
     transform: scale(1) translateY(0);
   }
 }
+
+.modal:not(.hidden) .modal-content {
+  animation: modalPopIn 0.2s ease-out;
+}
