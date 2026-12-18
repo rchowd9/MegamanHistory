@@ -318,3 +318,22 @@ era-card:hover {
   padding-left: 1.3rem;
   margin-bottom: 1.25rem;
 }
+
+.modal-details li {
+  margin-bottom: 0.45rem;
+}
+
+.modal-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.modal-tag {
+  font-family: var(--font-pixel);
+  font-size: 0.6rem;
+  padding: 0.4rem 0.6rem;
+  background: #07122b;
+  border: 1px solid var(--border-blue);
+  color: var(--text-muted);
+}
