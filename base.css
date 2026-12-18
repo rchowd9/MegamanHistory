@@ -62,3 +62,7 @@ body {
   color: var(--text-muted);
   font-size: 1.15rem;
 }
+
+.hidden {
+  display: none !important;
+}
