@@ -69,3 +69,26 @@
   display: flex;
   gap: 0.6rem;
 }
+
+.hud-btn,
+.action-btn {
+  font-family: var(--font-pixel);
+  font-size: 0.65rem;
+  padding: 0.6rem 0.85rem;
+  background: #102a63;
+  color: var(--text-main);
+  border: 2px solid var(--border-cyan);
+  cursor: pointer;
+  box-shadow: 0 3px 0 #05122e;
+  transition: transform 0.1s ease, background 0.15s ease;
+}
+
+.hud-btn:hover,
+.action-btn:hover {
+  background: var(--border-blue);
+}
+
+.hud-btn:active,
+.action-btn:active {
+  transform: translateY(2px);
+}
