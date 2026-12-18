@@ -7,7 +7,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
 </head>
 <body>
   <div id="crt-overlay" class="crt-overlay"></div>
@@ -41,11 +43,9 @@
       </p>
     </section>
 
-    section class="stage-select-section" aria-label="Era Stage Select">
+    <section class="stage-select-section" aria-label="Era Stage Select">
       <h2 class="section-heading">STAGE SELECT</h2>
-      <div class="era-grid" id="era-grid">
-        <!-- Populated by script.js -->
-      </div>
+      <div class="era-grid" id="era-grid"></div>
     </section>
 
     <section class="quiz-section" aria-label="Mega Man Trivia Quiz">
@@ -64,7 +64,7 @@
   </main>
 
   <footer class="site-footer">
-    <p>READY! &bull; Built with HTML, CSS &amp; Vanilla JavaScript</p>
+    <p>READY! &bull; Modular HTML, CSS &amp; ES6 JavaScript</p>
   </footer>
 
   <div id="era-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
@@ -87,6 +87,6 @@
     </div>
   </div>
 
-  <script src="script.js"></script>
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>
