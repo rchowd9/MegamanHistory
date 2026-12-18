@@ -130,3 +130,42 @@
   font-family: inherit;
   transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
 }
+
+era-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-yellow);
+  box-shadow: 0 0 18px rgba(255, 214, 0, 0.35);
+}
+
+.era-card.explored::after {
+  content: "CLEARED";
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-family: var(--font-pixel);
+  font-size: 0.55rem;
+  padding: 0.25rem 0.45rem;
+  background: #00c853;
+  color: #021208;
+}
+
+.era-icon {
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #07122b;
+  border: 2px solid var(--border-blue);
+  color: var(--border-cyan);
+  margin-bottom: 0.85rem;
+}
+
+.era-card h3 {
+  font-family: var(--font-pixel);
+  font-size: 0.85rem;
+  color: var(--accent-yellow);
+  margin-bottom: 0.35rem;
+}
