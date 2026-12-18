@@ -1,0 +1,39 @@
+.hud-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.2rem 1.5rem;
+  background: linear-gradient(180deg, #0a204f 0%, #060e24 100%);
+  border-bottom: 4px solid var(--border-cyan);
+  box-shadow: 0 4px 20px rgba(0, 229, 255, 0.2);
+}
+
+.hud-center {
+  text-align: center;
+  flex: 1;
+  min-width: 240px;
+}
+
+.site-title {
+  font-family: var(--font-pixel);
+  font-size: clamp(1.3rem, 3vw, 2.2rem);
+  color: var(--border-cyan);
+  text-shadow: 3px 3px 0 #1e40af, 0 0 12px rgba(0, 229, 255, 0.6);
+  letter-spacing: 2px;
+}
+
+.site-subtitle {
+  font-family: var(--font-pixel);
+  font-size: 0.65rem;
+  color: var(--accent-yellow);
+  margin-top: 0.45rem;
+  letter-spacing: 1px;
+}
+
+.energy-bar-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
