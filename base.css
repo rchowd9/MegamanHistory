@@ -1,0 +1,18 @@
+:root {
+  --bg-dark: #060b1a;
+  --panel-bg: #0c1733;
+  --border-cyan: #00e5ff;
+  --border-blue: #1e64ff;
+  --accent-yellow: #ffd600;
+  --accent-red: #ff3b5c;
+  --text-main: #f4f7ff;
+  --text-muted: #9eb4e0;
+  --font-pixel: "Press Start 2P", monospace;
+  --font-retro: "VT323", monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
