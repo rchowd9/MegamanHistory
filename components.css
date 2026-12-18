@@ -37,3 +37,18 @@
   align-items: center;
   gap: 0.6rem;
 }
+
+.hud-label,
+.hud-count {
+  font-family: var(--font-pixel);
+  font-size: 0.7rem;
+  color: var(--accent-yellow);
+}
+
+.energy-bar {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  background: #02050d;
+  border: 2px solid var(--border-cyan);
+}
