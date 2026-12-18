@@ -52,3 +52,20 @@
   background: #02050d;
   border: 2px solid var(--border-cyan);
 }
+
+.energy-pip {
+  width: 12px;
+  height: 20px;
+  background: #1b2848;
+  transition: background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.energy-pip.filled {
+  background: var(--accent-yellow);
+  box-shadow: 0 0 8px var(--accent-yellow);
+}
+
+.hud-right {
+  display: flex;
+  gap: 0.6rem;
+}
