@@ -329,6 +329,12 @@ era-card:hover {
   padding-top: 1rem;
 }
 
+.game-archive-intro {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  margin-bottom: 0.75rem;
+}
+
 .game-summary {
   border-left: 3px solid var(--border-blue);
   padding: 0.65rem 0.75rem;

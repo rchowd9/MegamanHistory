@@ -60,6 +60,15 @@ function openEraModal(era) {
   const games = document.getElementById("modal-games");
   games.innerHTML = "";
   const eraGames = era.games || [];
+  const archiveSection = document.querySelector(".game-summary-section");
+  const existingIntro = archiveSection.querySelector(".game-archive-intro");
+  if (existingIntro) existingIntro.remove();
+  if (eraGames.length) {
+    const intro = document.createElement("p");
+    intro.className = "game-archive-intro";
+    intro.textContent = `${era.title} archive: ${eraGames.length} ${eraGames.length === 1 ? "featured game" : "featured games"}, from ${eraGames[0].year}${eraGames.length > 1 ? ` through ${eraGames[eraGames.length - 1].year}` : ""}.`;
+    archiveSection.insertBefore(intro, games);
+  }
   eraGames.forEach((game) => {
     const article = document.createElement("article");
     article.className = "game-summary";
