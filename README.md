@@ -1,1 +1,112 @@
-# MegamanHistory
+# Mega Man: Chronicles of the Blue Bomber
+
+An interactive, retro-styled timeline of the Mega Man series. Explore six major eras, view their key milestones, track your archive progress, and test your knowledge with a five-question trivia quiz.
+
+## Features
+
+- Stage-select grid covering the Classic, X, Legends, Battle Network, Zero, and Star Force series
+- Era detail modals with summaries, release periods, protagonists, and key milestones
+- Archive progress counter that marks each explored era as cleared
+- Five-question Mega Man trivia quiz with scoring and results
+- Optional CRT scanline effect and synthesized 8-bit-style sound effects
+- Responsive layout and keyboard support for closing era dialogs
+
+## Run Locally
+
+This project uses browser ES modules, so it should be served over HTTP rather than opened directly from `index.html`.
+
+### Option 1: VS Code Live Server
+
+1. Open the `MegamanHistory` folder in VS Code.
+2. Install a Live Server extension if it is not already available.
+3. Open `index.html`.
+4. Use **Open with Live Server**.
+
+### Option 2: Python
+
+From the `MegamanHistory` directory:
+
+```powershell
+python -m http.server 8000
+```
+
+Then visit `http://localhost:8000`.
+
+### Option 3: Node.js
+
+If `npx` is available:
+
+```powershell
+npx serve .
+```
+
+Then open the local address shown in the terminal.
+
+## Usage
+
+- Select a stage card to open its archive entry.
+- Close a dialog with its close button, by clicking outside the panel, or by pressing `Escape`.
+- Use the **CRT** button to toggle the scanline overlay.
+- Use the **SFX** button to enable or disable generated sound effects.
+- Complete all five quiz questions to see your final score.
+
+## Project Structure
+
+```text
+MegamanHistory/
+├── index.html
+├── css/
+│   ├── base.css
+│   ├── components.css
+│   └── animations.css
+└── js/
+    ├── main.js
+    ├── data.js
+    ├── ui.js
+    ├── quiz.js
+    └── audio.js
+```
+
+- `index.html` contains the page structure and loads the JavaScript entry point.
+- `css/base.css` defines global styles and variables.
+- `css/components.css` styles the HUD, era grid, modal, and quiz.
+- `css/animations.css` contains reusable visual animations.
+- `js/data.js` stores the era and quiz content.
+- `js/ui.js` renders era cards and archive modals.
+- `js/quiz.js` manages quiz state and scoring.
+- `js/audio.js` provides optional Web Audio sound effects.
+
+## Customization
+
+Era entries and trivia questions are defined in `js/data.js`.
+
+To add an era, append an object to `ERAS` with the following fields:
+
+```js
+{
+  id: "unique-id",
+  code: "SHORTCODE",
+  title: "Series Name",
+  years: "YYYY – YYYY",
+  shortDesc: "Brief card description.",
+  summary: "Expanded era summary.",
+  highlights: ["First milestone", "Second milestone"],
+  protagonist: "HERO: Character name",
+  system: "ORIGIN: Platform"
+}
+```
+
+The page theme colors, fonts, and shared visual variables are configured near the top of `css/base.css`.
+
+## Browser Notes
+
+- A modern browser with JavaScript modules and the Web Audio API is recommended.
+- Google Fonts are loaded remotely. The layout remains usable if those fonts are unavailable.
+- Sound starts only after a browser-supported user interaction.
+
+## Technologies
+
+- HTML5
+- CSS3
+- Vanilla JavaScript ES modules
+- Web Audio API
