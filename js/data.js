@@ -137,6 +137,11 @@ export const ERAS = [
       "Focused on themes of friendship and overcoming isolation through the BrotherBand system.",
       "Ran across three mainline entries on the Nintendo DS."
     ],
+    games: [
+      { title: "Mega Man Star Force", year: "2006", summary: "Geo Stelar formed a Wave Change with Omega-Xis to repel the FM-ians." },
+      { title: "Mega Man Star Force 2", year: "2007", summary: "Introduced tribe transformations and a new conflict involving ancient Murian powers." },
+      { title: "Mega Man Star Force 3", year: "2008", summary: "Added Noise Changes and explored the threat of Meteor G and Dealer." }
+    ],
     protagonist: "HERO: GEO STELAR",
     system: "ORIGIN: NINTENDO DS"
   },
@@ -154,6 +159,9 @@ export const ERAS = [
       "The interconnected maps and upgradable forms evolved the exploration of the Zero formula.",
       "ZX established a bridge between the Zero timeline and its direct sequel.",
       "The series expanded the conflict between humans, Reploids, and the mysterious Mavericks."
+    ],
+    games: [
+      { title: "Mega Man ZX", year: "2006", summary: "Vent or Aile inherited Model X and Model Z to stop Serpent and recover the stolen Biometals." }
     ],
     protagonist: "HERO: VENT & AILE",
     system: "ORIGIN: NINTENDO DS"
@@ -173,6 +181,9 @@ export const ERAS = [
       "Prometheus and Pandora deepened the mystery surrounding Serpent and the Game of Destiny.",
       "The game concluded the ZX story arc with multiple possible outcomes."
     ],
+    games: [
+      { title: "Mega Man ZX Advent", year: "2007", summary: "Grey or Ashe awakened as a Hunter with Model A, gaining the ability to transform into defeated Pseudoroids." }
+    ],
     protagonist: "HERO: GREY & ASHE",
     system: "ORIGIN: NINTENDO DS"
   },
@@ -189,6 +200,13 @@ export const ERAS = [
       "Four main World titles reworked NES stages and introduced portable-only boss selections.",
       "Mega Man IV and V experimented with Mega Man's Black Hole Bomb and the Mega Maniax.",
       "The games provided an early example of a console platformer adapted specifically for handheld play."
+    ],
+    games: [
+      { title: "Mega Man: Dr. Wily's Revenge", year: "1991", summary: "Combined stages from earlier Classic games with new battles against Dr. Wily." },
+      { title: "Mega Man II", year: "1991", summary: "Built an original Game Boy campaign around eight handheld-exclusive Robot Masters." },
+      { title: "Mega Man III", year: "1992", summary: "Mixed original content with familiar bosses and introduced Rush abilities to portable play." },
+      { title: "Mega Man IV", year: "1993", summary: "Added the Charge Shot and a new set of bosses to the Game Boy series." },
+      { title: "Mega Man V", year: "1994", summary: "Sent Mega Man against alien Stardroids and introduced Mega Arms instead of conventional Robot Master weapons." }
     ],
     protagonist: "HERO: MEGA MAN (ROCK)",
     system: "ORIGIN: GAME BOY"

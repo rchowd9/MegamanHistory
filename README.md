@@ -92,6 +92,13 @@ To add an era, append an object to `ERAS` with the following fields:
   shortDesc: "Brief card description.",
   summary: "Expanded era summary.",
   highlights: ["First milestone", "Second milestone"],
+  games: [
+    {
+      title: "Game title",
+      year: "Release year",
+      summary: "Short summary of the game's story or major features."
+    }
+  ],
   protagonist: "HERO: Character name",
   system: "ORIGIN: Platform"
 }
