@@ -96,6 +96,60 @@ export const ERAS = [
     ],
     protagonist: "HERO: GEO STELAR",
     system: "ORIGIN: NINTENDO DS"
+  },
+  {
+    id: "zx",
+    code: "MMZX",
+    title: "Mega Man ZX",
+    years: "2006 – 2007",
+    shortDesc: "A post-heroic GBA/DS action series built around transforming Mega Men.",
+    summary:
+      "Set centuries after the Zero series, ZX follows Vent and Aile, couriers who inherit the power of the Biometals and become partners to the legendary heroes Model X and Model Z.",
+    highlights: [
+      "Mega Man ZX (2006) introduced the ability to transform through living Biometal data.",
+      "Vent and Aile offered a dual-protagonist structure with branching routes.",
+      "The interconnected maps and upgradable forms evolved the exploration of the Zero formula.",
+      "ZX established a bridge between the Zero timeline and its direct sequel.",
+      "The series expanded the conflict between humans, Reploids, and the mysterious Mavericks."
+    ],
+    protagonist: "HERO: VENT & AILE",
+    system: "ORIGIN: NINTENDO DS"
+  },
+  {
+    id: "zx-advent",
+    code: "MMZA",
+    title: "Mega Man ZX Advent",
+    years: "2007",
+    shortDesc: "A darker ZX sequel centered on Hunters, rival Mega Men, and choices.",
+    summary:
+      "ZX Advent follows Grey or Ashe as a young Hunter awakened to the power of Model A, a Biometal that can copy and transform into defeated Mega Men.",
+    highlights: [
+      "Grey and Ashe became the two selectable protagonists.",
+      "Model A introduced an experimental ability to mimic other Mega Men.",
+      "Rival Pseudoroids transformed the boss structure and later became playable forms.",
+      "Prometheus and Pandora deepened the mystery surrounding Serpent and the Game of Destiny.",
+      "The game concluded the ZX story arc with multiple possible outcomes."
+    ],
+    protagonist: "HERO: GREY & ASHE",
+    system: "ORIGIN: NINTENDO DS"
+  },
+  {
+    id: "world",
+    code: "MMW",
+    title: "Mega Man World",
+    years: "1991 – 1995",
+    shortDesc: "Compact Game Boy adventures that adapted Classic Series action for handhelds.",
+    summary:
+      "The Mega Man World series brought original portable campaigns to Nintendo's handheld, combining remixed Robot Masters with bosses and scenarios unique to the Game Boy.",
+    highlights: [
+      "Mega Man: Dr. Wily's Revenge (1991) was the first portable Mega Man adventure.",
+      "Four main World titles reworked NES stages and introduced portable-only boss selections.",
+      "Mega Man IV and V experimented with Mega Man's Black Hole Bomb and the Mega Maniax.",
+      "The games provided an early example of a console platformer adapted specifically for handheld play."
+    ],
+    protagonist: "HERO: MEGA MAN (ROCK)",
+    system: "ORIGIN: GAME BOY"
+  }
   }
 ];
 export const QUIZ = [
@@ -128,5 +182,71 @@ export const QUIZ = [
     options: ["The Wily Crew", "The Sigma Unit", "The Bonne Family", "The Maverick Hunters"],
     answer: 2,
     note: "Tron Bonne, Teisel, Bon, and the Servbots lead the Bonne family."
+  },
+  {
+    q: "What is Zero's signature close-range weapon?",
+    options: ["Mega Buster", "Z-Saber", "Rush Coil", "Battle Chip"],
+    answer: 1,
+    note: "Zero's Z-Saber became his defining weapon in the X and Zero series."
+  },
+  {
+    q: "Who is Mega Man Volnutt's recurring air-pirate rival?",
+    options: ["Tron Bonne", "Alia", "Ciel", "Harpuia"],
+    answer: 0,
+    note: "Tron Bonne leads the pirate family in their pursuit of Refractors."
+  },
+  {
+    q: "What is Lan Hikari's NetNavi called?",
+    options: ["Zero.EXE", "MegaMan.EXE", "Geo.EXE", "Star.EXE"],
+    answer: 1,
+    note: "Lan and MegaMan.EXE are the central duo of Battle Network."
+  },
+  {
+    q: "Which movement ability debuted in the first Mega Man X game?",
+    options: ["Swimming", "Flying", "Wall-kicking and dashing", "Teleportation"],
+    answer: 2,
+    note: "Dashing and wall-kicking gave X greater mobility than the Classic series."
+  },
+  {
+    q: "Who is the primary antagonist of the Classic Mega Man series?",
+    options: ["Sigma", "Dr. Wily", "Dr. Weil", "Serpent"],
+    answer: 1,
+    note: "Dr. Wily is the recurring mad scientist behind many Classic-series conflicts."
+  },
+  {
+    q: "What are the digital cards used in Battle Network battles called?",
+    options: ["Power Cells", "Battle Chips", "Cyber-Elves", "Refractors"],
+    answer: 1,
+    note: "Lan uses Battle Chips to customize MegaMan.EXE's attacks."
+  },
+  {
+    q: "What alien merges with Geo Stelar to become Mega Man in Star Force?",
+    options: ["MegaMan.EXE", "Omega-Xis", "Model A", "X"],
+    answer: 1,
+    note: "Geo Stelar combines with Omega-Xis to access the Wave World."
+  },
+  {
+    q: "Which game introduced Mega Man X's armor upgrade capsules?",
+    options: ["Mega Man X", "Mega Man X2", "Mega Man X4", "Mega Man X8"],
+    answer: 0,
+    note: "Dr. Light's hidden capsules gave X permanent armor enhancements."
+  },
+  {
+    q: "What are the names of the two selectable ZX heroes?",
+    options: ["X and Zero", "Lan and Geo", "Vent and Aile", "Grey and Ashe"],
+    answer: 2,
+    note: "Vent and Aile are the protagonists of the first Mega Man ZX."
+  },
+  {
+    q: "Which weapon system is associated with Mega Man 11?",
+    options: ["Double Gear", "Rush Adapt", "Cyber-Elf", "Black Hole Bomb"],
+    answer: 0,
+    note: "Mega Man 11 introduced Speed Gear and Power Gear as the Double Gear system."
+  },
+  {
+    q: "What type of beings does Mega Man X defend humanity from in the Maverick Wars?",
+    options: ["Biometals", "Reploids", "NetNavis", "Carbons"],
+    answer: 1,
+    note: "Reploids are advanced robots that can become Mavericks."
   }
 ];
