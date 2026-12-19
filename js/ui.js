@@ -1,0 +1,58 @@
+import { ERAS } from "./data.js";
+import { playBeep } from "./audio.js";
+
+const exploredEras = new Set();
+const modal = document.getElementById("era-modal");
+const modalClose = document.getElementById("modal-close");
+
+export function renderEnergyBar() {
+  const bar = document.getElementById("energy-bar");
+  const text = document.getElementById("progress-text");
+  bar.innerHTML = "";
+  for (let i = 0; i < ERAS.length; i++) {
+    const pip = document.createElement("div");
+    pip.className = "energy-pip" + (i < exploredEras.size ? " filled" : "");
+    bar.appendChild(pip);
+  }
+  text.textContent = `${exploredEras.size}/${ERAS.length}`;
+}
+
+export function renderEraGrid() {
+  const grid = document.getElementById("era-grid");
+  grid.innerHTML = "";
+  ERAS.forEach((era) => {
+    const card = document.createElement("button");
+    card.type = "button";
+    card.className = "era-card" + (exploredEras.has(era.id) ? " explored" : "");
+    card.innerHTML = `
+      <div class="era-icon">${era.code}</div>
+      <h3>${era.title}</h3>
+      <p class="era-years">${era.years}</p>
+      <p class="era-desc">${era.shortDesc}</p>
+    `;
+    card.addEventListener("mouseenter", () => playBeep(440, 0.04));
+    card.addEventListener("click", () => openEraModal(era));
+    grid.appendChild(card);
+  });
+}
+
+function openEraModal(era) {
+  playBeep(660, 0.1);
+  exploredEras.add(era.id);
+  renderEnergyBar();
+  renderEraGrid();
+
+  document.getElementById("modal-badge").textContent = `ARCHIVE // ${era.code}`;
+  document.getElementById("modal-title").textContent = era.title;
+  document.getElementById("modal-years").textContent = era.years;
+  document.getElementById("modal-summary").textContent = era.summary;
+  document.getElementById("modal-protagonist").textContent = era.protagonist;
+  document.getElementById("modal-system").textContent = era.system;
+
+  const list = document.getElementById("modal-highlights");
+  list.innerHTML = "";
+  era.highlights.forEach((item) => {
+    const li = document.createElement("li");
+    li.textContent = item;
+    list.appendChild(li);
+  });
