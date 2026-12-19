@@ -59,7 +59,8 @@ function openEraModal(era) {
 
   const games = document.getElementById("modal-games");
   games.innerHTML = "";
-  (era.games || []).forEach((game) => {
+  const eraGames = era.games || [];
+  eraGames.forEach((game) => {
     const article = document.createElement("article");
     article.className = "game-summary";
 

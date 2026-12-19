@@ -96,7 +96,7 @@ To add an era, append an object to `ERAS` with the following fields:
     {
       title: "Game title",
       year: "Release year",
-      summary: "Short summary of the game's story or major features."
+      summary: "Detailed summary of the game's story, mechanics, and historical significance."
     }
   ],
   protagonist: "HERO: Character name",
