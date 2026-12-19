@@ -56,3 +56,21 @@ function openEraModal(era) {
     li.textContent = item;
     list.appendChild(li);
   });
+
+  modal.classList.remove("hidden");
+}
+
+function closeEraModal() {
+  playBeep(300, 0.06);
+  modal.classList.add("hidden");
+}
+
+export function initModalListeners() {
+  modalClose.addEventListener("click", closeEraModal);
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) closeEraModal();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !modal.classList.contains("hidden")) closeEraModal();
+  });
+}
