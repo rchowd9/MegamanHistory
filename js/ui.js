@@ -73,6 +73,30 @@ function openEraModal(era) {
     games.appendChild(article);
   });
 
+  const existingRoster = document.querySelector(".roster-section");
+  if (existingRoster) existingRoster.remove();
+
+  const roster = era.robotMasters || era.mavericks;
+  if (roster) {
+    const section = document.createElement("div");
+    section.className = "modal-details roster-section";
+
+    const heading = document.createElement("h3");
+    heading.textContent = era.robotMasters ? "NOTABLE ROBOT MASTERS" : "NOTABLE MAVERICKS";
+
+    const chips = document.createElement("div");
+    chips.className = "roster-list";
+    roster.forEach((name) => {
+      const chip = document.createElement("span");
+      chip.className = "roster-chip";
+      chip.textContent = name;
+      chips.appendChild(chip);
+    });
+
+    section.append(heading, chips);
+    document.querySelector(".modal-details.game-summary-section").before(section);
+  }
+
   modal.classList.remove("hidden");
 }
 

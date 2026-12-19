@@ -349,6 +349,27 @@ era-card:hover {
   font-size: 1.05rem;
 }
 
+.roster-section {
+  margin-bottom: 1.25rem;
+  border-top: 2px dashed rgba(0, 229, 255, 0.35);
+  padding-top: 1rem;
+}
+
+.roster-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.roster-chip {
+  padding: 0.35rem 0.55rem;
+  background: #07122b;
+  border: 1px solid var(--border-blue);
+  color: var(--text-main);
+  font-family: var(--font-retro);
+  font-size: 1.05rem;
+}
+
 .modal-footer {
   display: flex;
   flex-wrap: wrap;

@@ -6,7 +6,7 @@ export const ERAS = [
     years: "1987 – Present",
     shortDesc: "The original 8-bit platformer that introduced Robot Masters and copy abilities.",
     summary:
-      "Created by Capcom in 1987 on the NES, the Classic series follows Rock, a household robot built by Dr. Light who volunteers to become Mega Man to stop Dr. Wily's rogue Robot Masters.",
+      "Created by Capcom in 1987 on the NES, the Classic series follows Rock, a household robot built by Dr. Light who becomes Mega Man and takes on Dr. Wily's growing army of stolen, reprogrammed, and weapon-equipped Robot Masters.",
     highlights: [
       "Mega Man (1987) introduced non-linear stage select and boss weapon copying.",
       "Mega Man 2 (1988) cemented the 8 Robot Master formula and became a franchise classic.",
@@ -27,6 +27,20 @@ export const ERAS = [
       { title: "Mega Man 10", year: "2010", summary: "Added Bass and Proto Man as playable characters while Mega Man fought a worldwide Roboenza outbreak." },
       { title: "Mega Man 11", year: "2018", summary: "Modernized the 2D formula with the Speed and Power halves of the Double Gear system." }
     ],
+    robotMasters: [
+      "Cut Man",
+      "Guts Man",
+      "Ice Man",
+      "Bomb Man",
+      "Fire Man",
+      "Elec Man",
+      "Metal Man",
+      "Wood Man",
+      "Crash Man",
+      "Heat Man",
+      "Quick Man",
+      "Flash Man"
+    ],
     protagonist: "HERO: MEGA MAN (ROCK)",
     system: "ORIGIN: NES"
   },
@@ -37,7 +51,7 @@ export const ERAS = [
     years: "1993 – 2004",
     shortDesc: "A darker 16-bit leap featuring wall-jumping, dashes, and armor upgrades.",
     summary:
-      "Set roughly a century after the Classic era, Dr. Light's final creation X joins the Maverick Hunters alongside Zero to defend humanity from Reploids who have turned Maverick under Sigma.",
+      "Set roughly a century after the Classic era, Dr. Light's final creation X joins the Maverick Hunters alongside Zero to defend humans and Reploids from the Maverick uprisings engineered by Sigma and his evolving network of commanders.",
     highlights: [
       "Mega Man X (1993) debuted on SNES with dashing, wall-kicking, and hidden Light Capsules.",
       "Zero became a playable hero with close-range Z-Saber combat in X3 and X4.",
@@ -53,6 +67,16 @@ export const ERAS = [
       { title: "Mega Man X6", year: "2001", summary: "Continued after Zero's apparent fall, following X through the Nightmare outbreak." },
       { title: "Mega Man X7", year: "2003", summary: "Added a 3D side of the action and made Axl a new playable Maverick Hunter." },
       { title: "Mega Man X8", year: "2004", summary: "Delivered a team-based 2.5D finale with X, Zero, and Axl facing the Jakob Project." }
+    ],
+    mavericks: [
+      "Chill Penguin",
+      "Storm Eagle",
+      "Flame Mammoth",
+      "Spark Mandrill",
+      "Armored Armadillo",
+      "Launch Octopus",
+      "Boomer Kuwanger",
+      "Sting Chameleon"
     ],
     protagonist: "HERO: X & ZERO",
     system: "ORIGIN: SNES"
