@@ -6,7 +6,7 @@ export const ERAS = [
     years: "1987 – Present",
     shortDesc: "The original 8-bit platformer that introduced Robot Masters and copy abilities.",
     summary:
-      "Created by Capcom in 1987 on the NES, the Classic series follows Rock, a household robot built by Dr. Light who becomes Mega Man and takes on Dr. Wily's growing army of stolen, reprogrammed, and weapon-equipped Robot Masters.",
+      "Created by Capcom in 1987, the Classic series follows Rock, a household robot built by Dr. Light who becomes Mega Man to oppose Dr. Wily's stolen, reprogrammed, and weapon-equipped Robot Masters. Across console and handheld eras, the series established Mega Man's stage-select structure, armor upgrades, special weapons, and hopeful science-fiction identity.",
     highlights: [
       "Mega Man (1987) introduced non-linear stage select and boss weapon copying.",
       "Mega Man 2 (1988) cemented the 8 Robot Master formula and became a franchise classic.",
@@ -14,18 +14,18 @@ export const ERAS = [
       "Mega Man 9–11 revived the series with retro 8-bit entries and the modern Double Gear system."
     ],
     games: [
-      { title: "Mega Man", year: "1987", summary: "Introduced Rock's mission against Dr. Wily, non-linear stage selection, and the ability to copy Robot Master weapons." },
-      { title: "Mega Man 2", year: "1988", summary: "Refined the formula with eight bosses, E-Tanks, Rush, and the franchise's first landmark soundtrack." },
-      { title: "Mega Man 3", year: "1990", summary: "Added sliding and Rush transformations while revealing Proto Man and a conflict with the mysterious Dr. Wily." },
-      { title: "Mega Man 4", year: "1991", summary: "Introduced the Charge Shot and framed Dr. Cossack as a new rival scientist." },
-      { title: "Mega Man 5", year: "1992", summary: "Sent Mega Man after a Proto Man impostor while expanding exploration with Beat and the Super Arrow." },
-      { title: "Mega Man 6", year: "1993", summary: "Added Rush Jet and Power armor and concluded the original NES numbered series." },
-      { title: "Mega Man 7", year: "1995", summary: "Brought the series to SNES with more detailed graphics, shop upgrades, and a larger group of rogue robots." },
-      { title: "Mega Man 8", year: "1996", summary: "Continued on PlayStation and Saturn with CD-quality presentation, animated cutscenes, and Evil Energy." },
-      { title: "Mega Man & Bass", year: "1998", summary: "Let players choose Mega Man or Bass for separate movement styles and return to a CD-era Robot Master selection." },
-      { title: "Mega Man 9", year: "2008", summary: "Revived the NES aesthetic and technical style with Dr. Light framed as the creator of rampaging robots." },
-      { title: "Mega Man 10", year: "2010", summary: "Added Bass and Proto Man as playable characters while Mega Man fought a worldwide Roboenza outbreak." },
-      { title: "Mega Man 11", year: "2018", summary: "Modernized the 2D formula with the Speed and Power halves of the Double Gear system." }
+      { title: "Mega Man", year: "1987", summary: "The NES debut established Mega Man's non-linear stage select, precise platforming, and signature weapon-copy system. Mega Man battles Dr. Wily's six Robot Masters, retakes their abilities, and exposes the scientist's latest attempt to dominate the world." },
+      { title: "Mega Man 2", year: "1988", summary: "The breakout sequel refined controls and level design while expanding the roster to eight Robot Masters. Its memorable soundtrack, Rush companion, E-Tanks, and demanding fortress stages turned the formula into a 8-bit genre landmark." },
+      { title: "Mega Man 3", year: "1990", summary: "Sliding and Rush transformations gave Mega Man greater mobility and versatility. Proto Man's mysterious appearances and the possible Gamma uprising added ambiguity to the conflict between Mega Man and Dr. Wily." },
+      { title: "Mega Man 4", year: "1991", summary: "The new Charge Shot turned combat into a tactical mix of rapid fire and powered blasts. A supposed threat from Dr. Cossack sends Mega Man across the globe before a familiar betrayal reveals Dr. Wily's role." },
+      { title: "Mega Man 5", year: "1992", summary: "Mega Man pursues a Proto Man impersonator while recruiting Beat and experimenting with the Super Arrow. The installment deepens its familiar rescue mission structure with expanded exploration and larger vehicle-based stages." },
+      { title: "Mega Man 6", year: "1993", summary: "The final NES numbered entry introduces the Rush Jet and Power adapters for alternate movement and combat. Mega Man battles competitors in a robot tournament before uncovering Dr. Wily's control of the contest." },
+      { title: "Mega Man 7", year: "1995", summary: "The SNES debut delivers larger sprites, animated-style cutscenes, and a support shop for permanent upgrades. Mega Man and Bass pursue the robots released after Dr. Wily's latest jailbreak." },
+      { title: "Mega Man 8", year: "1996", summary: "On PlayStation and Saturn, hand-drawn cutscenes and CD-quality audio emphasize a mystery involving mysterious Evil Energy. Mega Man travels worldwide while Duo arrives to destroy the corrupting alien substance." },
+      { title: "Mega Man & Bass", year: "1998", summary: "Two distinct heroes take separate routes through a Robot Master crisis: Mega Man combines mobility and Rush support, while Bass relies on rapid-fire shots and dashing. King, the mysterious Robot Master leader, is the central opposing force." },
+      { title: "Mega Man 9", year: "2008", summary: "A deliberate NES-style revival restores 8-bit visuals, tight weapon resources, and brutal challenge rooms. Dr. Light is blamed for a Robot Master revolt, prompting Mega Man to investigate and clear his creator's name." },
+      { title: "Mega Man 10", year: "2010", summary: "A Roboenza virus drives robots into worldwide rampages, leading Mega Man and Proto Man to oppose the outbreak. Bass becomes playable through DLC, with weapon selection and specialized abilities reshaping each route." },
+      { title: "Mega Man 11", year: "2018", summary: "Modern 2D animation and a gear-based power system modernize the Classic formula. Speed Gear and Power Gear enable temporary slow motion or stronger attacks, while Dr. Wily weaponizes a prototype of the same technology." }
     ],
     robotMasters: [
       "Cut Man",
