@@ -13,6 +13,20 @@ export const ERAS = [
       "Mega Man 3–6 added sliding, the Charge Shot, and Rush transformations.",
       "Mega Man 9–11 revived the series with retro 8-bit entries and the modern Double Gear system."
     ],
+    games: [
+      { title: "Mega Man", year: "1987", summary: "Introduced Rock's mission against Dr. Wily, non-linear stage selection, and the ability to copy Robot Master weapons." },
+      { title: "Mega Man 2", year: "1988", summary: "Refined the formula with eight bosses, E-Tanks, Rush, and the franchise's first landmark soundtrack." },
+      { title: "Mega Man 3", year: "1990", summary: "Added sliding and Rush transformations while revealing Proto Man and a conflict with the mysterious Dr. Wily." },
+      { title: "Mega Man 4", year: "1991", summary: "Introduced the Charge Shot and framed Dr. Cossack as a new rival scientist." },
+      { title: "Mega Man 5", year: "1992", summary: "Sent Mega Man after a Proto Man impostor while expanding exploration with Beat and the Super Arrow." },
+      { title: "Mega Man 6", year: "1993", summary: "Added Rush Jet and Power armor and concluded the original NES numbered series." },
+      { title: "Mega Man 7", year: "1995", summary: "Brought the series to SNES with more detailed graphics, shop upgrades, and a larger group of rogue robots." },
+      { title: "Mega Man 8", year: "1996", summary: "Continued on PlayStation and Saturn with CD-quality presentation, animated cutscenes, and Evil Energy." },
+      { title: "Mega Man & Bass", year: "1998", summary: "Let players choose Mega Man or Bass for separate movement styles and return to a CD-era Robot Master selection." },
+      { title: "Mega Man 9", year: "2008", summary: "Revived the NES aesthetic and technical style with Dr. Light framed as the creator of rampaging robots." },
+      { title: "Mega Man 10", year: "2010", summary: "Added Bass and Proto Man as playable characters while Mega Man fought a worldwide Roboenza outbreak." },
+      { title: "Mega Man 11", year: "2018", summary: "Modernized the 2D formula with the Speed and Power halves of the Double Gear system." }
+    ],
     protagonist: "HERO: MEGA MAN (ROCK)",
     system: "ORIGIN: NES"
   },
@@ -30,6 +44,16 @@ export const ERAS = [
       "Dynamic stage changes occurred depending on which Mavericks were defeated first.",
       "Expanded the series' narrative depth across 8 mainline installments."
     ],
+    games: [
+      { title: "Mega Man X", year: "1993", summary: "X and Zero defeated Sigma's Maverick army in the SNES origin of the 16-bit series." },
+      { title: "Mega Man X2", year: "1994", summary: "Expanded X's arsenal and introduced the mysterious X-Hunters." },
+      { title: "Mega Man X3", year: "1995", summary: "Added drivable ride armor and limited playable control of Zero." },
+      { title: "Mega Man X4", year: "1997", summary: "Gave X and Zero separate campaigns and fully integrated cutscene storytelling." },
+      { title: "Mega Man X5", year: "2000", summary: "Pit the Hunters against the Eurasia space colony threat and Zero's uncertain fate." },
+      { title: "Mega Man X6", year: "2001", summary: "Continued after Zero's apparent fall, following X through the Nightmare outbreak." },
+      { title: "Mega Man X7", year: "2003", summary: "Added a 3D side of the action and made Axl a new playable Maverick Hunter." },
+      { title: "Mega Man X8", year: "2004", summary: "Delivered a team-based 2.5D finale with X, Zero, and Axl facing the Jakob Project." }
+    ],
     protagonist: "HERO: X & ZERO",
     system: "ORIGIN: SNES"
   },
@@ -45,6 +69,11 @@ export const ERAS = [
       "Brought Mega Man into full 3D exploration and town-based adventure.",
       "Introduced fan-favorite villains Tron Bonne and the Servbots.",
       "Earned a dedicated cult following for its expressive art style and dungeon design."
+    ],
+    games: [
+      { title: "Mega Man Legends", year: "1997", summary: "Sent Volnutt to Kattelox Island to explore ruins, collect Refractors, and stop the Bonne family." },
+      { title: "The Misadventures of Tron Bonne", year: "1999", summary: "A prequel starring Tron Bonne, mixing Servbot missions, robberies, and mech construction." },
+      { title: "Mega Man Legends 2", year: "2000", summary: "Expanded the search for the Mother Lode and followed Volnutt to forbidden ruins across the world." }
     ],
     protagonist: "HERO: MEGA MAN VOLNUTT",
     system: "ORIGIN: PS1"
@@ -62,6 +91,14 @@ export const ERAS = [
       "Spawned 6 mainline games, competitive link battles, and a popular anime series.",
       "Reimagined classic Robot Masters as digital NetNavis."
     ],
+    games: [
+      { title: "Mega Man Battle Network", year: "2001", summary: "Introduced Lan, MegaMan.EXE, Battle Chips, and the Netopian cyber-terrorism conflict." },
+      { title: "Mega Man Battle Network 2", year: "2001", summary: "Added Style Changes, stronger viruses, and the Gospel threat." },
+      { title: "Mega Man Battle Network 3", year: "2002", summary: "Split into Blue and White editions and concluded the WWW conflict with Alpha." },
+      { title: "Mega Man Battle Network 4", year: "2003", summary: "Introduced tournament-story branches, Soul Unisons, and Dark Chips." },
+      { title: "Mega Man Battle Network 5", year: "2004", summary: "Featured team-based Liberation Missions and the Nebula invasion." },
+      { title: "Mega Man Battle Network 6", year: "2006", summary: "Added Cross systems and moved Lan and MegaMan into Cyber City." }
+    ],
     protagonist: "HERO: LAN & MEGAMAN.EXE",
     system: "ORIGIN: GBA"
   },
@@ -77,6 +114,12 @@ export const ERAS = [
       "Praised for razor-sharp 2D controls, challenging bosses, and a cohesive four-game arc.",
       "Introduced the Cyber-Elf upgrade system and elemental weapon chips.",
       "Followed directly by Mega Man ZX and ZX Advent on the Nintendo DS."
+    ],
+    games: [
+      { title: "Mega Man Zero", year: "2002", summary: "Awakened Zero in a resistance war against Neo Arcadia." },
+      { title: "Mega Man Zero 2", year: "2003", summary: "Followed Zero into the second Resistance campaign and a pursuit of Elpizo." },
+      { title: "Mega Man Zero 3", year: "2004", summary: "Introduced Omega and Dr. Weil while exposing Neo Arcadia's darkest secrets." },
+      { title: "Mega Man Zero 4", year: "2005", summary: "Concluded the arc in a struggle for safety and survival against Dr. Weil's Ragnarok project." }
     ],
     protagonist: "HERO: ZERO",
     system: "ORIGIN: GBA"
