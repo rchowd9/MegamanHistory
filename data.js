@@ -98,3 +98,35 @@ export const ERAS = [
     system: "ORIGIN: NINTENDO DS"
   }
 ];
+export const QUIZ = [
+  {
+    q: "What year did the original Mega Man release on the NES?",
+    options: ["1985", "1987", "1989", "1991"],
+    answer: 1,
+    note: "Mega Man debuted in December 1987."
+  },
+  {
+    q: "What is Mega Man's original civilian name in the Classic series?",
+    options: ["Roll", "Bass", "Rock", "Proto"],
+    answer: 2,
+    note: "Dr. Light created Rock and his sister Roll."
+  },
+  {
+    q: "Which console launched Mega Man X in 1993?",
+    options: ["NES", "Sega Genesis", "SNES", "PlayStation"],
+    answer: 2,
+    note: "Mega Man X leaped onto the Super Nintendo (SNES)."
+  },
+  {
+    q: "Which Mega Man series uses a 6x3 real-time tactical grid and Battle Chips?",
+    options: ["Legends", "Battle Network", "Zero", "Classic"],
+    answer: 1,
+    note: "Battle Network blended action and deck-building RPG combat."
+  },
+  {
+    q: "What is the name of the air-pirate family introduced in Mega Man Legends?",
+    options: ["The Wily Crew", "The Sigma Unit", "The Bonne Family", "The Maverick Hunters"],
+    answer: 2,
+    note: "Tron Bonne, Teisel, Bon, and the Servbots lead the Bonne family."
+  }
+];
