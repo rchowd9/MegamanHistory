@@ -33,3 +33,68 @@ export const ERAS = [
     protagonist: "HERO: X & ZERO",
     system: "ORIGIN: SNES"
   },
+  {
+    id: "legends",
+    code: "MML",
+    title: "Mega Man Legends",
+    years: "1997 – 2000",
+    shortDesc: "A 3D action-adventure set on a flooded world of ancient ruins.",
+    summary:
+      "Taking place thousands of years in the future, Mega Man Volnutt is a Digger exploring subterranean ruins for Refractors while clashing with the air-pirate Bonne family.",
+    highlights: [
+      "Brought Mega Man into full 3D exploration and town-based adventure.",
+      "Introduced fan-favorite villains Tron Bonne and the Servbots.",
+      "Earned a dedicated cult following for its expressive art style and dungeon design."
+    ],
+    protagonist: "HERO: MEGA MAN VOLNUTT",
+    system: "ORIGIN: PS1"
+  },
+  {
+    id: "bn",
+    code: "MMBN",
+    title: "Battle Network",
+    years: "2001 – 2006",
+    shortDesc: "An alternate timeline built around grid-based tactical RPG combat.",
+    summary:
+      "In a world where network technology eclipsed robotics, Lan Hikari and his NetNavi MegaMan.EXE dive into the cyber-world to stop cyber-terrorism using Battle Chips.",
+    highlights: [
+      "Combined real-time action with deck-building strategy on a 6x3 battle grid.",
+      "Spawned 6 mainline games, competitive link battles, and a popular anime series.",
+      "Reimagined classic Robot Masters as digital NetNavis."
+    ],
+    protagonist: "HERO: LAN & MEGAMAN.EXE",
+    system: "ORIGIN: GBA"
+  },
+  {
+    id: "zero",
+    code: "MMZ",
+    title: "Mega Man Zero",
+    years: "2002 – 2005",
+    shortDesc: "High-speed, punishing handheld action starring Zero in a dystopian future.",
+    summary:
+      "Awakened a century after the X series, Zero leads the Resistance against Neo Arcadia using customizable weapons, Cyber-Elves, and a strict mission ranking system.",
+    highlights: [
+      "Praised for razor-sharp 2D controls, challenging bosses, and a cohesive four-game arc.",
+      "Introduced the Cyber-Elf upgrade system and elemental weapon chips.",
+      "Followed directly by Mega Man ZX and ZX Advent on the Nintendo DS."
+    ],
+    protagonist: "HERO: ZERO",
+    system: "ORIGIN: GBA"
+  },
+  {
+    id: "sf",
+    code: "MMSF",
+    title: "Star Force",
+    years: "2006 – 2008",
+    shortDesc: "The spiritual successor to Battle Network set among electromagnetic waves.",
+    summary:
+      "Two centuries after Battle Network, Geo Stelar merges with an alien FM-ian named Omega-Xis to become Mega Man and protect Earth from Wave World threats.",
+    highlights: [
+      "Shifted Battle Network's side-view grid to a dynamic behind-the-back 3D perspective.",
+      "Focused on themes of friendship and overcoming isolation through the BrotherBand system.",
+      "Ran across three mainline entries on the Nintendo DS."
+    ],
+    protagonist: "HERO: GEO STELAR",
+    system: "ORIGIN: NINTENDO DS"
+  }
+];
