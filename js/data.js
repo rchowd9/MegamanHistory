@@ -51,7 +51,7 @@ export const ERAS = [
     years: "1993 – 2004",
     shortDesc: "A darker 16-bit leap featuring wall-jumping, dashes, and armor upgrades.",
     summary:
-      "Set roughly a century after the Classic era, Dr. Light's final creation X joins the Maverick Hunters alongside Zero to defend humans and Reploids from the Maverick uprisings engineered by Sigma and his evolving network of commanders.",
+      "Set about a century after the Classic era, Dr. Light's final creation X awakens in a world shared by humans and highly adaptable Reploids. Alongside Zero and the Maverick Hunters, X struggles with the ethical cost of conflict as Sigma repeatedly turns technological progress against civilization.",
     highlights: [
       "Mega Man X (1993) debuted on SNES with dashing, wall-kicking, and hidden Light Capsules.",
       "Zero became a playable hero with close-range Z-Saber combat in X3 and X4.",
@@ -59,14 +59,14 @@ export const ERAS = [
       "Expanded the series' narrative depth across 8 mainline installments."
     ],
     games: [
-      { title: "Mega Man X", year: "1993", summary: "X and Zero defeated Sigma's Maverick army in the SNES origin of the 16-bit series." },
-      { title: "Mega Man X2", year: "1994", summary: "Expanded X's arsenal and introduced the mysterious X-Hunters." },
-      { title: "Mega Man X3", year: "1995", summary: "Added drivable ride armor and limited playable control of Zero." },
-      { title: "Mega Man X4", year: "1997", summary: "Gave X and Zero separate campaigns and fully integrated cutscene storytelling." },
-      { title: "Mega Man X5", year: "2000", summary: "Pit the Hunters against the Eurasia space colony threat and Zero's uncertain fate." },
-      { title: "Mega Man X6", year: "2001", summary: "Continued after Zero's apparent fall, following X through the Nightmare outbreak." },
-      { title: "Mega Man X7", year: "2003", summary: "Added a 3D side of the action and made Axl a new playable Maverick Hunter." },
-      { title: "Mega Man X8", year: "2004", summary: "Delivered a team-based 2.5D finale with X, Zero, and Axl facing the Jakob Project." }
+      { title: "Mega Man X", year: "1993", summary: "The SNES origin introduced dashing, wall-kicking, armor capsules, and a darker version of Mega Man's world. X and Zero oppose Sigma's rebellion and reveal the first major consequences of Reploids gaining independent will." },
+      { title: "Mega Man X2", year: "1994", summary: "The X-Hunters collect pieces of Zero's remains while Sigma's influence continues to spread. X gains more powerful armor options, and stage-specific action creates a larger set of routes through Sigma's rebuilt army." },
+      { title: "Mega Man X3", year: "1995", summary: "Dr. Doppler appears to cure the Maverick virus, but his apparent peace soon becomes a trap. Ride Armor, chip upgrades, and limited control of Zero broaden the combat system around X." },
+      { title: "Mega Man X4", year: "1997", summary: "Separate X and Zero campaigns bring major plot choices, dialogue, and character history into full cutscene form. The Repliforce conflict explores whether militarized independence is rebellion or a desperate bid for survival." },
+      { title: "Mega Man X5", year: "2000", summary: "The Hunters race to stop Eurasia from crashing into Earth while their friends suffer an increasingly dangerous virus. Zero's alternate fate and X's rescue mission create a pivotal turning point for the series." },
+      { title: "Mega Man X6", year: "2001", summary: "A world shattered by the Eurasia incident now faces Nightmare Phenomena created by an unstable virus. X pursues the source while confronting a new generation of enemies and uncertain rumors about Zero." },
+      { title: "Mega Man X7", year: "2003", summary: "Axl joins X and Zero as a copy-capable Maverick Hunter who can borrow enemy forms. The game combines side-scrolling stages with 3D segments in its investigation of the Red Alert Syndicate." },
+      { title: "Mega Man X8", year: "2004", summary: "X, Zero, and Axl form a navigable three-character team against the Jakob Project and Lumine's agenda. Interceptable command systems and character-specific combat provide a 2.5D finale to the conflict on the Moon." }
     ],
     mavericks: [
       "Chill Penguin",
@@ -88,16 +88,16 @@ export const ERAS = [
     years: "1997 – 2000",
     shortDesc: "A 3D action-adventure set on a flooded world of ancient ruins.",
     summary:
-      "Taking place thousands of years in the future, Mega Man Volnutt is a Digger exploring subterranean ruins for Refractors while clashing with the air-pirate Bonne family.",
+      "Thousands of years after a global catastrophe, Mega Man Volnutt explores flooded islands and buried cities for Refractors alongside Roll Caskett and Professor Caskett. This 3D adventure world mixes ruined-supertechnology mystery, open-town exploration, and clashes with the lovable Bonne pirate family.",
     highlights: [
       "Brought Mega Man into full 3D exploration and town-based adventure.",
       "Introduced fan-favorite villains Tron Bonne and the Servbots.",
       "Earned a dedicated cult following for its expressive art style and dungeon design."
     ],
     games: [
-      { title: "Mega Man Legends", year: "1997", summary: "Sent Volnutt to Kattelox Island to explore ruins, collect Refractors, and stop the Bonne family." },
-      { title: "The Misadventures of Tron Bonne", year: "1999", summary: "A prequel starring Tron Bonne, mixing Servbot missions, robberies, and mech construction." },
-      { title: "Mega Man Legends 2", year: "2000", summary: "Expanded the search for the Mother Lode and followed Volnutt to forbidden ruins across the world." }
+      { title: "Mega Man Legends", year: "1997", summary: "Mega Man Volnutt crash-lands on Kattelox Island and uncovers both Refractor ruins and a threat beneath the city. Real-time weapon combat, locked-on 3D action, town errands, and dungeon exploration distinguish this first Legends adventure." },
+      { title: "The Misadventures of Tron Bonne", year: "1999", summary: "This character-focused prequel follows Tron Bonne as she uses the Servbots to rescue her brothers and pay off their debt. Shopping, vehicle construction, robberies, and puzzle-driven missions reveal the Bonne family's resourceful side." },
+      { title: "Mega Man Legends 2", year: "2000", summary: "Volnutt leaves Kattelox to join Roll's search for the legendary Mother Lode. Larger ruins, stronger weapons, and a growing mystery around the Carbon population lead toward a climactic expedition and an unresolved cliffhanger." }
     ],
     protagonist: "HERO: MEGA MAN VOLNUTT",
     system: "ORIGIN: PS1"
@@ -109,19 +109,19 @@ export const ERAS = [
     years: "2001 – 2006",
     shortDesc: "An alternate timeline built around grid-based tactical RPG combat.",
     summary:
-      "In a world where network technology eclipsed robotics, Lan Hikari and his NetNavi MegaMan.EXE dive into the cyber-world to stop cyber-terrorism using Battle Chips.",
+      "In an alternate world where networked computers are more central than robotics, Lan Hikari and his NetNavi MegaMan.EXE combat viruses and cyber-terrorists from the real world. Customizable Battle Chips and 6x3 action grids turn every encounter into a fast duel of positioning, timing, and deck strategy.",
     highlights: [
       "Combined real-time action with deck-building strategy on a 6x3 battle grid.",
       "Spawned 6 mainline games, competitive link battles, and a popular anime series.",
       "Reimagined classic Robot Masters as digital NetNavis."
     ],
     games: [
-      { title: "Mega Man Battle Network", year: "2001", summary: "Introduced Lan, MegaMan.EXE, Battle Chips, and the Netopian cyber-terrorism conflict." },
-      { title: "Mega Man Battle Network 2", year: "2001", summary: "Added Style Changes, stronger viruses, and the Gospel threat." },
-      { title: "Mega Man Battle Network 3", year: "2002", summary: "Split into Blue and White editions and concluded the WWW conflict with Alpha." },
-      { title: "Mega Man Battle Network 4", year: "2003", summary: "Introduced tournament-story branches, Soul Unisons, and Dark Chips." },
-      { title: "Mega Man Battle Network 5", year: "2004", summary: "Featured team-based Liberation Missions and the Nebula invasion." },
-      { title: "Mega Man Battle Network 6", year: "2006", summary: "Added Cross systems and moved Lan and MegaMan into Cyber City." }
+      { title: "Mega Man Battle Network", year: "2001", summary: "Lan and MegaMan.EXE investigate a string of network attacks tied to a dangerous artificial intelligence. The debut combines school-life exploration with real-time Battle Chip combat and an opening look at a globally connected PET network." },
+      { title: "Mega Man Battle Network 2", year: "2001", summary: "Lan gains Style Changes and confronts stronger viruses while Gospel tries to overwrite the Net. Expanded chips, enemies, and post-game goals deepen the deck-building tactics introduced in the original." },
+      { title: "Mega Man Battle Network 3", year: "2002", summary: "Blue and White editions provide exclusive chips and opponents around the N1 Grand Prix. Lan and MegaMan face WWW's Alpha experiment while the tournament, UnderSquare, and secret Net areas widen the adventure." },
+      { title: "Mega Man Battle Network 4", year: "2003", summary: "Tournament storylines and Soul Unisons let MegaMan borrow the abilities of allies. Dark Chips add high-risk power, forcing Lan to balance competitive combat, moral choices, and the return of destructive forces." },
+      { title: "Mega Man Battle Network 5", year: "2004", summary: "Nebula occupies LAN's network, so MegaMan leads Liberation Missions through enemy-controlled panels. Team Navi partners and paired team actions make tactical control and chip timing central to the campaign." },
+      { title: "Mega Man Battle Network 6", year: "2006", summary: "Lan relocates to Cyber City and gains Cross transformations that combine MegaMan with Beast Out abilities. The concluding chapter expands link systems while bringing old rivals and new threats into its network crisis." }
     ],
     protagonist: "HERO: LAN & MEGAMAN.EXE",
     system: "ORIGIN: GBA"
