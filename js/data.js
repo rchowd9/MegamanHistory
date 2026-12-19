@@ -133,17 +133,17 @@ export const ERAS = [
     years: "2002 – 2005",
     shortDesc: "High-speed, punishing handheld action starring Zero in a dystopian future.",
     summary:
-      "Awakened a century after the X series, Zero leads the Resistance against Neo Arcadia using customizable weapons, Cyber-Elves, and a strict mission ranking system.",
+      "Awakened a century after the X era, Zero finds Neo Arcadia enforcing peace through a brutal system that drives Reploids into exile. As the Resistance's legendary warrior, he uses cybernetic weapons and Cyber-Elf resources while Ciel exposes the history and political cost behind the regime.",
     highlights: [
       "Praised for razor-sharp 2D controls, challenging bosses, and a cohesive four-game arc.",
       "Introduced the Cyber-Elf upgrade system and elemental weapon chips.",
       "Followed directly by Mega Man ZX and ZX Advent on the Nintendo DS."
     ],
     games: [
-      { title: "Mega Man Zero", year: "2002", summary: "Awakened Zero in a resistance war against Neo Arcadia." },
-      { title: "Mega Man Zero 2", year: "2003", summary: "Followed Zero into the second Resistance campaign and a pursuit of Elpizo." },
-      { title: "Mega Man Zero 3", year: "2004", summary: "Introduced Omega and Dr. Weil while exposing Neo Arcadia's darkest secrets." },
-      { title: "Mega Man Zero 4", year: "2005", summary: "Concluded the arc in a struggle for safety and survival against Dr. Weil's Ragnarok project." }
+      { title: "Mega Man Zero", year: "2002", summary: "Ciel awakens Zero from suspended animation to defend the Resistance against Neo Arcadia. Elemental weapons, mission rankings, and Cyber-Elf upgrades establish a faster, more punishing action formula." },
+      { title: "Mega Man Zero 2", year: "2003", summary: "The Resistance relocates after a desperate struggle, while former guardian Elpizo seeks a dangerous source of power. Zero develops a reputation as the force capable of defeating Neo Arcadia's Eight Gentle Judges." },
+      { title: "Mega Man Zero 3", year: "2004", summary: "Omega emerges alongside the long-imprisoned Dr. Weil, exposing the true designers of the modern world. Weapon chips, cyber-shield systems, and secret mission objectives deepen a story of inherited responsibility." },
+      { title: "Mega Man Zero 4", year: "2005", summary: "Dr. Weil creates a makeshift human refuge named Area Zero and begins the Ragnarok project above Earth. Zero mounts a final Resistance campaign that resolves the struggle over Neo Arcadia and Weil's immortality." }
     ],
     protagonist: "HERO: ZERO",
     system: "ORIGIN: GBA"
@@ -155,16 +155,16 @@ export const ERAS = [
     years: "2006 – 2008",
     shortDesc: "The spiritual successor to Battle Network set among electromagnetic waves.",
     summary:
-      "Two centuries after Battle Network, Geo Stelar merges with an alien FM-ian named Omega-Xis to become Mega Man and protect Earth from Wave World threats.",
+      "Two centuries after Battle Network, Geo Stelar overcomes isolation by merging with the alien FM-ian Omega-Xis. Their Wave Change becomes Mega Man, allowing Geo to travel the Electromagnetic Wave World and protect a connected Earth from FM-ians, Wizards, and Meteor threats.",
     highlights: [
       "Shifted Battle Network's side-view grid to a dynamic behind-the-back 3D perspective.",
       "Focused on themes of friendship and overcoming isolation through the BrotherBand system.",
       "Ran across three mainline entries on the Nintendo DS."
     ],
     games: [
-      { title: "Mega Man Star Force", year: "2006", summary: "Geo Stelar formed a Wave Change with Omega-Xis to repel the FM-ians." },
-      { title: "Mega Man Star Force 2", year: "2007", summary: "Introduced tribe transformations and a new conflict involving ancient Murian powers." },
-      { title: "Mega Man Star Force 3", year: "2008", summary: "Added Noise Changes and explored the threat of Meteor G and Dealer." }
+      { title: "Mega Man Star Force", year: "2006", summary: "Geo's first Wave Change with Omega-Xis introduces cards, lock-on shooting, and BrotherBand links. A grieving son and a runaway alien join forces to stop the FM-ians and learn why Omega-Xis came to Earth." },
+      { title: "Mega Man Star Force 2", year: "2007", summary: "Ancient Murian technology and a new group of EM entities split Earth between restoration and destruction. Tribe transformations replace simple forms with elemental identities tied to cards and combat abilities." },
+      { title: "Mega Man Star Force 3", year: "2008", summary: "Meteor G and Dealer expose a new form of corrupted EM energy called Noise. Geo can sacrifice stability for powerful Noise Changes while Brother links, Finalized forms, and hidden quests shape the conclusion." }
     ],
     protagonist: "HERO: GEO STELAR",
     system: "ORIGIN: NINTENDO DS"
@@ -176,7 +176,7 @@ export const ERAS = [
     years: "2006 – 2007",
     shortDesc: "A post-heroic GBA/DS action series built around transforming Mega Men.",
     summary:
-      "Set centuries after the Zero series, ZX follows Vent and Aile, couriers who inherit the power of the Biometals and become partners to the legendary heroes Model X and Model Z.",
+      "Set centuries after the Zero series, ZX follows couriers Vent and Aile as humans and Reploids negotiate a fragile peace. When the pair inherit the sentient Biometals Model X and Model Z, they gain the ability to transform and confront Serpent's ambitions.",
     highlights: [
       "Mega Man ZX (2006) introduced the ability to transform through living Biometal data.",
       "Vent and Aile offered a dual-protagonist structure with branching routes.",
@@ -185,7 +185,7 @@ export const ERAS = [
       "The series expanded the conflict between humans, Reploids, and the mysterious Mavericks."
     ],
     games: [
-      { title: "Mega Man ZX", year: "2006", summary: "Vent or Aile inherited Model X and Model Z to stop Serpent and recover the stolen Biometals." }
+      { title: "Mega Man ZX", year: "2006", summary: "Vent or Aile combines Model X and Model Z into a powered Mega Man to recover stolen Biometal data. Interconnected maps, selectable forms, and branching routes evolve the exploration and boss structure of the Zero formula." }
     ],
     protagonist: "HERO: VENT & AILE",
     system: "ORIGIN: NINTENDO DS"
@@ -197,7 +197,7 @@ export const ERAS = [
     years: "2007",
     shortDesc: "A darker ZX sequel centered on Hunters, rival Mega Men, and choices.",
     summary:
-      "ZX Advent follows Grey or Ashe as a young Hunter awakened to the power of Model A, a Biometal that can copy and transform into defeated Mega Men.",
+      "ZX Advent follows Grey or Ashe, a young Hunter awakened to the power of Model A, a Biometal built to copy and transform into defeated Mega Men. Rival Pseudoroids, Prometheus, Pandora, and the Game of Destiny expand the consequences of Serpent's experiments.",
     highlights: [
       "Grey and Ashe became the two selectable protagonists.",
       "Model A introduced an experimental ability to mimic other Mega Men.",
@@ -206,7 +206,7 @@ export const ERAS = [
       "The game concluded the ZX story arc with multiple possible outcomes."
     ],
     games: [
-      { title: "Mega Man ZX Advent", year: "2007", summary: "Grey or Ashe awakened as a Hunter with Model A, gaining the ability to transform into defeated Pseudoroids." }
+      { title: "Mega Man ZX Advent", year: "2007", summary: "Grey or Ashe gains Model A and can absorb defeated Pseudoroids to use their weapons and mobility. Boss-focused transformation, rival Hunters, and choices involving fate lead to the climactic end of the ZX timeline." }
     ],
     protagonist: "HERO: GREY & ASHE",
     system: "ORIGIN: NINTENDO DS"
@@ -218,7 +218,7 @@ export const ERAS = [
     years: "1991 – 1995",
     shortDesc: "Compact Game Boy adventures that adapted Classic Series action for handhelds.",
     summary:
-      "The Mega Man World series brought original portable campaigns to Nintendo's handheld, combining remixed Robot Masters with bosses and scenarios unique to the Game Boy.",
+      "The Mega Man World series brought the Classic formula to Nintendo handhelds, combining remixed console stages with original Robot Masters and portable-only conflicts. Across five compact campaigns, Mega Man adapts to technical limits and increasingly unusual threats outside Dr. Wily's typical plans.",
     highlights: [
       "Mega Man: Dr. Wily's Revenge (1991) was the first portable Mega Man adventure.",
       "Four main World titles reworked NES stages and introduced portable-only boss selections.",
@@ -226,11 +226,11 @@ export const ERAS = [
       "The games provided an early example of a console platformer adapted specifically for handheld play."
     ],
     games: [
-      { title: "Mega Man: Dr. Wily's Revenge", year: "1991", summary: "Combined stages from earlier Classic games with new battles against Dr. Wily." },
-      { title: "Mega Man II", year: "1991", summary: "Built an original Game Boy campaign around eight handheld-exclusive Robot Masters." },
-      { title: "Mega Man III", year: "1992", summary: "Mixed original content with familiar bosses and introduced Rush abilities to portable play." },
-      { title: "Mega Man IV", year: "1993", summary: "Added the Charge Shot and a new set of bosses to the Game Boy series." },
-      { title: "Mega Man V", year: "1994", summary: "Sent Mega Man against alien Stardroids and introduced Mega Arms instead of conventional Robot Master weapons." }
+      { title: "Mega Man: Dr. Wily's Revenge", year: "1991", summary: "The first Game Boy adventure mixes Robot Master stages and weapons from the NES entries into a new portable campaign. Mega Man eventually faces a rebuilt lineup and Dr. Wily's fortress, introducing the Classic series to handheld play." },
+      { title: "Mega Man II", year: "1991", summary: "This original Game Boy campaign assembles eight bosses into a compact arcade-style mission before sending Mega Man after Dr. Wily. Its exclusive Robot Masters and rearranged stages establish the World line as more than direct console ports." },
+      { title: "Mega Man III", year: "1992", summary: "Mega Man combines familiar characters with new Game Boy stages and Rush abilities. Proto Man becomes an active complication, and an alien Robot Master threat unfolds alongside Dr. Wily's repeated strategy." },
+      { title: "Mega Man IV", year: "1993", summary: "The Game Boy entry brings Mega Man's Charge Shot and Ballade to a new set of handheld trials. Dr. Cossack appears again as a mysterious rival before Mega Man discovers the influence of Dr. Wily." },
+      { title: "Mega Man V", year: "1994", summary: "Mega Man leaves conventional Robot Masters behind to battle the alien Stardroids and their planetary leader Terra. Mega Arms replaces copied weapons, providing a portable finale built around earned new combat techniques." }
     ],
     protagonist: "HERO: MEGA MAN (ROCK)",
     system: "ORIGIN: GAME BOY"
