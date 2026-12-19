@@ -6,6 +6,7 @@ An interactive, retro-styled timeline of the Mega Man series. Explore nine major
 
 - Stage-select grid covering the Classic, X, Legends, Battle Network, Zero, Star Force, ZX, ZX Advent, and Game Boy World series
 - Era detail modals with summaries, release periods, protagonists, and key milestones
+- Individual game summaries for each represented series
 - Archive progress counter that marks each explored era as cleared
 - Mega Man trivia quiz with scoring and results
 - Optional CRT scanline effect and synthesized 8-bit-style sound effects

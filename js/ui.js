@@ -57,6 +57,22 @@ function openEraModal(era) {
     list.appendChild(li);
   });
 
+  const games = document.getElementById("modal-games");
+  games.innerHTML = "";
+  (era.games || []).forEach((game) => {
+    const article = document.createElement("article");
+    article.className = "game-summary";
+
+    const heading = document.createElement("h4");
+    heading.textContent = `${game.title} (${game.year})`;
+
+    const summary = document.createElement("p");
+    summary.textContent = game.summary;
+
+    article.append(heading, summary);
+    games.appendChild(article);
+  });
+
   modal.classList.remove("hidden");
 }
 

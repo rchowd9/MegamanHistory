@@ -323,6 +323,32 @@ era-card:hover {
   margin-bottom: 0.45rem;
 }
 
+.game-summary-section {
+  margin-top: 0.25rem;
+  border-top: 2px dashed rgba(0, 229, 255, 0.35);
+  padding-top: 1rem;
+}
+
+.game-summary {
+  border-left: 3px solid var(--border-blue);
+  padding: 0.65rem 0.75rem;
+  margin-bottom: 0.65rem;
+  background: rgba(7, 18, 43, 0.72);
+}
+
+.game-summary h4 {
+  color: var(--accent-yellow);
+  font-family: var(--font-pixel);
+  font-size: 0.68rem;
+  line-height: 1.5;
+  margin-bottom: 0.35rem;
+}
+
+.game-summary p {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+}
+
 .modal-footer {
   display: flex;
   flex-wrap: wrap;
