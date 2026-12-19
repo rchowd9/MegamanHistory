@@ -1,13 +1,13 @@
 # Mega Man: Chronicles of the Blue Bomber
 
-An interactive, retro-styled timeline of the Mega Man series. Explore six major eras, view their key milestones, track your archive progress, and test your knowledge with a five-question trivia quiz.
+An interactive, retro-styled timeline of the Mega Man series. Explore nine major eras, view their key milestones, track your archive progress, and test your knowledge with a trivia quiz.
 
 ## Features
 
-- Stage-select grid covering the Classic, X, Legends, Battle Network, Zero, and Star Force series
+- Stage-select grid covering the Classic, X, Legends, Battle Network, Zero, Star Force, ZX, ZX Advent, and Game Boy World series
 - Era detail modals with summaries, release periods, protagonists, and key milestones
 - Archive progress counter that marks each explored era as cleared
-- Five-question Mega Man trivia quiz with scoring and results
+- Mega Man trivia quiz with scoring and results
 - Optional CRT scanline effect and synthesized 8-bit-style sound effects
 - Responsive layout and keyboard support for closing era dialogs
 
@@ -48,7 +48,7 @@ Then open the local address shown in the terminal.
 - Close a dialog with its close button, by clicking outside the panel, or by pressing `Escape`.
 - Use the **CRT** button to toggle the scanline overlay.
 - Use the **SFX** button to enable or disable generated sound effects.
-- Complete all five quiz questions to see your final score.
+- Complete every quiz question to see your final score.
 
 ## Project Structure
 

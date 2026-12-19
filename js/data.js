@@ -150,7 +150,6 @@ export const ERAS = [
     protagonist: "HERO: MEGA MAN (ROCK)",
     system: "ORIGIN: GAME BOY"
   }
-  }
 ];
 export const QUIZ = [
   {
