@@ -32,7 +32,7 @@ npm run preview
 
 ## Deploy to GitHub Pages
 
-The workflow in `.github/workflows/pages.yml` builds and deploys the site whenever changes are pushed to `main`, or when manually triggered from the Actions tab. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**. Vite uses relative asset URLs so the build works at a GitHub project-site URL.
+The workflow in `.github/workflows/pages.yml` builds and deploys the site whenever changes are pushed to `main`, or when manually triggered from the Actions tab. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**. Do not select **Deploy from a branch**: GitHub Pages must serve the generated Vite build, not the unbuilt source files. Vite uses relative asset URLs so the build works at a GitHub project-site URL.
 
 ## Usage
 
