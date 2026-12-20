@@ -179,10 +179,8 @@ export default function App() {
   }
 
   function changeCrt() {
-    setCrtEnabled((enabled) => {
-      playBeep(enabled ? 320 : 580, 0.06);
-      return !enabled;
-    });
+    setCrtEnabled(!crtEnabled);
+    playBeep(crtEnabled ? 320 : 580, 0.06);
   }
 
   function changeSfx() {

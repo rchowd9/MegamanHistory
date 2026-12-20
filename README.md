@@ -14,34 +14,25 @@ An interactive, retro-styled timeline of the Mega Man series. Explore nine major
 
 ## Run Locally
 
-This project uses browser ES modules, so it should be served over HTTP rather than opened directly from `index.html`.
+This project uses React and Vite.
 
-### Option 1: VS Code Live Server
+### Run the development server
 
-1. Open the `MegamanHistory` folder in VS Code.
-2. Install a Live Server extension if it is not already available.
-3. Open `index.html`.
-4. Use **Open with Live Server**.
-
-### Option 2: Python
-
-From the `MegamanHistory` directory:
+From the `MegamanHistory` directory, install dependencies and start Vite:
 
 ```powershell
-python -m http.server 8000
+npm install
+npm run dev
 ```
 
-Then visit `http://localhost:8000`.
-
-### Option 3: Node.js
-
-If `npx` is available:
+To create and preview a production build:
 
 ```powershell
-npx serve .
+npm run build
+npm run preview
 ```
 
-Then open the local address shown in the terminal.
+Run the roster data checks with `npm test`.
 
 ## Usage
 
@@ -56,30 +47,31 @@ Then open the local address shown in the terminal.
 ```text
 MegamanHistory/
 ├── index.html
+├── package.json
 ├── css/
 │   ├── base.css
 │   ├── components.css
 │   └── animations.css
 └── js/
-    ├── main.js
     ├── data.js
-    ├── ui.js
-    ├── quiz.js
     └── audio.js
+└── src/
+    ├── App.jsx
+    └── main.jsx
 ```
 
-- `index.html` contains the page structure and loads the JavaScript entry point.
+- `index.html` provides the React mount point and loads Vite's entry point.
+- `src/App.jsx` renders the archive, game rosters, settings, and quiz.
+- `src/main.jsx` mounts the React application.
 - `css/base.css` defines global styles and variables.
-- `css/components.css` styles the HUD, era grid, modal, and quiz.
+- `css/components.css` styles the HUD, era grid, game archive, and quiz.
 - `css/animations.css` contains reusable visual animations.
-- `js/data.js` stores the era and quiz content.
-- `js/ui.js` renders era cards and archive modals.
-- `js/quiz.js` manages quiz state and scoring.
+- `js/data.js` stores era, game, boss roster, and quiz content.
 - `js/audio.js` provides optional Web Audio sound effects.
 
 ## Customization
 
-Era entries and trivia questions are defined in `js/data.js`.
+Era entries, game summaries, per-game Robot Master/Maverick rosters, and trivia questions are defined in `js/data.js`. Every Classic and Mega Man X game in the archive includes its stage-select boss roster.
 
 To add an era, append an object to `ERAS` with the following fields:
 
@@ -116,5 +108,7 @@ The page theme colors, fonts, and shared visual variables are configured near th
 
 - HTML5
 - CSS3
-- Vanilla JavaScript ES modules
+- React
+- Vite
+- JavaScript ES modules
 - Web Audio API
