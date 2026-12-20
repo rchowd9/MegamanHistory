@@ -80,7 +80,7 @@ export const ERAS = [
       "Mega Man X5": ["Grizzly Slash", "Duff McWhalen", "Squid Adler", "Izzy Glow", "Dark Necrobat", "The Skiver", "Mattrex", "Axle the Red"],
       "Mega Man Xtreme": ["Chill Penguin", "Spark Mandrill", "Storm Eagle", "Magna Centipede", "Armored Armadillo", "Wheel Gator", "Flame Stag", "Morph Moth"],
       "Mega Man X6": ["Commander Yammark", "Ground Scaravich", "Blaze Heatnix", "Blizzard Wolfang", "Rainy Turtloid", "Metal Shark Player", "Shield Sheldon", "Infinity Mijinion"],
-      "Mega Man Xtreme 2": ["Blizzard Buffalo", "Neon Tiger", "Tunnel Rhino", "Volt Catfish", "Launch Octopus", "Flame Mammoth", "Blast Hornet", "Magma Dragoon"],
+      "Mega Man Xtreme 2": ["Wire Sponge", "Neon Tiger", "Tunnel Rhino", "Volt Catfish", "Launch Octopus", "Flame Mammoth", "Blast Hornet", "Overdrive Ostrich"],
       "Mega Man X7": ["Tornado Tonion", "Splash Warfly", "Flame Hyenard", "Ride Boarski", "Snipe Anteator", "Wind Crowrang", "Soldier Stonekong", "Vanishing Gungaroo"],
       "Mega Man X8": ["Optic Sunflower", "Dark Mantis", "Gigabolt Man-O-War", "Avalanche Yeti", "Burn Rooster", "Earthrock Trilobyte", "Bamboo Pandamonium", "Gravity Antonion"],
       "Mega Man: Maverick Hunter X": ["Chill Penguin", "Spark Mandrill", "Armored Armadillo", "Launch Octopus", "Boomer Kuwanger", "Sting Chameleon", "Storm Eagle", "Flame Mammoth"]
