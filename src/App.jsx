@@ -1,7 +1,6 @@
+import React, { useEffect, useState } from "react";
 import { ERAS, QUIZ } from "../js/data.js";
 import { playBeep, toggleSfx } from "../js/audio.js";
-
-const { useEffect, useState } = React;
 
 function ArchiveModal({ era, onClose }) {
   useEffect(() => {
