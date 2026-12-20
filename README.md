@@ -39,22 +39,21 @@ Then open `http://localhost:8000`. The page must be served over HTTP, not opened
 ```text
 MegamanHistory/
 ├── index.html
-├── package.json
 ├── css/
 │   ├── base.css
 │   ├── components.css
 │   └── animations.css
-└── js/
-    ├── data.js
-    └── audio.js
-└── src/
-    ├── App.jsx
-    └── main.jsx
+├── js/
+│   ├── data.js
+│   └── audio.js
+├── src/
+│   └── App.jsx
+└── tests/
+    └── data.test.js
 ```
 
-- `index.html` provides the React mount point and loads Vite's entry point.
-- `src/App.jsx` renders the archive, game rosters, settings, and quiz.
-- `src/main.jsx` mounts the React application.
+- `index.html` provides the React mount point and loads React, Babel, and the JSX entry point.
+- `src/App.jsx` renders and mounts the archive, game rosters, settings, and quiz.
 - `css/base.css` defines global styles and variables.
 - `css/components.css` styles the HUD, era grid, game archive, and quiz.
 - `css/animations.css` contains reusable visual animations.
@@ -102,6 +101,6 @@ The page theme colors, fonts, and shared visual variables are configured near th
 - HTML5
 - CSS3
 - React
-- Vite
+- Babel Standalone
 - JavaScript ES modules
 - Web Audio API
