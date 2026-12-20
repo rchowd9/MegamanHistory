@@ -48,7 +48,7 @@ export const ERAS = [
     id: "x",
     code: "MMX",
     title: "Mega Man X",
-    years: "1993 – 2004",
+    years: "1993 – 2005",
     shortDesc: "A darker 16-bit leap featuring wall-jumping, dashes, and armor upgrades.",
     summary:
       "Set about a century after the Classic era, Dr. Light's final creation X awakens in a world shared by humans and highly adaptable Reploids. Alongside Zero and the Maverick Hunters, X struggles with the ethical cost of conflict as Sigma repeatedly turns technological progress against civilization.",
@@ -56,6 +56,7 @@ export const ERAS = [
       "Mega Man X (1993) debuted on SNES with dashing, wall-kicking, and hidden Light Capsules.",
       "Zero became a playable hero with close-range Z-Saber combat in X3 and X4.",
       "Dynamic stage changes occurred depending on which Mavericks were defeated first.",
+      "Mega Man Xtreme and Xtreme 2 brought portable X and Zero adventures to Game Boy Color.",
       "Expanded the series' narrative depth across 8 numbered installments, with portable reinterpretations like Maverick Hunter X."
     ],
     games: [
@@ -64,7 +65,9 @@ export const ERAS = [
       { title: "Mega Man X3", year: "1995", summary: "Dr. Doppler appears to cure the Maverick virus, but his apparent peace soon becomes a trap. Ride Armor, chip upgrades, and limited control of Zero broaden the combat system around X." },
       { title: "Mega Man X4", year: "1997", summary: "Separate X and Zero campaigns bring major plot choices, dialogue, and character history into full cutscene form. The Repliforce conflict explores whether militarized independence is rebellion or a desperate bid for survival." },
       { title: "Mega Man X5", year: "2000", summary: "The Hunters race to stop Eurasia from crashing into Earth while their friends suffer an increasingly dangerous virus. Zero's alternate fate and X's rescue mission create a pivotal turning point for the series." },
+      { title: "Mega Man Xtreme", year: "2000", summary: "This Game Boy Color side story sends X into a computer simulation built from Mavericks and events from Mega Man X and X2. The handheld campaign adapts familiar stages and bosses for portable play." },
       { title: "Mega Man X6", year: "2001", summary: "A world shattered by the Eurasia incident now faces Nightmare Phenomena created by an unstable virus. X pursues the source while confronting a new generation of enemies and uncertain rumors about Zero." },
+      { title: "Mega Man Xtreme 2", year: "2001", summary: "X and Zero investigate the theft of Reploids' DNA Souls and battle a new threat led by Berkana and Gareth. Separate character routes draw on Mavericks from Mega Man X3 and X4." },
       { title: "Mega Man X7", year: "2003", summary: "Axl joins X and Zero as a copy-capable Maverick Hunter who can borrow enemy forms. The game combines side-scrolling stages with 3D segments in its investigation of the Red Alert Syndicate." },
       { title: "Mega Man X8", year: "2004", summary: "X, Zero, and Axl form a navigable three-character team against the Jakob Project and Lumine's agenda. Interceptable command systems and character-specific combat provide a 2.5D finale to the conflict on the Moon." },
       { title: "Mega Man: Maverick Hunter X", year: "2005", summary: "This PSP remake retells the original Mega Man X with updated 3D visuals, animated story scenes, and voice acting. Its unlockable Vile Mode adds a separate campaign starring X's armored rival." }
@@ -75,7 +78,9 @@ export const ERAS = [
       "Mega Man X3": ["Blizzard Buffalo", "Toxic Seahorse", "Tunnel Rhino", "Volt Catfish", "Crush Crawfish", "Neon Tiger", "Gravity Beetle", "Blast Hornet"],
       "Mega Man X4": ["Web Spider", "Cyber Peacock", "Storm Owl", "Magma Dragoon", "Frost Walrus", "Split Mushroom", "Slash Beast", "Jet Stingray"],
       "Mega Man X5": ["Grizzly Slash", "Duff McWhalen", "Squid Adler", "Izzy Glow", "Dark Necrobat", "The Skiver", "Mattrex", "Axle the Red"],
+      "Mega Man Xtreme": ["Chill Penguin", "Spark Mandrill", "Storm Eagle", "Flame Mammoth", "Wire Sponge", "Wheel Gator", "Flame Stag", "Morph Moth"],
       "Mega Man X6": ["Commander Yammark", "Ground Scaravich", "Blaze Heatnix", "Blizzard Wolfang", "Rainy Turtloid", "Metal Shark Player", "Shield Sheldon", "Infinity Mijinion"],
+      "Mega Man Xtreme 2": ["Blizzard Buffalo", "Toxic Seahorse", "Tunnel Rhino", "Volt Catfish", "Web Spider", "Cyber Peacock", "Storm Owl", "Magma Dragoon"],
       "Mega Man X7": ["Tornado Tonion", "Splash Warfly", "Flame Hyenard", "Ride Boarski", "Snipe Anteator", "Wind Crowrang", "Soldier Stonekong", "Vanishing Gungaroo"],
       "Mega Man X8": ["Optic Sunflower", "Dark Mantis", "Gigabolt Man-O-War", "Avalanche Yeti", "Burn Rooster", "Earthrock Trilobyte", "Bamboo Pandamonium", "Gravity Antonion"],
       "Mega Man: Maverick Hunter X": ["Chill Penguin", "Spark Mandrill", "Armored Armadillo", "Launch Octopus", "Boomer Kuwanger", "Sting Chameleon", "Storm Eagle", "Flame Mammoth"]
@@ -216,7 +221,7 @@ export const ERAS = [
   {
     id: "world",
     code: "MMW",
-    title: "Mega Man World",
+    title: "Mega Man World (Game Boy)",
     years: "1991 – 1995",
     shortDesc: "Compact Game Boy adventures that adapted Classic Series action for handhelds.",
     summary:

@@ -3,13 +3,15 @@ import test from "node:test";
 import { ERAS } from "../js/data.js";
 
 test("every Classic and Mega Man X archive game has its full stage-boss roster", () => {
-  const expectedGameCounts = { classic: 12, x: 9 };
+  const expectedGameCounts = { classic: 12, x: 11 };
   const expectedBossCounts = { classic: 8, x: 8 };
 
   const classic = ERAS.find((entry) => entry.id === "classic");
   const x = ERAS.find((entry) => entry.id === "x");
   assert.ok(classic?.games.some((game) => game.title === "Mega Man & Bass"));
   assert.ok(x?.games.some((game) => game.title === "Mega Man: Maverick Hunter X"));
+  assert.ok(x?.games.some((game) => game.title === "Mega Man Xtreme"));
+  assert.ok(x?.games.some((game) => game.title === "Mega Man Xtreme 2"));
 
   for (const [eraId, expectedGameCount] of Object.entries(expectedGameCounts)) {
     const era = ERAS.find((entry) => entry.id === eraId);
@@ -30,4 +32,20 @@ test("every Classic and Mega Man X archive game has its full stage-boss roster",
       `Unexpected or missing game roster in ${era.title}`
     );
   }
+});
+
+test("the Game Boy World archive lists all five handheld games", () => {
+  const gameBoyEra = ERAS.find((entry) => entry.id === "world");
+  assert.ok(gameBoyEra, "Missing Game Boy era");
+  assert.equal(gameBoyEra.title, "Mega Man World (Game Boy)");
+  assert.deepEqual(
+    gameBoyEra.games.map((game) => game.title),
+    [
+      "Mega Man: Dr. Wily's Revenge",
+      "Mega Man II",
+      "Mega Man III",
+      "Mega Man IV",
+      "Mega Man V"
+    ]
+  );
 });
