@@ -14,17 +14,25 @@ An interactive, retro-styled timeline of the Mega Man series. Explore nine major
 
 ## Run Locally
 
-The app uses React and Babel Standalone to transform JSX in the browser, so it can be served as a static site.
+The app is built with Vite and React.
 
-### Run locally
+Install dependencies and start the development server from the `MegamanHistory` directory:
 
-From the `MegamanHistory` directory:
-
-```powershell
-python -m http.server 8000
+```sh
+npm ci
+npm run dev
 ```
 
-Then open `http://localhost:8000`. The page must be served over HTTP, not opened directly from `index.html`. React, Babel, and Google Fonts load from CDNs.
+To create and preview a production build:
+
+```sh
+npm run build
+npm run preview
+```
+
+## Deploy to GitHub Pages
+
+The workflow in `.github/workflows/pages.yml` builds and deploys the site whenever changes are pushed to `main`, or when manually triggered from the Actions tab. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**. Vite uses relative asset URLs so the build works at a GitHub project-site URL.
 
 ## Usage
 
@@ -38,7 +46,12 @@ Then open `http://localhost:8000`. The page must be served over HTTP, not opened
 
 ```text
 MegamanHistory/
+├── .github/
+│   └── workflows/
+│       └── pages.yml
 ├── index.html
+├── package.json
+├── vite.config.js
 ├── css/
 │   ├── base.css
 │   ├── components.css
@@ -47,13 +60,16 @@ MegamanHistory/
 │   ├── data.js
 │   └── audio.js
 ├── src/
-│   └── App.jsx
+│   ├── App.jsx
+│   └── main.jsx
 └── tests/
     └── data.test.js
 ```
 
-- `index.html` provides the React mount point and loads React, Babel, and the JSX entry point.
-- `src/App.jsx` renders and mounts the archive, game rosters, settings, and quiz.
+- `index.html` provides the React mount point and Vite entry point.
+- `src/main.jsx` mounts the app and imports its styles.
+- `src/App.jsx` renders the archive, game rosters, settings, and quiz.
+- `.github/workflows/pages.yml` builds and deploys the site to GitHub Pages.
 - `css/base.css` defines global styles and variables.
 - `css/components.css` styles the HUD, era grid, game archive, and quiz.
 - `css/animations.css` contains reusable visual animations.
@@ -92,7 +108,7 @@ The page theme colors, fonts, and shared visual variables are configured near th
 ## Browser Notes
 
 - A modern browser with JavaScript modules and the Web Audio API is recommended.
-- React, Babel, and Google Fonts are loaded remotely, so an internet connection is needed.
+- Google Fonts are loaded remotely, so an internet connection is needed for those fonts.
 - Google Fonts are loaded remotely. The layout remains usable if those fonts are unavailable.
 - Sound starts only after a browser-supported user interaction.
 
