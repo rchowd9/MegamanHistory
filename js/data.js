@@ -78,7 +78,7 @@ export const ERAS = [
       "Mega Man X3": ["Blizzard Buffalo", "Toxic Seahorse", "Tunnel Rhino", "Volt Catfish", "Crush Crawfish", "Neon Tiger", "Gravity Beetle", "Blast Hornet"],
       "Mega Man X4": ["Web Spider", "Cyber Peacock", "Storm Owl", "Magma Dragoon", "Frost Walrus", "Split Mushroom", "Slash Beast", "Jet Stingray"],
       "Mega Man X5": ["Grizzly Slash", "Duff McWhalen", "Squid Adler", "Izzy Glow", "Dark Necrobat", "The Skiver", "Mattrex", "Axle the Red"],
-      "Mega Man Xtreme": ["Chill Penguin", "Spark Mandrill", "Storm Eagle", "Magna Centipede", "Wire Sponge", "Wheel Gator", "Flame Stag", "Morph Moth"],
+      "Mega Man Xtreme": ["Chill Penguin", "Spark Mandrill", "Storm Eagle", "Magna Centipede", "Armored Armadillo", "Wheel Gator", "Flame Stag", "Morph Moth"],
       "Mega Man X6": ["Commander Yammark", "Ground Scaravich", "Blaze Heatnix", "Blizzard Wolfang", "Rainy Turtloid", "Metal Shark Player", "Shield Sheldon", "Infinity Mijinion"],
       "Mega Man Xtreme 2": ["Blizzard Buffalo", "Toxic Seahorse", "Tunnel Rhino", "Volt Catfish", "Web Spider", "Cyber Peacock", "Storm Owl", "Magma Dragoon"],
       "Mega Man X7": ["Tornado Tonion", "Splash Warfly", "Flame Hyenard", "Ride Boarski", "Snipe Anteator", "Wind Crowrang", "Soldier Stonekong", "Vanishing Gungaroo"],
