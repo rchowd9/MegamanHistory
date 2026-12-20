@@ -14,25 +14,17 @@ An interactive, retro-styled timeline of the Mega Man series. Explore nine major
 
 ## Run Locally
 
-This project uses React and Vite.
+The app uses React and Babel Standalone to transform JSX in the browser, so it can be served as a static site.
 
-### Run the development server
+### Run locally
 
-From the `MegamanHistory` directory, install dependencies and start Vite:
-
-```powershell
-npm install
-npm run dev
-```
-
-To create and preview a production build:
+From the `MegamanHistory` directory:
 
 ```powershell
-npm run build
-npm run preview
+python -m http.server 8000
 ```
 
-Run the roster data checks with `npm test`.
+Then open `http://localhost:8000`. The page must be served over HTTP, not opened directly from `index.html`. React, Babel, and Google Fonts load from CDNs.
 
 ## Usage
 
@@ -101,6 +93,7 @@ The page theme colors, fonts, and shared visual variables are configured near th
 ## Browser Notes
 
 - A modern browser with JavaScript modules and the Web Audio API is recommended.
+- React, Babel, and Google Fonts are loaded remotely, so an internet connection is needed.
 - Google Fonts are loaded remotely. The layout remains usable if those fonts are unavailable.
 - Sound starts only after a browser-supported user interaction.
 
