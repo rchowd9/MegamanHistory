@@ -355,6 +355,18 @@ era-card:hover {
   font-size: 1.05rem;
 }
 
+.game-bosses {
+  margin-top: 0.7rem;
+}
+
+.game-bosses h5 {
+  color: var(--border-cyan);
+  font-family: var(--font-pixel);
+  font-size: 0.55rem;
+  line-height: 1.5;
+  margin-bottom: 0.5rem;
+}
+
 .roster-section {
   margin-bottom: 1.25rem;
   border-top: 2px dashed rgba(0, 229, 255, 0.35);

@@ -7,91 +7,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/base.css" />
-  <link rel="stylesheet" href="css/components.css" />
-  <link rel="stylesheet" href="css/animations.css" />
 </head>
 <body>
-  <div id="crt-overlay" class="crt-overlay"></div>
-
-  <header class="hud-header">
-    <div class="hud-left">
-      <div class="energy-bar-wrap" aria-label="Archives Explored">
-        <span class="hud-label">DATA</span>
-        <div class="energy-bar" id="energy-bar"></div>
-        <span class="hud-count" id="progress-text">0/9</span>
-      </div>
-    </div>
-
-    <div class="hud-center">
-      <h1 class="site-title">MEGA MAN</h1>
-      <p class="site-subtitle">CHRONICLES OF THE BLUE BOMBER</p>
-    </div>
-
-    <div class="hud-right">
-      <button id="toggle-crt" class="hud-btn" type="button">CRT: ON</button>
-      <button id="toggle-sfx" class="hud-btn" type="button">SFX: ON</button>
-    </div>
-  </header>
-
-  <main class="container">
-    <section class="intro-panel">
-      <p>
-        From 1987 to the modern era, Capcom's Blue Bomber has evolved across multiple timelines.
-        Select an era from the <strong>Stage Select</strong> grid below to inspect its history,
-        key releases, and legacy.
-      </p>
-    </section>
-
-    <section class="stage-select-section" aria-label="Era Stage Select">
-      <h2 class="section-heading">STAGE SELECT</h2>
-      <div class="era-grid" id="era-grid"></div>
-    </section>
-
-    <section class="quiz-section" aria-label="Mega Man Trivia Quiz">
-      <h2 class="section-heading">DR. LIGHT'S TRIVIA TEST</h2>
-      <div class="quiz-box" id="quiz-box">
-        <div class="quiz-header">
-          <span id="quiz-progress">QUESTION 1 / 16</span>
-          <span id="quiz-score">SCORE: 0</span>
-        </div>
-        <p id="quiz-question" class="quiz-question"></p>
-        <div id="quiz-options" class="quiz-options"></div>
-        <p id="quiz-feedback" class="quiz-feedback" aria-live="polite"></p>
-        <button id="quiz-next-btn" class="action-btn hidden" type="button">NEXT STAGE</button>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <p>READY! &bull; Modular HTML, CSS &amp; ES6 JavaScript</p>
-  </footer>
-
-  <div id="era-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div class="modal-content">
-      <button id="modal-close" class="modal-close" type="button" aria-label="Close modal">X</button>
-      <div class="modal-badge" id="modal-badge"></div>
-      <h2 id="modal-title" class="modal-title"></h2>
-      <p id="modal-years" class="modal-years"></p>
-      <p id="modal-summary" class="modal-summary"></p>
-
-      <div class="modal-details">
-        <h3>KEY MILESTONES</h3>
-        <ul id="modal-highlights"></ul>
-      </div>
-
-      <div class="modal-details game-summary-section">
-        <h3>GAME ARCHIVE</h3>
-        <div id="modal-games"></div>
-      </div>
-
-      <div class="modal-footer">
-        <span id="modal-protagonist" class="modal-tag"></span>
-        <span id="modal-system" class="modal-tag"></span>
-      </div>
-    </div>
-  </div>
-
-  <script type="module" src="js/main.js"></script>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
 </body>
 </html>

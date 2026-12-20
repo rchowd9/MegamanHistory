@@ -1,0 +1,256 @@
+import { useEffect, useState } from "react";
+import { ERAS, QUIZ } from "../js/data.js";
+import { playBeep, toggleSfx } from "../js/audio.js";
+import "../css/base.css";
+import "../css/components.css";
+import "../css/animations.css";
+
+function ArchiveModal({ era, onClose }) {
+  useEffect(() => {
+    if (!era) return undefined;
+    const handleKeyDown = (event) => {
+      if (event.key === "Escape") onClose();
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [era, onClose]);
+
+  if (!era) return null;
+
+  return (
+    <div
+      id="era-modal"
+      className="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      onClick={(event) => {
+        if (event.target === event.currentTarget) onClose();
+      }}
+    >
+      <div className="modal-content">
+        <button className="modal-close" type="button" aria-label="Close modal" onClick={onClose}>
+          X
+        </button>
+        <div className="modal-badge">ARCHIVE // {era.code}</div>
+        <h2 id="modal-title" className="modal-title">{era.title}</h2>
+        <p className="modal-years">{era.years}</p>
+        <p className="modal-summary">{era.summary}</p>
+
+        <div className="modal-details">
+          <h3>KEY MILESTONES</h3>
+          <ul>
+            {era.highlights.map((highlight) => <li key={highlight}>{highlight}</li>)}
+          </ul>
+        </div>
+
+        <section className="modal-details game-summary-section">
+          <h3>GAME ARCHIVE</h3>
+          <p className="game-archive-intro">
+            {era.title} archive: {era.games.length} {era.games.length === 1 ? "game" : "games"},
+            {" "}from {era.games[0].year}{era.games.length > 1 ? ` through ${era.games[era.games.length - 1].year}` : ""}.
+          </p>
+          {era.games.map((game) => {
+            const bosses = era.bossesByGame?.[game.title];
+            const bossGroup = era.id === "classic" ? "ROBOT MASTERS" : "MAVERICKS";
+            return (
+              <article className="game-summary" key={game.title}>
+                <h4>{game.title} ({game.year})</h4>
+                <p>{game.summary}</p>
+                {bosses && (
+                  <div className="game-bosses">
+                    <h5>{bossGroup}</h5>
+                    <div className="roster-list">
+                      {bosses.map((boss) => <span className="roster-chip" key={boss}>{boss}</span>)}
+                    </div>
+                  </div>
+                )}
+              </article>
+            );
+          })}
+        </section>
+
+        <div className="modal-footer">
+          <span className="modal-tag">{era.protagonist}</span>
+          <span className="modal-tag">{era.system}</span>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function TriviaQuiz() {
+  const [questionIndex, setQuestionIndex] = useState(0);
+  const [score, setScore] = useState(0);
+  const [selectedAnswer, setSelectedAnswer] = useState(null);
+  const [completed, setCompleted] = useState(false);
+  const question = QUIZ[questionIndex];
+
+  function answerQuestion(index) {
+    if (selectedAnswer !== null || completed) return;
+    setSelectedAnswer(index);
+    if (index === question.answer) {
+      setScore((currentScore) => currentScore + 1);
+      playBeep(880, 0.12);
+    } else {
+      playBeep(200, 0.16, "sawtooth");
+    }
+  }
+
+  function advanceQuiz() {
+    playBeep(520, 0.06);
+    if (completed) {
+      setQuestionIndex(0);
+      setScore(0);
+      setSelectedAnswer(null);
+      setCompleted(false);
+    } else if (questionIndex < QUIZ.length - 1) {
+      setQuestionIndex((index) => index + 1);
+      setSelectedAnswer(null);
+    } else {
+      setCompleted(true);
+    }
+  }
+
+  return (
+    <section className="quiz-section" aria-label="Mega Man Trivia Quiz">
+      <h2 className="section-heading">DR. LIGHT&apos;S TRIVIA TEST</h2>
+      <div className="quiz-box">
+        <div className="quiz-header">
+          <span id="quiz-progress">QUESTION {questionIndex + 1} / {QUIZ.length}</span>
+          <span id="quiz-score">SCORE: {score}</span>
+        </div>
+        <p className="quiz-question">
+          {completed ? `MISSION COMPLETE! Final Score: ${score} / ${QUIZ.length}` : question.q}
+        </p>
+        {!completed && (
+          <div className="quiz-options">
+            {question.options.map((option, index) => {
+              const isCorrect = selectedAnswer !== null && index === question.answer;
+              const isWrong = selectedAnswer === index && index !== question.answer;
+              return (
+                <button
+                  className={`option-btn${isCorrect ? " correct" : ""}${isWrong ? " wrong" : ""}`}
+                  type="button"
+                  key={option}
+                  disabled={selectedAnswer !== null}
+                  onClick={() => answerQuestion(index)}
+                >
+                  {option}
+                </button>
+              );
+            })}
+          </div>
+        )}
+        <p className="quiz-feedback" aria-live="polite">
+          {completed
+            ? score === QUIZ.length
+              ? "S-RANK! Dr. Light is proud of you."
+              : "Good work, Maverick Hunter! Try again for an S-Rank."
+            : selectedAnswer === null
+              ? ""
+              : `${selectedAnswer === question.answer ? "CORRECT!" : "MISSED!"} ${question.note}`}
+        </p>
+        {(selectedAnswer !== null || completed) && (
+          <button className="action-btn" type="button" onClick={advanceQuiz}>
+            {completed ? "RETRY QUIZ" : questionIndex < QUIZ.length - 1 ? "NEXT STAGE" : "VIEW RESULTS"}
+          </button>
+        )}
+      </div>
+    </section>
+  );
+}
+
+export default function App() {
+  const [exploredEras, setExploredEras] = useState(() => new Set());
+  const [selectedEra, setSelectedEra] = useState(null);
+  const [crtEnabled, setCrtEnabled] = useState(true);
+  const [sfxEnabled, setSfxEnabled] = useState(true);
+
+  function openEra(era) {
+    playBeep(660, 0.1);
+    setExploredEras((previous) => new Set(previous).add(era.id));
+    setSelectedEra(era);
+  }
+
+  function closeEra() {
+    playBeep(300, 0.06);
+    setSelectedEra(null);
+  }
+
+  function changeCrt() {
+    setCrtEnabled((enabled) => {
+      playBeep(enabled ? 320 : 580, 0.06);
+      return !enabled;
+    });
+  }
+
+  function changeSfx() {
+    setSfxEnabled(toggleSfx());
+  }
+
+  return (
+    <>
+      <div id="crt-overlay" className={`crt-overlay${crtEnabled ? "" : " off"}`} />
+      <header className="hud-header">
+        <div className="hud-left">
+          <div className="energy-bar-wrap" aria-label="Archives Explored">
+            <span className="hud-label">DATA</span>
+            <div className="energy-bar" id="energy-bar">
+              {ERAS.map((era, index) => (
+                <div className={`energy-pip${index < exploredEras.size ? " filled" : ""}`} key={era.id} />
+              ))}
+            </div>
+            <span className="hud-count" id="progress-text">{exploredEras.size}/{ERAS.length}</span>
+          </div>
+        </div>
+        <div className="hud-center">
+          <h1 className="site-title">MEGA MAN</h1>
+          <p className="site-subtitle">CHRONICLES OF THE BLUE BOMBER</p>
+        </div>
+        <div className="hud-right">
+          <button id="toggle-crt" className="hud-btn" type="button" onClick={changeCrt}>
+            CRT: {crtEnabled ? "ON" : "OFF"}
+          </button>
+          <button id="toggle-sfx" className="hud-btn" type="button" onClick={changeSfx}>
+            SFX: {sfxEnabled ? "ON" : "OFF"}
+          </button>
+        </div>
+      </header>
+
+      <main className="container">
+        <section className="intro-panel">
+          <p>
+            From 1987 to the modern era, Capcom&apos;s Blue Bomber has evolved across multiple timelines.
+            Select an era from the <strong>Stage Select</strong> grid below to inspect its history,
+            key releases, and legacy.
+          </p>
+        </section>
+        <section className="stage-select-section" aria-label="Era Stage Select">
+          <h2 className="section-heading">STAGE SELECT</h2>
+          <div className="era-grid" id="era-grid">
+            {ERAS.map((era) => (
+              <button
+                type="button"
+                className={`era-card${exploredEras.has(era.id) ? " explored" : ""}`}
+                key={era.id}
+                onMouseEnter={() => playBeep(440, 0.04)}
+                onClick={() => openEra(era)}
+              >
+                <div className="era-icon">{era.code}</div>
+                <h3>{era.title}</h3>
+                <p className="era-years">{era.years}</p>
+                <p className="era-desc">{era.shortDesc}</p>
+              </button>
+            ))}
+          </div>
+        </section>
+        <TriviaQuiz />
+      </main>
+      <footer className="site-footer">
+        <p>READY! &bull; React, CSS &amp; JavaScript</p>
+      </footer>
+      <ArchiveModal era={selectedEra} onClose={closeEra} />
+    </>
+  );
+}
