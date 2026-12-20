@@ -22,7 +22,7 @@ export const ERAS = [
       { title: "Mega Man 6", year: "1993", summary: "The final NES numbered entry introduces the Rush Jet and Power adapters for alternate movement and combat. Mega Man battles competitors in a robot tournament before uncovering Dr. Wily's control of the contest." },
       { title: "Mega Man 7", year: "1995", summary: "The SNES debut delivers larger sprites, animated-style cutscenes, and a support shop for permanent upgrades. Mega Man and Bass pursue the robots released after Dr. Wily's latest jailbreak." },
       { title: "Mega Man 8", year: "1996", summary: "On PlayStation and Saturn, hand-drawn cutscenes and CD-quality audio emphasize a mystery involving mysterious Evil Energy. Mega Man travels worldwide while Duo arrives to destroy the corrupting alien substance." },
-      { title: "Mega Man & Bass", year: "1998", summary: "Two distinct heroes take separate routes through a Robot Master crisis: Mega Man combines mobility and Rush support, while Bass relies on rapid-fire shots and dashing. King, the mysterious Robot Master leader, is the central opposing force." },
+      { title: "Mega Man & Bass", year: "1998 (Japan), 2003 (North America)", summary: "Two distinct heroes take separate routes through a Robot Master crisis: Mega Man combines mobility and Rush support, while Bass relies on rapid-fire shots and dashing. King, the mysterious Robot Master leader, is the central opposing force." },
       { title: "Mega Man 9", year: "2008", summary: "A deliberate NES-style revival restores 8-bit visuals, tight weapon resources, and brutal challenge rooms. Dr. Light is blamed for a Robot Master revolt, prompting Mega Man to investigate and clear his creator's name." },
       { title: "Mega Man 10", year: "2010", summary: "A Roboenza virus drives robots into worldwide rampages, leading Mega Man and Proto Man to oppose the outbreak. Bass becomes playable through DLC, with weapon selection and specialized abilities reshaping each route." },
       { title: "Mega Man 11", year: "2018", summary: "Modern 2D animation and a gear-based power system modernize the Classic formula. Speed Gear and Power Gear enable temporary slow motion or stronger attacks, while Dr. Wily weaponizes a prototype of the same technology." }
@@ -56,7 +56,7 @@ export const ERAS = [
       "Mega Man X (1993) debuted on SNES with dashing, wall-kicking, and hidden Light Capsules.",
       "Zero became a playable hero with close-range Z-Saber combat in X3 and X4.",
       "Dynamic stage changes occurred depending on which Mavericks were defeated first.",
-      "Expanded the series' narrative depth across 8 mainline installments."
+      "Expanded the series' narrative depth across 8 numbered installments, with portable reinterpretations like Maverick Hunter X."
     ],
     games: [
       { title: "Mega Man X", year: "1993", summary: "The SNES origin introduced dashing, wall-kicking, armor capsules, and a darker version of Mega Man's world. X and Zero oppose Sigma's rebellion and reveal the first major consequences of Reploids gaining independent will." },
@@ -66,7 +66,8 @@ export const ERAS = [
       { title: "Mega Man X5", year: "2000", summary: "The Hunters race to stop Eurasia from crashing into Earth while their friends suffer an increasingly dangerous virus. Zero's alternate fate and X's rescue mission create a pivotal turning point for the series." },
       { title: "Mega Man X6", year: "2001", summary: "A world shattered by the Eurasia incident now faces Nightmare Phenomena created by an unstable virus. X pursues the source while confronting a new generation of enemies and uncertain rumors about Zero." },
       { title: "Mega Man X7", year: "2003", summary: "Axl joins X and Zero as a copy-capable Maverick Hunter who can borrow enemy forms. The game combines side-scrolling stages with 3D segments in its investigation of the Red Alert Syndicate." },
-      { title: "Mega Man X8", year: "2004", summary: "X, Zero, and Axl form a navigable three-character team against the Jakob Project and Lumine's agenda. Interceptable command systems and character-specific combat provide a 2.5D finale to the conflict on the Moon." }
+      { title: "Mega Man X8", year: "2004", summary: "X, Zero, and Axl form a navigable three-character team against the Jakob Project and Lumine's agenda. Interceptable command systems and character-specific combat provide a 2.5D finale to the conflict on the Moon." },
+      { title: "Mega Man: Maverick Hunter X", year: "2005", summary: "This PSP remake retells the original Mega Man X with updated 3D visuals, animated story scenes, and voice acting. Its unlockable Vile Mode adds a separate campaign starring X's armored rival." }
     ],
     bossesByGame: {
       "Mega Man X": ["Chill Penguin", "Spark Mandrill", "Armored Armadillo", "Launch Octopus", "Boomer Kuwanger", "Sting Chameleon", "Storm Eagle", "Flame Mammoth"],
@@ -76,7 +77,8 @@ export const ERAS = [
       "Mega Man X5": ["Grizzly Slash", "Duff McWhalen", "Squid Adler", "Izzy Glow", "Dark Necrobat", "The Skiver", "Mattrex", "Axle the Red"],
       "Mega Man X6": ["Commander Yammark", "Ground Scaravich", "Blaze Heatnix", "Blizzard Wolfang", "Rainy Turtloid", "Metal Shark Player", "Shield Sheldon", "Infinity Mijinion"],
       "Mega Man X7": ["Tornado Tonion", "Splash Warfly", "Flame Hyenard", "Ride Boarski", "Snipe Anteator", "Wind Crowrang", "Soldier Stonekong", "Vanishing Gungaroo"],
-      "Mega Man X8": ["Optic Sunflower", "Dark Mantis", "Gigabolt Man-O-War", "Avalanche Yeti", "Burn Rooster", "Earthrock Trilobyte", "Bamboo Pandamonium", "Gravity Antonion"]
+      "Mega Man X8": ["Optic Sunflower", "Dark Mantis", "Gigabolt Man-O-War", "Avalanche Yeti", "Burn Rooster", "Earthrock Trilobyte", "Bamboo Pandamonium", "Gravity Antonion"],
+      "Mega Man: Maverick Hunter X": ["Chill Penguin", "Spark Mandrill", "Armored Armadillo", "Launch Octopus", "Boomer Kuwanger", "Sting Chameleon", "Storm Eagle", "Flame Mammoth"]
     },
     protagonist: "HERO: X & ZERO",
     system: "ORIGIN: SNES"

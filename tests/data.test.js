@@ -3,8 +3,13 @@ import test from "node:test";
 import { ERAS } from "../js/data.js";
 
 test("every Classic and Mega Man X archive game has its full stage-boss roster", () => {
-  const expectedGameCounts = { classic: 12, x: 8 };
+  const expectedGameCounts = { classic: 12, x: 9 };
   const expectedBossCounts = { classic: 8, x: 8 };
+
+  const classic = ERAS.find((entry) => entry.id === "classic");
+  const x = ERAS.find((entry) => entry.id === "x");
+  assert.ok(classic?.games.some((game) => game.title === "Mega Man & Bass"));
+  assert.ok(x?.games.some((game) => game.title === "Mega Man: Maverick Hunter X"));
 
   for (const [eraId, expectedGameCount] of Object.entries(expectedGameCounts)) {
     const era = ERAS.find((entry) => entry.id === eraId);
