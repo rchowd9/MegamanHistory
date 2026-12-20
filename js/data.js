@@ -39,7 +39,7 @@ export const ERAS = [
       "Mega Man & Bass": ["Dynamo Man", "Cold Man", "Ground Man", "Pirate Man", "Burner Man", "Magic Man", "Tengu Man", "Astro Man"],
       "Mega Man 9": ["Concrete Man", "Tornado Man", "Splash Woman", "Plug Man", "Jewel Man", "Hornet Man", "Magma Man", "Galaxy Man"],
       "Mega Man 10": ["Blade Man", "Pump Man", "Commando Man", "Chill Man", "Sheep Man", "Strike Man", "Nitro Man", "Solar Man"],
-      "Mega Man 11": ["Block Man", "Fuse Man", "Blast Man", "Acid Man", "Tundra Man", "Torch Man", "螺旋 Man", "Bounce Man"]
+      "Mega Man 11": ["Block Man", "Fuse Man", "Blast Man", "Acid Man", "Tundra Man", "Torch Man", "Impact Man", "Bounce Man"]
     },
     protagonist: "HERO: MEGA MAN (ROCK)",
     system: "ORIGIN: NES"
@@ -70,9 +70,9 @@ export const ERAS = [
     ],
     bossesByGame: {
       "Mega Man X": ["Chill Penguin", "Spark Mandrill", "Armored Armadillo", "Launch Octopus", "Boomer Kuwanger", "Sting Chameleon", "Storm Eagle", "Flame Mammoth"],
-      "Mega Man X2": ["Wheel Gator", "Bubble Crab", "Flame Stag", "Morph Moth", "Magna Centipede", " the Crystal Snail", "Overdrive Ostrich", "Wire Sponge"],
+      "Mega Man X2": ["Wheel Gator", "Bubble Crab", "Flame Stag", "Morph Moth", "Magna Centipede", "Crystal Snail", "Overdrive Ostrich", "Wire Sponge"],
       "Mega Man X3": ["Blizzard Buffalo", "Toxic Seahorse", "Tunnel Rhino", "Volt Catfish", "Crush Crawfish", "Neon Tiger", "Gravity Beetle", "Blast Hornet"],
-      "Mega Man X4": ["Web Spider", "Cyber Peacock", "Storm Owl", "Magma Dragoon", "Frost Walrus", "Jungle", "Slash Beast", "Jet Stingray"],
+      "Mega Man X4": ["Web Spider", "Cyber Peacock", "Storm Owl", "Magma Dragoon", "Frost Walrus", "Split Mushroom", "Slash Beast", "Jet Stingray"],
       "Mega Man X5": ["Grizzly Slash", "Duff McWhalen", "Squid Adler", "Izzy Glow", "Dark Necrobat", "The Skiver", "Mattrex", "Axle the Red"],
       "Mega Man X6": ["Commander Yammark", "Ground Scaravich", "Blaze Heatnix", "Blizzard Wolfang", "Rainy Turtloid", "Metal Shark Player", "Shield Sheldon", "Infinity Mijinion"],
       "Mega Man X7": ["Tornado Tonion", "Splash Warfly", "Flame Hyenard", "Ride Boarski", "Snipe Anteator", "Wind Crowrang", "Soldier Stonekong", "Vanishing Gungaroo"],
