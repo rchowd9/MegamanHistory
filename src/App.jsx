@@ -1,9 +1,7 @@
-import { useEffect, useState } from "react";
 import { ERAS, QUIZ } from "../js/data.js";
 import { playBeep, toggleSfx } from "../js/audio.js";
-import "../css/base.css";
-import "../css/components.css";
-import "../css/animations.css";
+
+const { useEffect, useState } = React;
 
 function ArchiveModal({ era, onClose }) {
   useEffect(() => {
@@ -252,3 +250,5 @@ export default function App() {
     </>
   );
 }
+
+ReactDOM.createRoot(document.getElementById("root")).render(<App />);
