@@ -27,20 +27,20 @@ export const ERAS = [
       { title: "Mega Man 10", year: "2010", summary: "A Roboenza virus drives robots into worldwide rampages, leading Mega Man and Proto Man to oppose the outbreak. Bass becomes playable through DLC, with weapon selection and specialized abilities reshaping each route." },
       { title: "Mega Man 11", year: "2018", summary: "Modern 2D animation and a gear-based power system modernize the Classic formula. Speed Gear and Power Gear enable temporary slow motion or stronger attacks, while Dr. Wily weaponizes a prototype of the same technology." }
     ],
-    robotMasters: [
-      "Cut Man",
-      "Guts Man",
-      "Ice Man",
-      "Bomb Man",
-      "Fire Man",
-      "Elec Man",
-      "Metal Man",
-      "Wood Man",
-      "Crash Man",
-      "Heat Man",
-      "Quick Man",
-      "Flash Man"
-    ],
+    bossesByGame: {
+      "Mega Man": ["Cut Man", "Guts Man", "Ice Man", "Bomb Man", "Fire Man", "Elec Man"],
+      "Mega Man 2": ["Metal Man", "Air Man", "Bubble Man", "Quick Man", "Crash Man", "Flash Man", "Heat Man", "Wood Man"],
+      "Mega Man 3": ["Needle Man", "Magnet Man", "Gemini Man", "Hard Man", "Top Man", "Snake Man", "Spark Man", "Shadow Man"],
+      "Mega Man 4": ["Bright Man", "Toad Man", "Drill Man", "Pharaoh Man", "Ring Man", "Dust Man", "Dive Man", "Skull Man"],
+      "Mega Man 5": ["Gravity Man", "Wave Man", "Stone Man", "Gyro Man", "Star Man", "Charge Man", "Napalm Man", "Crystal Man"],
+      "Mega Man 6": ["Blizzard Man", "Centaur Man", "Flame Man", "Knight Man", "Plant Man", "Tomahawk Man", "Wind Man", "Yamato Man"],
+      "Mega Man 7": ["Freeze Man", "Junk Man", "Burst Man", "Cloud Man", "Spring Man", "Slash Man", "Shade Man", "Turbo Man"],
+      "Mega Man 8": ["Tengu Man", "Astro Man", "Sword Man", "Search Man", "Frost Man", "Clown Man", "Grenade Man", "Aqua Man"],
+      "Mega Man & Bass": ["Dynamo Man", "Cold Man", "Ground Man", "Pirate Man", "Burner Man", "Magic Man", "Tengu Man", "Astro Man"],
+      "Mega Man 9": ["Concrete Man", "Tornado Man", "Splash Woman", "Plug Man", "Jewel Man", "Hornet Man", "Magma Man", "Galaxy Man"],
+      "Mega Man 10": ["Blade Man", "Pump Man", "Commando Man", "Chill Man", "Sheep Man", "Strike Man", "Nitro Man", "Solar Man"],
+      "Mega Man 11": ["Block Man", "Fuse Man", "Blast Man", "Acid Man", "Tundra Man", "Torch Man", "螺旋 Man", "Bounce Man"]
+    },
     protagonist: "HERO: MEGA MAN (ROCK)",
     system: "ORIGIN: NES"
   },
@@ -68,16 +68,16 @@ export const ERAS = [
       { title: "Mega Man X7", year: "2003", summary: "Axl joins X and Zero as a copy-capable Maverick Hunter who can borrow enemy forms. The game combines side-scrolling stages with 3D segments in its investigation of the Red Alert Syndicate." },
       { title: "Mega Man X8", year: "2004", summary: "X, Zero, and Axl form a navigable three-character team against the Jakob Project and Lumine's agenda. Interceptable command systems and character-specific combat provide a 2.5D finale to the conflict on the Moon." }
     ],
-    mavericks: [
-      "Chill Penguin",
-      "Storm Eagle",
-      "Flame Mammoth",
-      "Spark Mandrill",
-      "Armored Armadillo",
-      "Launch Octopus",
-      "Boomer Kuwanger",
-      "Sting Chameleon"
-    ],
+    bossesByGame: {
+      "Mega Man X": ["Chill Penguin", "Spark Mandrill", "Armored Armadillo", "Launch Octopus", "Boomer Kuwanger", "Sting Chameleon", "Storm Eagle", "Flame Mammoth"],
+      "Mega Man X2": ["Wheel Gator", "Bubble Crab", "Flame Stag", "Morph Moth", "Magna Centipede", " the Crystal Snail", "Overdrive Ostrich", "Wire Sponge"],
+      "Mega Man X3": ["Blizzard Buffalo", "Toxic Seahorse", "Tunnel Rhino", "Volt Catfish", "Crush Crawfish", "Neon Tiger", "Gravity Beetle", "Blast Hornet"],
+      "Mega Man X4": ["Web Spider", "Cyber Peacock", "Storm Owl", "Magma Dragoon", "Frost Walrus", "Jungle", "Slash Beast", "Jet Stingray"],
+      "Mega Man X5": ["Grizzly Slash", "Duff McWhalen", "Squid Adler", "Izzy Glow", "Dark Necrobat", "The Skiver", "Mattrex", "Axle the Red"],
+      "Mega Man X6": ["Commander Yammark", "Ground Scaravich", "Blaze Heatnix", "Blizzard Wolfang", "Rainy Turtloid", "Metal Shark Player", "Shield Sheldon", "Infinity Mijinion"],
+      "Mega Man X7": ["Tornado Tonion", "Splash Warfly", "Flame Hyenard", "Ride Boarski", "Snipe Anteator", "Wind Crowrang", "Soldier Stonekong", "Vanishing Gungaroo"],
+      "Mega Man X8": ["Optic Sunflower", "Dark Mantis", "Gigabolt Man-O-War", "Avalanche Yeti", "Burn Rooster", "Earthrock Trilobyte", "Bamboo Pandamonium", "Gravity Antonion"]
+    },
     protagonist: "HERO: X & ZERO",
     system: "ORIGIN: SNES"
   },
