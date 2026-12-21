@@ -43,7 +43,7 @@ export const ERAS = [
     },
     villainsByGame: {
       "Mega Man": { main: ["Dr. Wily"], side: ["Copy Robot", "Yellow Devil"] },
-      "Mega Man 2": { main: ["Dr. Wily"], side: ["Mecha Dragon", "Wood Man"] },
+      "Mega Man 2": { main: ["Dr. Wily"], side: ["Mecha Dragon"] },
       "Mega Man 3": { main: ["Dr. Wily"], side: ["Proto Man", "Break Man", "Doc Robots"] },
       "Mega Man 4": { main: ["Dr. Wily"], side: ["Dr. Cossack", "Cossack Catcher", "Ring Man"] },
       "Mega Man 5": { main: ["Dr. Wily"], side: ["Proto Man Impostor", "Dark Man", "Crystal Man"] },
