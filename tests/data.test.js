@@ -34,6 +34,29 @@ test("every Classic and Mega Man X archive game has its full stage-boss roster",
   }
 });
 
+test("every archive game has main and side villain entries", () => {
+  for (const era of ERAS) {
+    assert.ok(era.villainsByGame, `Missing villain archive for ${era.title}`);
+
+    for (const game of era.games) {
+      const villains = era.villainsByGame[game.title];
+      assert.ok(villains, `Missing villains for ${game.title}`);
+      assert.ok(Array.isArray(villains.main) && villains.main.length > 0, `Missing main villain for ${game.title}`);
+      assert.ok(Array.isArray(villains.side), `Missing side villains for ${game.title}`);
+      assert.ok(
+        [...villains.main, ...villains.side].every((villain) => villain.trim().length > 0),
+        `Empty villain name in ${game.title}`
+      );
+    }
+
+    assert.deepEqual(
+      Object.keys(era.villainsByGame).sort(),
+      era.games.map((game) => game.title).sort(),
+      `Unexpected or missing villain archive in ${era.title}`
+    );
+  }
+});
+
 test("the Game Boy World archive lists all five handheld games", () => {
   const gameBoyEra = ERAS.find((entry) => entry.id === "world");
   assert.ok(gameBoyEra, "Missing Game Boy era");
