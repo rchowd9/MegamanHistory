@@ -41,6 +41,20 @@ export const ERAS = [
       "Mega Man 10": ["Blade Man", "Pump Man", "Commando Man", "Chill Man", "Sheep Man", "Strike Man", "Nitro Man", "Solar Man"],
       "Mega Man 11": ["Block Man", "Fuse Man", "Blast Man", "Acid Man", "Tundra Man", "Torch Man", "Impact Man", "Bounce Man"]
     },
+    villainsByGame: {
+      "Mega Man": { main: ["Dr. Wily"], side: ["Copy Robot", "Yellow Devil"] },
+      "Mega Man 2": { main: ["Dr. Wily"], side: ["Mecha Dragon", "Wood Man"] },
+      "Mega Man 3": { main: ["Dr. Wily"], side: ["Proto Man", "Break Man", "Doc Robots"] },
+      "Mega Man 4": { main: ["Dr. Wily"], side: ["Dr. Cossack", "Cossack Catcher", "Ring Man"] },
+      "Mega Man 5": { main: ["Dr. Wily"], side: ["Proto Man Impostor", "Dark Man", "Crystal Man"] },
+      "Mega Man 6": { main: ["Mr. X (Dr. Wily)"], side: ["Tomahawk Man", "Knight Man", "Centaur Man"] },
+      "Mega Man 7": { main: ["Dr. Wily"], side: ["Bass", "Treble", "Shade Man"] },
+      "Mega Man 8": { main: ["Dr. Wily"], side: ["Bass", "Treble", "Evil Energy"] },
+      "Mega Man & Bass": { main: ["King"], side: ["Bass", "Treble", "Dr. Wily"] },
+      "Mega Man 9": { main: ["Dr. Wily"], side: ["Fake Roll", "Concrete Man", "Dr. Light (framed)"] },
+      "Mega Man 10": { main: ["Dr. Wily"], side: ["Bass", "Proto Man", "Sheep Man"] },
+      "Mega Man 11": { main: ["Dr. Wily"], side: ["Block Man", "Tundra Man", "Yellow Devil"] }
+    },
     protagonist: "HERO: MEGA MAN (ROCK)",
     system: "ORIGIN: NES"
   },
@@ -85,6 +99,19 @@ export const ERAS = [
       "Mega Man X8": ["Optic Sunflower", "Dark Mantis", "Gigabolt Man-O-War", "Avalanche Yeti", "Burn Rooster", "Earthrock Trilobyte", "Bamboo Pandamonium", "Gravity Antonion"],
       "Mega Man: Maverick Hunter X": ["Chill Penguin", "Spark Mandrill", "Armored Armadillo", "Launch Octopus", "Boomer Kuwanger", "Sting Chameleon", "Storm Eagle", "Flame Mammoth"]
     },
+    villainsByGame: {
+      "Mega Man X": { main: ["Sigma"], side: ["Vile", "Velguarder", "Sting Chameleon"] },
+      "Mega Man X2": { main: ["Sigma"], side: ["X-Hunters (Serges, Agile, Violen)", "Counter Hunter Velguarder"] },
+      "Mega Man X3": { main: ["Dr. Doppler", "Sigma"], side: ["Vile", "Bit", "Byte", "Mac"] },
+      "Mega Man X4": { main: ["General", "Sigma"], side: ["Repliforce", "Colonel", "Double", "Magma Dragoon"] },
+      "Mega Man X5": { main: ["Sigma"], side: ["Zero Virus", "Dynamo", "Maverick Hunters' Warlords"] },
+      "Mega Man Xtreme": { main: ["Sigma"], side: ["Vile", "Berkana", "Gareth"] },
+      "Mega Man X6": { main: ["Sigma"], side: ["High Max", "Gate", "Nightmare Virus"] },
+      "Mega Man Xtreme 2": { main: ["Berkana", "Gareth"], side: ["Sigma Virus", "Zain", "Geemel"] },
+      "Mega Man X7": { main: ["Red"], side: ["Sigma", "Axl copy", "Soldier Stonekong"] },
+      "Mega Man X8": { main: ["Lumine"], side: ["Sigma", "Vile", "Palettes"] },
+      "Mega Man: Maverick Hunter X": { main: ["Sigma"], side: ["Vile", "Velguarder"] }
+    },
     protagonist: "HERO: X & ZERO",
     system: "ORIGIN: SNES"
   },
@@ -106,6 +133,11 @@ export const ERAS = [
       { title: "The Misadventures of Tron Bonne", year: "1999", summary: "This character-focused prequel follows Tron Bonne as she uses the Servbots to rescue her brothers and pay off their debt. Shopping, vehicle construction, robberies, and puzzle-driven missions reveal the Bonne family's resourceful side." },
       { title: "Mega Man Legends 2", year: "2000", summary: "Volnutt leaves Kattelox to join Roll's search for the legendary Mother Lode. Larger ruins, stronger weapons, and a growing mystery around the Carbon population lead toward a climactic expedition and an unresolved cliffhanger." }
     ],
+    villainsByGame: {
+      "Mega Man Legends": { main: ["The Master"], side: ["Tron Bonne", "Teisel Bonne", "Bon Bonne", "Servbots"] },
+      "The Misadventures of Tron Bonne": { main: ["Lex Loath"], side: ["Teisel Bonne", "Bon Bonne", "Tumbleweed"] },
+      "Mega Man Legends 2": { main: ["Sera"], side: ["Tron Bonne", "Gatz", "Glyde", "Geo"] }
+    },
     protagonist: "HERO: MEGA MAN VOLNUTT",
     system: "ORIGIN: PS1"
   },
@@ -130,6 +162,14 @@ export const ERAS = [
       { title: "Mega Man Battle Network 5", year: "2004", summary: "Nebula occupies LAN's network, so MegaMan leads Liberation Missions through enemy-controlled panels. Team Navi partners and paired team actions make tactical control and chip timing central to the campaign." },
       { title: "Mega Man Battle Network 6", year: "2006", summary: "Lan relocates to Cyber City and gains Cross transformations that combine MegaMan with Beast Out abilities. The concluding chapter expands link systems while bringing old rivals and new threats into its network crisis." }
     ],
+    villainsByGame: {
+      "Mega Man Battle Network": { main: ["LifeVirus"], side: ["Mr. Match", "FireMan.EXE", "Bass.EXE", "WWW"] },
+      "Mega Man Battle Network 2": { main: ["Gospel"], side: ["ShadeMan.EXE", "FreezeMan.EXE", "AirMan.EXE", "Thugs"] },
+      "Mega Man Battle Network 3": { main: ["Alpha"], side: ["Bass.EXE", "Dr. Wily", "BubbleMan.EXE", "World Three"] },
+      "Mega Man Battle Network 4": { main: ["Nebula Grey"], side: ["ShadeMan.EXE", "Dark Chip Syndicate", "LaserMan.EXE"] },
+      "Mega Man Battle Network 5": { main: ["Nebula"], side: ["Dark MegaMan", "ShadeMan.EXE", "Laserman.EXE", "CosmoMan.EXE"] },
+      "Mega Man Battle Network 6": { main: ["Professor"], side: ["Bass.EXE", "Colonel.EXE", "Falzar or Gregar", "WWW remnants"] }
+    },
     protagonist: "HERO: LAN & MEGAMAN.EXE",
     system: "ORIGIN: GBA"
   },
@@ -152,6 +192,12 @@ export const ERAS = [
       { title: "Mega Man Zero 3", year: "2004", summary: "Omega emerges alongside the long-imprisoned Dr. Weil, exposing the true designers of the modern world. Weapon chips, cyber-shield systems, and secret mission objectives deepen a story of inherited responsibility." },
       { title: "Mega Man Zero 4", year: "2005", summary: "Dr. Weil creates a makeshift human refuge named Area Zero and begins the Ragnarok project above Earth. Zero mounts a final Resistance campaign that resolves the struggle over Neo Arcadia and Weil's immortality." }
     ],
+    villainsByGame: {
+      "Mega Man Zero": { main: ["Copy X"], side: ["Harpuia", "Fefnir", "Leviathan", "Phantom"] },
+      "Mega Man Zero 2": { main: ["Elpizo"], side: ["Eight Gentle Judges", "Harpuia", "Sage Harpuia"] },
+      "Mega Man Zero 3": { main: ["Omega", "Dr. Weil"], side: ["Copy X MK.II", "Dark Elf", "Omega body"] },
+      "Mega Man Zero 4": { main: ["Dr. Weil"], side: ["Craft", "Ragnarok", "Trete"] }
+    },
     protagonist: "HERO: ZERO",
     system: "ORIGIN: GBA"
   },
@@ -173,6 +219,11 @@ export const ERAS = [
       { title: "Mega Man Star Force 2", year: "2007", summary: "Ancient Murian technology and a new group of EM entities split Earth between restoration and destruction. Tribe transformations replace simple forms with elemental identities tied to cards and combat abilities." },
       { title: "Mega Man Star Force 3", year: "2008", summary: "Meteor G and Dealer expose a new form of corrupted EM energy called Noise. Geo can sacrifice stability for powerful Noise Changes while Brother links, Finalized forms, and hidden quests shape the conclusion." }
     ],
+    villainsByGame: {
+      "Mega Man Star Force": { main: ["Cepheus", "FM King"], side: ["Cancer", "Wolf", "Taurus", "Pegasus"] },
+      "Mega Man Star Force 2": { main: ["Le Mu"], side: ["Dark Phantom", "Rogue", "Hyde", "Solo"] },
+      "Mega Man Star Force 3": { main: ["Meteor G", "Mr. King"], side: ["Dealer", "Sirius", "Jack Corvus", "Queen Virgo"] }
+    },
     protagonist: "HERO: GEO STELAR",
     system: "ORIGIN: NINTENDO DS"
   },
@@ -194,6 +245,9 @@ export const ERAS = [
     games: [
       { title: "Mega Man ZX", year: "2006", summary: "Vent or Aile combines Model X and Model Z into a powered Mega Man to recover stolen Biometal data. Interconnected maps, selectable forms, and branching routes evolve the exploration and boss structure of the Zero formula." }
     ],
+    villainsByGame: {
+      "Mega Man ZX": { main: ["Serpent"], side: ["Prometheus", "Pandora", "Leviathan", "Hivolt"] }
+    },
     protagonist: "HERO: VENT & AILE",
     system: "ORIGIN: NINTENDO DS"
   },
@@ -215,6 +269,9 @@ export const ERAS = [
     games: [
       { title: "Mega Man ZX Advent", year: "2007", summary: "Grey or Ashe gains Model A and can absorb defeated Pseudoroids to use their weapons and mobility. Boss-focused transformation, rival Hunters, and choices involving fate lead to the climactic end of the ZX timeline." }
     ],
+    villainsByGame: {
+      "Mega Man ZX Advent": { main: ["Albert"], side: ["Prometheus", "Pandora", "Siarnaq", "Master Thomas"] }
+    },
     protagonist: "HERO: GREY & ASHE",
     system: "ORIGIN: NINTENDO DS"
   },
@@ -239,6 +296,13 @@ export const ERAS = [
       { title: "Mega Man IV", year: "1993", summary: "The Game Boy entry brings Mega Man's Charge Shot and Ballade to a new set of handheld trials. Dr. Cossack appears again as a mysterious rival before Mega Man discovers the influence of Dr. Wily." },
       { title: "Mega Man V", year: "1994", summary: "Mega Man leaves conventional Robot Masters behind to battle the alien Stardroids and their planetary leader Terra. Mega Arms replaces copied weapons, providing a portable finale built around earned new combat techniques." }
     ],
+    villainsByGame: {
+      "Mega Man: Dr. Wily's Revenge": { main: ["Dr. Wily"], side: ["Enker", "Cut Man", "Ice Man", "Fire Man"] },
+      "Mega Man II": { main: ["Dr. Wily"], side: ["Quint", "Enker", "Crash Man", "Air Man"] },
+      "Mega Man III": { main: ["Dr. Wily"], side: ["Punk", "Gamma", "Shadow Man", "Snake Man"] },
+      "Mega Man IV": { main: ["Dr. Wily"], side: ["Ballade", "Dr. Cossack", "Bright Man", "Dust Man"] },
+      "Mega Man V": { main: ["Terra"], side: ["Stardroids", "Mercury", "Venus", "Dr. Wily"] }
+    },
     protagonist: "HERO: MEGA MAN (ROCK)",
     system: "ORIGIN: GAME BOY"
   }

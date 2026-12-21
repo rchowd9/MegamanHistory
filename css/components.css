@@ -388,6 +388,31 @@ era-card:hover {
   font-size: 1.05rem;
 }
 
+.game-villains {
+  display: grid;
+  gap: 0.7rem;
+  margin-top: 0.7rem;
+  padding-top: 0.7rem;
+  border-top: 1px dashed rgba(0, 229, 255, 0.3);
+}
+
+.game-villains h5 {
+  color: #ffdf58;
+  font-family: var(--font-pixel);
+  font-size: 0.55rem;
+  line-height: 1.5;
+  margin-bottom: 0.5rem;
+}
+
+.villain-chip {
+  border-color: #9f466e;
+}
+
+.main-villain {
+  border-color: #ffdf58;
+  color: #ffdf58;
+}
+
 .modal-footer {
   display: flex;
   flex-wrap: wrap;

@@ -49,6 +49,7 @@ function ArchiveModal({ era, onClose }) {
           </p>
           {era.games.map((game) => {
             const bosses = era.bossesByGame?.[game.title];
+            const villains = era.villainsByGame?.[game.title];
             const bossGroup = era.id === "classic" ? "ROBOT MASTERS" : "MAVERICKS";
             return (
               <article className="game-summary" key={game.title}>
@@ -60,6 +61,24 @@ function ArchiveModal({ era, onClose }) {
                     <div className="roster-list">
                       {bosses.map((boss) => <span className="roster-chip" key={boss}>{boss}</span>)}
                     </div>
+                  </div>
+                )}
+                {villains && (
+                  <div className="game-villains">
+                    <div>
+                      <h5>MAIN VILLAIN</h5>
+                      <div className="roster-list">
+                        {villains.main.map((villain) => <span className="roster-chip villain-chip main-villain" key={villain}>{villain}</span>)}
+                      </div>
+                    </div>
+                    {villains.side.length > 0 && (
+                      <div>
+                        <h5>SIDE VILLAINS</h5>
+                        <div className="roster-list">
+                          {villains.side.map((villain) => <span className="roster-chip villain-chip" key={villain}>{villain}</span>)}
+                        </div>
+                      </div>
+                    )}
                   </div>
                 )}
               </article>
