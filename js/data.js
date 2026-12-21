@@ -46,14 +46,14 @@ export const ERAS = [
       "Mega Man 2": { main: ["Dr. Wily"], side: ["Mecha Dragon"] },
       "Mega Man 3": { main: ["Dr. Wily"], side: ["Proto Man", "Break Man", "Doc Robots"] },
       "Mega Man 4": { main: ["Dr. Wily"], side: ["Dr. Cossack", "Cossack Catcher"] },
-      "Mega Man 5": { main: ["Dr. Wily"], side: ["Proto Man Impostor", "Dark Man", "Crystal Man"] },
+      "Mega Man 5": { main: ["Dr. Wily"], side: ["Proto Man Impostor", "Dark Man"] },
       "Mega Man 6": { main: ["Mr. X (Dr. Wily)"], side: ["Metonger Z", "Rounder II", "Power Piston"] },
       "Mega Man 7": { main: ["Dr. Wily"], side: ["Bass", "Treble"] },
       "Mega Man 8": { main: ["Dr. Wily"], side: ["Bass", "Treble", "Evil Energy"] },
       "Mega Man & Bass": { main: ["King"], side: ["Bass", "Treble", "Dr. Wily"] },
-      "Mega Man 9": { main: ["Dr. Wily"], side: ["Fake Roll", "Concrete Man", "Dr. Light (framed)"] },
-      "Mega Man 10": { main: ["Dr. Wily"], side: ["Bass", "Proto Man", "Sheep Man"] },
-      "Mega Man 11": { main: ["Dr. Wily"], side: ["Block Man", "Tundra Man", "Yellow Devil"] }
+      "Mega Man 9": { main: ["Dr. Wily"], side: ["Fake Roll", "Dr. Light (framed)"] },
+      "Mega Man 10": { main: ["Dr. Wily"], side: ["Bass", "Proto Man"] },
+      "Mega Man 11": { main: ["Dr. Wily"], side: ["Yellow Devil", "Mawverne"] }
     },
     protagonist: "HERO: MEGA MAN (ROCK)",
     system: "ORIGIN: NES"
