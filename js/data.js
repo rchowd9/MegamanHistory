@@ -109,7 +109,7 @@ export const ERAS = [
       "Mega Man X6": { main: ["Sigma"], side: ["High Max", "Gate", "Nightmare Virus"] },
       "Mega Man Xtreme 2": { main: ["Berkana", "Gareth"], side: ["Sigma Virus", "Zain", "Geemel"] },
       "Mega Man X7": { main: ["Red"], side: ["Sigma", "Axl copy", "Soldier Stonekong"] },
-      "Mega Man X8": { main: ["Lumine"], side: ["Sigma", "Vile", "Palettes"] },
+      "Mega Man X8": { main: ["Lumine"], side: ["Sigma", "Vile"] },
       "Mega Man: Maverick Hunter X": { main: ["Sigma"], side: ["Vile", "Velguarder"] }
     },
     protagonist: "HERO: X & ZERO",
