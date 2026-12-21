@@ -101,7 +101,7 @@ export const ERAS = [
     },
     villainsByGame: {
       "Mega Man X": { main: ["Sigma"], side: ["Vile", "Velguarder"] },
-      "Mega Man X2": { main: ["Sigma"], side: ["X-Hunters (Serges, Agile, Violen)", "Counter Hunter Velguarder"] },
+      "Mega Man X2": { main: ["Sigma"], side: ["X-Hunters (Serges, Agile, Violen)"] },
       "Mega Man X3": { main: ["Dr. Doppler", "Sigma"], side: ["Vile", "Bit", "Byte", "Mac"] },
       "Mega Man X4": { main: ["General", "Sigma"], side: ["Repliforce", "Colonel", "Double", "Magma Dragoon"] },
       "Mega Man X5": { main: ["Sigma"], side: ["Zero Virus", "Dynamo", "Maverick Hunters' Warlords"] },
