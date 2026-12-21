@@ -47,7 +47,7 @@ export const ERAS = [
       "Mega Man 3": { main: ["Dr. Wily"], side: ["Proto Man", "Break Man", "Doc Robots"] },
       "Mega Man 4": { main: ["Dr. Wily"], side: ["Dr. Cossack", "Cossack Catcher"] },
       "Mega Man 5": { main: ["Dr. Wily"], side: ["Proto Man Impostor", "Dark Man", "Crystal Man"] },
-      "Mega Man 6": { main: ["Mr. X (Dr. Wily)"], side: ["Metonger Z", "Knight Man"] },
+      "Mega Man 6": { main: ["Mr. X (Dr. Wily)"], side: ["Metonger Z", "Rounder II", "Power Piston"] },
       "Mega Man 7": { main: ["Dr. Wily"], side: ["Bass", "Treble"] },
       "Mega Man 8": { main: ["Dr. Wily"], side: ["Bass", "Treble", "Evil Energy"] },
       "Mega Man & Bass": { main: ["King"], side: ["Bass", "Treble", "Dr. Wily"] },
