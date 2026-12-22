@@ -31,7 +31,9 @@ export const ERAS = [
       { title: "Mega Man 7", year: "1995", summary: "The SNES debut delivers larger sprites, animated-style cutscenes, and a support shop for permanent upgrades. Mega Man and Bass pursue the robots released after Dr. Wily's latest jailbreak." },
       { title: "Mega Man 8", year: "1996", summary: "On PlayStation and Saturn, hand-drawn cutscenes and CD-quality audio emphasize a mystery involving mysterious Evil Energy. Mega Man travels worldwide while Duo arrives to destroy the corrupting alien substance." },
       { title: "Mega Man & Bass", year: "1998 (Japan), 2003 (North America)", summary: "Two distinct heroes take separate routes through a Robot Master crisis: Mega Man combines mobility and Rush support, while Bass relies on rapid-fire shots and dashing. King, the mysterious Robot Master leader, is the central opposing force." },
+      { title: "Mega Man Powered Up", year: "2006", summary: "This PSP remake reimagines the original Mega Man with a rebuilt engine, redesigned stages, new Oil Man and Time Man fights, and large 3D-style character art. It also adds the ability to create stages and play as enemies previously limited to supporting roles." },
       { title: "Mega Man 9", year: "2008", summary: "A deliberate NES-style revival restores 8-bit visuals, tight weapon resources, and brutal challenge rooms. Dr. Light is blamed for a Robot Master revolt, prompting Mega Man to investigate and clear his creator's name." },
+      { title: "Mega Man & Bass: Challenger from the Future", year: "2009", summary: "A Japan-exclusive mobile action game that brings Mega Man and Bass into a new conflict involving enemies and events from the future. It expands the original duo's rivalry while presenting portable stages built for short, fast runs." },
       { title: "Mega Man 10", year: "2010", summary: "A Roboenza virus drives robots into worldwide rampages, leading Mega Man and Proto Man to oppose the outbreak. Bass becomes playable through DLC, with weapon selection and specialized abilities reshaping each route." },
       { title: "Mega Man 11", year: "2018", summary: "Modern 2D animation and a gear-based power system modernize the Classic formula. Speed Gear and Power Gear enable temporary slow motion or stronger attacks, while Dr. Wily weaponizes a prototype of the same technology." }
     ],
@@ -45,6 +47,7 @@ export const ERAS = [
       "Mega Man 7": ["Freeze Man", "Junk Man", "Burst Man", "Cloud Man", "Spring Man", "Slash Man", "Shade Man", "Turbo Man"],
       "Mega Man 8": ["Tengu Man", "Astro Man", "Sword Man", "Search Man", "Frost Man", "Clown Man", "Grenade Man", "Aqua Man"],
       "Mega Man & Bass": ["Dynamo Man", "Cold Man", "Ground Man", "Pirate Man", "Burner Man", "Magic Man", "Tengu Man", "Astro Man"],
+      "Mega Man Powered Up": ["Cut Man", "Guts Man", "Ice Man", "Bomb Man", "Fire Man", "Elec Man", "Oil Man", "Time Man"],
       "Mega Man 9": ["Concrete Man", "Tornado Man", "Splash Woman", "Plug Man", "Jewel Man", "Hornet Man", "Magma Man", "Galaxy Man"],
       "Mega Man 10": ["Blade Man", "Pump Man", "Commando Man", "Chill Man", "Sheep Man", "Strike Man", "Nitro Man", "Solar Man"],
       "Mega Man 11": ["Block Man", "Fuse Man", "Blast Man", "Acid Man", "Tundra Man", "Torch Man", "Impact Man", "Bounce Man"]
@@ -59,7 +62,9 @@ export const ERAS = [
       "Mega Man 7": { main: ["Dr. Wily"], side: ["Bass", "Treble"] },
       "Mega Man 8": { main: ["Dr. Wily"], side: ["Bass", "Treble", "Evil Energy"] },
       "Mega Man & Bass": { main: ["King"], side: ["Bass", "Treble", "Dr. Wily"] },
+      "Mega Man Powered Up": { main: ["Dr. Wily"], side: ["Copy Robot", "Yellow Devil"] },
       "Mega Man 9": { main: ["Dr. Wily"], side: ["Fake Roll", "Dr. Light (framed)"] },
+      "Mega Man & Bass: Challenger from the Future": { main: ["Dr. Wily"], side: ["Bass", "Treble", "Future Robots"] },
       "Mega Man 10": { main: ["Dr. Wily"], side: ["Bass", "Proto Man"] },
       "Mega Man 11": { main: ["Dr. Wily"], side: ["Yellow Devil", "Mawverne"] }
     },
@@ -93,6 +98,7 @@ export const ERAS = [
       { title: "Mega Man Xtreme 2", year: "2001", summary: "X and Zero investigate the theft of Reploids' DNA Souls and battle a new threat led by Berkana and Gareth. Separate character routes draw on Mavericks from Mega Man X3 and X4." },
       { title: "Mega Man X7", year: "2003", summary: "Axl joins X and Zero as a copy-capable Maverick Hunter who can borrow enemy forms. The game combines side-scrolling stages with 3D segments in its investigation of the Red Alert Syndicate." },
       { title: "Mega Man X8", year: "2004", summary: "X, Zero, and Axl form a navigable three-character team against the Jakob Project and Lumine's agenda. Interceptable command systems and character-specific combat provide a 2.5D finale to the conflict on the Moon." },
+      { title: "Mega Man X: Command Mission", year: "2004", summary: "This turn-based RPG sends X, Zero, and their allies across Giga City to defeat Epsilon's rebellion and uncover a larger conspiracy. Cross Order Energy powers the party's action-command battles, while multiple characters add distinct roles and weapon styles." },
       { title: "Mega Man: Maverick Hunter X", year: "2005", summary: "This PSP remake retells the original Mega Man X with updated 3D visuals, animated story scenes, and voice acting. Its unlockable Vile Mode adds a separate campaign starring X's armored rival." }
     ],
     bossesByGame: {
@@ -119,6 +125,7 @@ export const ERAS = [
       "Mega Man Xtreme 2": { main: ["Berkana", "Gareth"], side: ["Sigma"] },
       "Mega Man X7": { main: ["Red"], side: ["Sigma"] },
       "Mega Man X8": { main: ["Lumine"], side: ["Sigma", "Vile"] },
+      "Mega Man X: Command Mission": { main: ["Epsilon"], side: ["Professor Gaudile", "Scarface", "Great Redips"] },
       "Mega Man: Maverick Hunter X": { main: ["Sigma"], side: ["Vile", "Velguarder"] }
     },
     protagonist: "HERO: X & ZERO",

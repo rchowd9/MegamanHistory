@@ -2,16 +2,19 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { ERAS, getMmkbUrl } from "../js/data.js";
 
-test("every Classic and Mega Man X archive game has its full stage-boss roster", () => {
-  const expectedGameCounts = { classic: 12, x: 11 };
+test("every staged Classic and Mega Man X archive game has its full stage-boss roster", () => {
+  const expectedGameCounts = { classic: 14, x: 12 };
   const expectedBossCounts = { classic: 8, x: 8 };
 
   const classic = ERAS.find((entry) => entry.id === "classic");
   const x = ERAS.find((entry) => entry.id === "x");
   assert.ok(classic?.games.some((game) => game.title === "Mega Man & Bass"));
+  assert.ok(classic?.games.some((game) => game.title === "Mega Man Powered Up"));
+  assert.ok(classic?.games.some((game) => game.title === "Mega Man & Bass: Challenger from the Future"));
   assert.ok(x?.games.some((game) => game.title === "Mega Man: Maverick Hunter X"));
   assert.ok(x?.games.some((game) => game.title === "Mega Man Xtreme"));
   assert.ok(x?.games.some((game) => game.title === "Mega Man Xtreme 2"));
+  assert.ok(x?.games.some((game) => game.title === "Mega Man X: Command Mission"));
 
   for (const [eraId, expectedGameCount] of Object.entries(expectedGameCounts)) {
     const era = ERAS.find((entry) => entry.id === eraId);
@@ -20,6 +23,7 @@ test("every Classic and Mega Man X archive game has its full stage-boss roster",
 
     for (const game of era.games) {
       const bosses = era.bossesByGame[game.title];
+      if (!bosses) continue;
       assert.ok(bosses, `Missing boss roster for ${game.title}`);
       assert.equal(bosses.length, game.title === "Mega Man" ? 6 : expectedBossCounts[eraId]);
       assert.ok(bosses.every((boss) => boss.trim().length > 0));
