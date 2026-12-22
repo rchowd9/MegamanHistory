@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { ERAS } from "../js/data.js";
+import { ERAS, getMmkbUrl } from "../js/data.js";
 
 test("every Classic and Mega Man X archive game has its full stage-boss roster", () => {
   const expectedGameCounts = { classic: 12, x: 11 };
@@ -71,4 +71,16 @@ test("the Game Boy World archive lists all five handheld games", () => {
       "Mega Man V"
     ]
   );
+});
+
+test("every era and game provides a Mega Man Knowledge Base reference", () => {
+  for (const era of ERAS) {
+    assert.ok(era.mmkbUrl?.startsWith("https://megaman.fandom.com/wiki/"), `Missing MMKB reference for ${era.title}`);
+
+    for (const game of era.games) {
+      const gameUrl = getMmkbUrl(game.title);
+      assert.ok(gameUrl.startsWith("https://megaman.fandom.com/wiki/"), `Missing MMKB reference for ${game.title}`);
+      assert.ok(gameUrl.includes("_") || !game.title.includes(" "), `Invalid MMKB URL for ${game.title}`);
+    }
+  }
 });

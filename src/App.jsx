@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { ERAS, QUIZ } from "../js/data.js";
+import { ERAS, QUIZ, getMmkbUrl } from "../js/data.js";
 import { playBeep, toggleSfx } from "../js/audio.js";
 
 function ArchiveModal({ era, onClose }) {
@@ -32,6 +32,14 @@ function ArchiveModal({ era, onClose }) {
         <div className="modal-badge">ARCHIVE // {era.code}</div>
         <h2 id="modal-title" className="modal-title">{era.title}</h2>
         <p className="modal-years">{era.years}</p>
+        <a
+          className="mmkb-era-link"
+          href={era.mmkbUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Reference: Mega Man Knowledge Base
+        </a>
         <p className="modal-summary">{era.summary}</p>
 
         <div className="modal-details">
@@ -53,7 +61,19 @@ function ArchiveModal({ era, onClose }) {
             const bossGroup = era.id === "classic" ? "ROBOT MASTERS" : "MAVERICKS";
             return (
               <article className="game-summary" key={game.title}>
-                <h4>{game.title} ({game.year})</h4>
+                <h4>
+                  {game.title} ({game.year})
+                  {" "}
+                  <a
+                    className="mmkb-game-link"
+                    href={getMmkbUrl(game.title)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Read ${game.title} on the Mega Man Knowledge Base`}
+                  >
+                    [MMKB]
+                  </a>
+                </h4>
                 <p>{game.summary}</p>
                 {bosses && (
                   <div className="game-bosses">

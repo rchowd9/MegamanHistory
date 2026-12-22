@@ -307,6 +307,33 @@ era-card:hover {
   margin-bottom: 1.15rem;
 }
 
+.mmkb-era-link,
+.mmkb-game-link {
+  color: var(--border-cyan);
+  text-decoration: none;
+}
+
+.mmkb-era-link {
+  display: inline-block;
+  font-family: var(--font-pixel);
+  font-size: 0.58rem;
+  margin: 0 0 1rem;
+}
+
+.mmkb-era-link:hover,
+.mmkb-era-link:focus-visible,
+.mmkb-game-link:hover,
+.mmkb-game-link:focus-visible {
+  color: var(--accent-yellow);
+  text-decoration: underline;
+}
+
+.mmkb-game-link {
+  font-family: var(--font-pixel);
+  font-size: 0.5rem;
+  white-space: nowrap;
+}
+
 .modal-details h3 {
   font-family: var(--font-pixel);
   font-size: 0.75rem;

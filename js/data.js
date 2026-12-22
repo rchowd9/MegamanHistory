@@ -1,8 +1,16 @@
+export const MMKB_BASE_URL = "https://megaman.fandom.com/wiki/";
+
+export function getMmkbUrl(title) {
+  const pageTitle = title.replace(/ /g, "_");
+  return `${MMKB_BASE_URL}${encodeURIComponent(pageTitle).replace(/%3A/g, ":").replace(/%2F/g, "/")}`;
+}
+
 export const ERAS = [
   {
     id: "classic",
     code: "MM",
     title: "Classic Series",
+    mmkbUrl: "https://megaman.fandom.com/wiki/Mega_Man_(series)",
     years: "1987 – Present",
     shortDesc: "The original 8-bit platformer that introduced Robot Masters and copy abilities.",
     summary:
@@ -62,6 +70,7 @@ export const ERAS = [
     id: "x",
     code: "MMX",
     title: "Mega Man X",
+    mmkbUrl: "https://megaman.fandom.com/wiki/Mega_Man_X_(series)",
     years: "1993 – 2005",
     shortDesc: "A darker 16-bit leap featuring wall-jumping, dashes, and armor upgrades.",
     summary:
@@ -119,6 +128,7 @@ export const ERAS = [
     id: "legends",
     code: "MML",
     title: "Mega Man Legends",
+    mmkbUrl: "https://megaman.fandom.com/wiki/Mega_Man_Legends_(series)",
     years: "1997 – 2000",
     shortDesc: "A 3D action-adventure set on a flooded world of ancient ruins.",
     summary:
@@ -145,6 +155,7 @@ export const ERAS = [
     id: "bn",
     code: "MMBN",
     title: "Battle Network",
+    mmkbUrl: "https://megaman.fandom.com/wiki/Mega_Man_Battle_Network_(series)",
     years: "2001 – 2006",
     shortDesc: "An alternate timeline built around grid-based tactical RPG combat.",
     summary:
@@ -177,6 +188,7 @@ export const ERAS = [
     id: "zero",
     code: "MMZ",
     title: "Mega Man Zero",
+    mmkbUrl: "https://megaman.fandom.com/wiki/Mega_Man_Zero_(series)",
     years: "2002 – 2005",
     shortDesc: "High-speed, punishing handheld action starring Zero in a dystopian future.",
     summary:
@@ -205,6 +217,7 @@ export const ERAS = [
     id: "sf",
     code: "MMSF",
     title: "Star Force",
+    mmkbUrl: "https://megaman.fandom.com/wiki/Mega_Man_Star_Force_(series)",
     years: "2006 – 2008",
     shortDesc: "The spiritual successor to Battle Network set among electromagnetic waves.",
     summary:
@@ -231,6 +244,7 @@ export const ERAS = [
     id: "zx",
     code: "MMZX",
     title: "Mega Man ZX",
+    mmkbUrl: "https://megaman.fandom.com/wiki/Mega_Man_ZX_(series)",
     years: "2006 – 2007",
     shortDesc: "A post-heroic GBA/DS action series built around transforming Mega Men.",
     summary:
@@ -255,6 +269,7 @@ export const ERAS = [
     id: "zx-advent",
     code: "MMZA",
     title: "Mega Man ZX Advent",
+    mmkbUrl: "https://megaman.fandom.com/wiki/Mega_Man_ZX_Advent",
     years: "2007",
     shortDesc: "A darker ZX sequel centered on Hunters, rival Mega Men, and choices.",
     summary:
@@ -279,6 +294,7 @@ export const ERAS = [
     id: "world",
     code: "MMW",
     title: "Mega Man World (Game Boy)",
+    mmkbUrl: "https://megaman.fandom.com/wiki/Mega_Man:_Dr._Wily%27s_Revenge",
     years: "1991 – 1995",
     shortDesc: "Compact Game Boy adventures that adapted Classic Series action for handhelds.",
     summary:
