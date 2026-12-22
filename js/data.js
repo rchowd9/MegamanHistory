@@ -49,7 +49,7 @@ export const ERAS = [
       "Mega Man & Bass": ["Dynamo Man", "Cold Man", "Ground Man", "Pirate Man", "Burner Man", "Magic Man", "Tengu Man", "Astro Man"],
       "Mega Man Powered Up": ["Cut Man", "Guts Man", "Ice Man", "Bomb Man", "Fire Man", "Elec Man", "Oil Man", "Time Man"],
       "Mega Man 9": ["Concrete Man", "Tornado Man", "Splash Woman", "Plug Man", "Jewel Man", "Hornet Man", "Magma Man", "Galaxy Man"],
-      "Mega Man Powered Up": ["Dangan Man", "Konro Man", "Aircon Man", "Bomb Man", "Fire Man", "Elec Man", "Oil Man", "Time Man"],
+      "Mega Man & Bass: Challenger from the Future": ["Dangan Man", "Konro Man", "Aircon Man", "Komuso Man", "Clock Men", "Compass Man"],
       "Mega Man 10": ["Blade Man", "Pump Man", "Commando Man", "Chill Man", "Sheep Man", "Strike Man", "Nitro Man", "Solar Man"],
       "Mega Man 11": ["Block Man", "Fuse Man", "Blast Man", "Acid Man", "Tundra Man", "Torch Man", "Impact Man", "Bounce Man"]
     },
