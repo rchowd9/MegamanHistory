@@ -195,7 +195,7 @@ export const ERAS = [
     villainsByGame: {
       "Mega Man Zero": { main: ["Copy X"], side: ["Harpuia", "Fefnir", "Leviathan", "Phantom"] },
       "Mega Man Zero 2": { main: ["Elpizo"], side: ["The Dark Elf", "Harpuia"] },
-      "Mega Man Zero 3": { main: ["Omega", "Dr. Weil"], side: ["Copy X MK.II", "Dark Elf"] },
+      "Mega Man Zero 3": { main: ["Omega", "Dr. Weil"], side: ["Copy X MK.II", "Dark Elf", "Eight Gentle Judges"] },
       "Mega Man Zero 4": { main: ["Dr. Weil"], side: ["Craft", "Ragnarok", "Trete"] }
     },
     protagonist: "HERO: ZERO",
