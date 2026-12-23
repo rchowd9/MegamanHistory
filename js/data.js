@@ -23,7 +23,7 @@ export const ERAS = [
     ],
     games: [
       { title: "Mega Man", year: "1987", summary: "The NES debut established Mega Man's non-linear stage select, precise platforming, and signature weapon-copy system. Mega Man battles Dr. Wily's six Robot Masters, retakes their abilities, and exposes the scientist's latest attempt to dominate the world." },
-      { title: "Mega Man 2", year: "1988", summary: "The breakout sequel refined controls and level design while expanding the roster to eight Robot Masters. Its memorable soundtrack, Rush companion, E-Tanks, and demanding fortress stages turned the formula into a 8-bit genre landmark." },
+      { title: "Mega Man 2", year: "1988", summary: "The breakout sequel refined controls and level design while expanding the roster to eight Robot Masters. Its memorable soundtrack, Rush companion, E-Tanks, and demanding fortress stages turned the formula into an 8-bit genre landmark." },
       { title: "Mega Man 3", year: "1990", summary: "Sliding and Rush transformations gave Mega Man greater mobility and versatility. Proto Man's mysterious appearances and the possible Gamma uprising added ambiguity to the conflict between Mega Man and Dr. Wily." },
       { title: "Mega Man 4", year: "1991", summary: "The new Charge Shot turned combat into a tactical mix of rapid fire and powered blasts. A supposed threat from Dr. Cossack sends Mega Man across the globe before a familiar betrayal reveals Dr. Wily's role." },
       { title: "Mega Man 5", year: "1992", summary: "Mega Man pursues a Proto Man impersonator while recruiting Beat and experimenting with the Super Arrow. The installment deepens its familiar rescue mission structure with expanded exploration and larger vehicle-based stages." },
@@ -151,6 +151,7 @@ export const ERAS = [
       { title: "The Misadventures of Tron Bonne", year: "1999", summary: "This character-focused prequel follows Tron Bonne as she uses the Servbots to rescue her brothers and pay off their debt. Shopping, vehicle construction, robberies, and puzzle-driven missions reveal the Bonne family's resourceful side." },
       { title: "Mega Man Legends 2", year: "2000", summary: "Volnutt leaves Kattelox to join Roll's search for the legendary Mother Lode. Larger ruins, stronger weapons, and a growing mystery around the Carbon population lead toward a climactic expedition and an unresolved cliffhanger." }
     ],
+    bossesByGame: {},
     villainsByGame: {
       "Mega Man Legends": { main: ["The Master"], side: ["Tron Bonne", "Teisel Bonne", "Bon Bonne", "Servbots"] },
       "The Misadventures of Tron Bonne": { main: ["Lex Loath"], side: ["Teisel Bonne", "Bon Bonne", "Tumbleweed"] },
@@ -178,9 +179,10 @@ export const ERAS = [
       { title: "Mega Man Battle Network 2", year: "2001", summary: "Lan gains Style Changes and confronts stronger viruses while Gospel tries to overwrite the Net. Expanded chips, enemies, and post-game goals deepen the deck-building tactics introduced in the original." },
       { title: "Mega Man Battle Network 3", year: "2002", summary: "Blue and White editions provide exclusive chips and opponents around the N1 Grand Prix. Lan and MegaMan face WWW's Alpha experiment while the tournament, UnderSquare, and secret Net areas widen the adventure." },
       { title: "Mega Man Battle Network 4", year: "2003", summary: "Tournament storylines and Soul Unisons let MegaMan borrow the abilities of allies. Dark Chips add high-risk power, forcing Lan to balance competitive combat, moral choices, and the return of destructive forces." },
-      { title: "Mega Man Battle Network 5", year: "2004", summary: "Nebula occupies LAN's network, so MegaMan leads Liberation Missions through enemy-controlled panels. Team Navi partners and paired team actions make tactical control and chip timing central to the campaign." },
+      { title: "Mega Man Battle Network 5", year: "2004", summary: "Nebula occupies Lan's network, so MegaMan leads Liberation Missions through enemy-controlled panels. Team Navi partners and paired team actions make tactical control and chip timing central to the campaign." },
       { title: "Mega Man Battle Network 6", year: "2006", summary: "Lan relocates to Cyber City and gains Cross transformations that combine MegaMan with Beast Out abilities. The concluding chapter expands link systems while bringing old rivals and new threats into its network crisis." }
     ],
+    bossesByGame: {},
     villainsByGame: {
       "Mega Man Battle Network": { main: ["LifeVirus"], side: ["Mr. Match", "FireMan.EXE", "Bass.EXE", "WWW"] },
       "Mega Man Battle Network 2": { main: ["Gospel"], side: ["ShadeMan.EXE", "FreezeMan.EXE", "AirMan.EXE", "Thugs"] },
@@ -212,6 +214,7 @@ export const ERAS = [
       { title: "Mega Man Zero 3", year: "2004", summary: "Omega emerges alongside the long-imprisoned Dr. Weil, exposing the true designers of the modern world. Weapon chips, cyber-shield systems, and secret mission objectives deepen a story of inherited responsibility." },
       { title: "Mega Man Zero 4", year: "2005", summary: "Dr. Weil creates a makeshift human refuge named Area Zero and begins the Ragnarok project above Earth. Zero mounts a final Resistance campaign that resolves the struggle over Neo Arcadia and Weil's immortality." }
     ],
+    bossesByGame: {},
     villainsByGame: {
       "Mega Man Zero": { main: ["Copy X"], side: ["Harpuia", "Fefnir", "Leviathan", "Phantom"] },
       "Mega Man Zero 2": { main: ["Elpizo"], side: ["The Dark Elf", "Harpuia"] },
@@ -240,6 +243,7 @@ export const ERAS = [
       { title: "Mega Man Star Force 2", year: "2007", summary: "Ancient Murian technology and a new group of EM entities split Earth between restoration and destruction. Tribe transformations replace simple forms with elemental identities tied to cards and combat abilities." },
       { title: "Mega Man Star Force 3", year: "2008", summary: "Meteor G and Dealer expose a new form of corrupted EM energy called Noise. Geo can sacrifice stability for powerful Noise Changes while Brother links, Finalized forms, and hidden quests shape the conclusion." }
     ],
+    bossesByGame: {},
     villainsByGame: {
       "Mega Man Star Force": { main: ["Cepheus", "FM King"], side: ["Cancer", "Wolf", "Taurus", "Pegasus"] },
       "Mega Man Star Force 2": { main: ["Le Mu"], side: ["Dark Phantom", "Rogue", "Hyde", "Solo"] },
@@ -254,7 +258,7 @@ export const ERAS = [
     title: "Mega Man ZX",
     mmkbUrl: "https://megaman.fandom.com/wiki/Mega_Man_ZX_(series)",
     years: "2006 – 2007",
-    shortDesc: "A post-heroic GBA/DS action series built around transforming Mega Men.",
+    shortDesc: "A post-heroic DS action series built around transforming Mega Men.",
     summary:
       "Set centuries after the Zero series, ZX follows couriers Vent and Aile as humans and Reploids negotiate a fragile peace. When the pair inherit the sentient Biometals Model X and Model Z, they gain the ability to transform and confront Serpent's ambitions.",
     highlights: [
@@ -267,6 +271,7 @@ export const ERAS = [
     games: [
       { title: "Mega Man ZX", year: "2006", summary: "Vent or Aile combines Model X and Model Z into a powered Mega Man to recover stolen Biometal data. Interconnected maps, selectable forms, and branching routes evolve the exploration and boss structure of the Zero formula." }
     ],
+    bossesByGame: {},
     villainsByGame: {
       "Mega Man ZX": { main: ["Serpent"], side: ["Prometheus", "Pandora", "Leviathan", "Hivolt"] }
     },
@@ -292,6 +297,7 @@ export const ERAS = [
     games: [
       { title: "Mega Man ZX Advent", year: "2007", summary: "Grey or Ashe gains Model A and can absorb defeated Pseudoroids to use their weapons and mobility. Boss-focused transformation, rival Hunters, and choices involving fate lead to the climactic end of the ZX timeline." }
     ],
+    bossesByGame: {},
     villainsByGame: {
       "Mega Man ZX Advent": { main: ["Albert"], side: ["Prometheus", "Pandora", "Siarnaq", "Master Thomas"] }
     },
@@ -302,7 +308,7 @@ export const ERAS = [
     id: "world",
     code: "MMW",
     title: "Mega Man World (Game Boy)",
-    mmkbUrl: "https://megaman.fandom.com/wiki/Mega_Man:_Dr._Wily%27s_Revenge",
+    mmkbUrl: "https://megaman.fandom.com/wiki/Mega_Man_World_series",
     years: "1991 – 1995",
     shortDesc: "Compact Game Boy adventures that adapted Classic Series action for handhelds.",
     summary:
@@ -318,8 +324,9 @@ export const ERAS = [
       { title: "Mega Man II", year: "1991", summary: "This original Game Boy campaign assembles eight bosses into a compact arcade-style mission before sending Mega Man after Dr. Wily. Its exclusive Robot Masters and rearranged stages establish the World line as more than direct console ports." },
       { title: "Mega Man III", year: "1992", summary: "Mega Man combines familiar characters with new Game Boy stages and Rush abilities. Proto Man becomes an active complication, and an alien Robot Master threat unfolds alongside Dr. Wily's repeated strategy." },
       { title: "Mega Man IV", year: "1993", summary: "The Game Boy entry brings Mega Man's Charge Shot and Ballade to a new set of handheld trials. Dr. Cossack appears again as a mysterious rival before Mega Man discovers the influence of Dr. Wily." },
-      { title: "Mega Man V", year: "1994", summary: "Mega Man leaves conventional Robot Masters behind to battle the alien Stardroids and their planetary leader Terra. Mega Arms replaces copied weapons, providing a portable finale built around earned new combat techniques." }
+      { title: "Mega Man V", year: "1994 (Japan: 1995)", summary: "Mega Man leaves conventional Robot Masters behind to battle the alien Stardroids and their planetary leader Terra. Mega Arms replaces copied weapons, providing a portable finale built around earned new combat techniques." }
     ],
+    bossesByGame: {},
     villainsByGame: {
       "Mega Man: Dr. Wily's Revenge": { main: ["Dr. Wily"], side: ["Enker", "Cut Man", "Ice Man", "Fire Man"] },
       "Mega Man II": { main: ["Dr. Wily"], side: ["Quint", "Enker", "Crash Man", "Air Man"] },
@@ -331,6 +338,7 @@ export const ERAS = [
     system: "ORIGIN: GAME BOY"
   }
 ];
+
 export const QUIZ = [
   {
     q: "What year did the original Mega Man release on the NES?",
@@ -351,7 +359,7 @@ export const QUIZ = [
     note: "Mega Man X leaped onto the Super Nintendo (SNES)."
   },
   {
-    q: "Which Mega Man series uses a 6x3 real-time tactical grid and Battle Chips?",
+    q: "Which Mega Man series uses a 6x3 real-time tactical grid?",
     options: ["Legends", "Battle Network", "Zero", "Classic"],
     answer: 1,
     note: "Battle Network blended action and deck-building RPG combat."
@@ -447,12 +455,6 @@ export const QUIZ = [
     note: "Lan begins his adventures in ACDC Town before his network cases spread across the world."
   },
   {
-    q: "What is the name of Geo Stelar's alien partner?",
-    options: ["Omega-Xis", "Sirius", "War-Rock", "Cygnus"],
-    answer: 0,
-    note: "Omega-Xis merges with Geo and supplies the identity and power used for Mega Man's Wave Change."
-  },
-  {
     q: "Which Mega Man Legends heroine searches for the Mother Lode with Mega Man Volnutt?",
     options: ["Ciel", "Roll Caskett", "Tron Bonne", "Alia"],
     answer: 1,
@@ -477,3 +479,45 @@ export const QUIZ = [
     note: "Ragnarok is the orbital weapon at the center of Dr. Weil's final Zero-series plan."
   }
 ];
+
+export function normalizeEras(eras = ERAS) {
+  return eras.map((era) => ({
+    ...era,
+    games: Array.isArray(era.games) ? era.games : [],
+    bossesByGame: era.bossesByGame ?? {},
+    villainsByGame: era.villainsByGame ?? {}
+  }));
+}
+
+export function getEraBosses(era, gameTitle) {
+  return era?.bossesByGame?.[gameTitle] ?? [];
+}
+
+export function getEraVillains(era, gameTitle) {
+  return era?.villainsByGame?.[gameTitle] ?? { main: [], side: [] };
+}
+
+export function validateData(eras = ERAS, quiz = QUIZ) {
+  const warnings = [];
+  eras.forEach((era) => {
+    const gameTitles = new Set((era.games ?? []).map((g) => g.title));
+    Object.keys(era.villainsByGame ?? {}).forEach((title) => {
+      if (!gameTitles.has(title)) {
+        warnings.push(`[${era.id}] villainsByGame has unknown game "${title}"`);
+      }
+    });
+    Object.keys(era.bossesByGame ?? {}).forEach((title) => {
+      if (!gameTitles.has(title)) {
+        warnings.push(`[${era.id}] bossesByGame has unknown game "${title}"`);
+      }
+    });
+  });
+
+  quiz.forEach((item, idx) => {
+    if (!Array.isArray(item.options) || item.answer < 0 || item.answer >= item.options.length) {
+      warnings.push(`[quiz #${idx + 1}] invalid answer index: ${item.answer}`);
+    }
+  });
+
+  return warnings;
+}
