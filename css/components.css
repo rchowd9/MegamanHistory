@@ -413,6 +413,15 @@ era-card:hover {
   color: var(--text-main);
   font-family: var(--font-retro);
   font-size: 1.05rem;
+  text-decoration: none;
+  transition: border-color 0.12s ease, color 0.12s ease, background 0.12s ease;
+}
+
+.roster-chip:hover,
+.roster-chip:focus-visible {
+  background: #0d1d43;
+  border-color: var(--accent-yellow);
+  color: var(--accent-yellow);
 }
 
 .game-villains {

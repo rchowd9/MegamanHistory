@@ -79,7 +79,17 @@ function ArchiveModal({ era, onClose }) {
                   <div className="game-bosses">
                     <h5>{bossGroup}</h5>
                     <div className="roster-list">
-                      {bosses.map((boss) => <span className="roster-chip" key={boss}>{boss}</span>)}
+                      {bosses.map((boss) => (
+                        <a
+                          className="roster-chip"
+                          href={getMmkbUrl(boss)}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          key={boss}
+                        >
+                          {boss}
+                        </a>
+                      ))}
                     </div>
                   </div>
                 )}
@@ -88,14 +98,34 @@ function ArchiveModal({ era, onClose }) {
                     <div>
                       <h5>MAIN VILLAIN</h5>
                       <div className="roster-list">
-                        {villains.main.map((villain) => <span className="roster-chip villain-chip main-villain" key={villain}>{villain}</span>)}
+                        {villains.main.map((villain) => (
+                          <a
+                            className="roster-chip villain-chip main-villain"
+                            href={getMmkbUrl(villain)}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            key={villain}
+                          >
+                            {villain}
+                          </a>
+                        ))}
                       </div>
                     </div>
                     {villains.side.length > 0 && (
                       <div>
                         <h5>SIDE VILLAINS</h5>
                         <div className="roster-list">
-                          {villains.side.map((villain) => <span className="roster-chip villain-chip" key={villain}>{villain}</span>)}
+                          {villains.side.map((villain) => (
+                            <a
+                              className="roster-chip villain-chip"
+                              href={getMmkbUrl(villain)}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              key={villain}
+                            >
+                              {villain}
+                            </a>
+                          ))}
                         </div>
                       </div>
                     )}

@@ -427,5 +427,53 @@ export const QUIZ = [
     options: ["Biometals", "Reploids", "NetNavis", "Carbons"],
     answer: 1,
     note: "Reploids are advanced robots that can become Mavericks."
+  },
+  {
+    q: "Which classic companion is known for the Rush Jet and Rush Coil transformations?",
+    options: ["Beat", "Treble", "Rush", "Eddie"],
+    answer: 2,
+    note: "Rush is Dr. Light's canine support robot and supplies several useful transformations."
+  },
+  {
+    q: "What is Zero's original designation from the Mega Man X series?",
+    options: ["Unit X-0", "The Crimson Maverick", "A legendary Reploid", "Copy X"],
+    answer: 2,
+    note: "Zero is presented as an exceptionally powerful Reploid created by Dr. Wily's successor-era legacy."
+  },
+  {
+    q: "Which city is Lan Hikari's home in Mega Man Battle Network?",
+    options: ["ACDC Town", "Giga City", "Central City", "Densan Town"],
+    answer: 0,
+    note: "Lan begins his adventures in ACDC Town before his network cases spread across the world."
+  },
+  {
+    q: "What is the name of Geo Stelar's alien partner?",
+    options: ["Omega-Xis", "Sirius", "War-Rock", "Cygnus"],
+    answer: 0,
+    note: "Omega-Xis merges with Geo and supplies the identity and power used for Mega Man's Wave Change."
+  },
+  {
+    q: "Which Mega Man Legends heroine searches for the Mother Lode with Mega Man Volnutt?",
+    options: ["Ciel", "Roll Caskett", "Tron Bonne", "Alia"],
+    answer: 1,
+    note: "Roll Caskett is Volnutt's mechanic and partner on their Refractor and ruin expeditions."
+  },
+  {
+    q: "What transformation ability is unique to Grey and Ashe in Mega Man ZX Advent?",
+    options: ["Noise Change", "Cross Fusion", "Model A DNA copy", "Double Gear"],
+    answer: 2,
+    note: "Model A can copy the data of defeated Pseudoroids and transform into their forms."
+  },
+  {
+    q: "Which Game Boy Mega Man adventure features the alien Stardroids?",
+    options: ["Mega Man III", "Mega Man IV", "Mega Man V", "Dr. Wily's Revenge"],
+    answer: 2,
+    note: "Mega Man V sends the Blue Bomber against Terra and the other planetary Stardroids."
+  },
+  {
+    q: "What is Dr. Weil's ultimate orbital weapon in Mega Man Zero 4?",
+    options: ["Eurasia", "Ragnarok", "Jakob", "Mugen"],
+    answer: 1,
+    note: "Ragnarok is the orbital weapon at the center of Dr. Weil's final Zero-series plan."
   }
 ];

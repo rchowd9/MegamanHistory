@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { ERAS, getMmkbUrl } from "../js/data.js";
+import { ERAS, QUIZ, getMmkbUrl } from "../js/data.js";
 
 test("every staged Classic and Mega Man X archive game has its full stage-boss roster", () => {
   const expectedGameCounts = { classic: 14, x: 12 };
@@ -86,5 +86,15 @@ test("every era and game provides a Mega Man Knowledge Base reference", () => {
       assert.ok(gameUrl.startsWith("https://megaman.fandom.com/wiki/"), `Missing MMKB reference for ${game.title}`);
       assert.ok(gameUrl.includes("_") || !game.title.includes(" "), `Invalid MMKB URL for ${game.title}`);
     }
+  }
+});
+
+test("the expanded quiz remains internally consistent", () => {
+  assert.ok(QUIZ.length >= 24, "Quiz should contain at least 24 questions");
+  for (const question of QUIZ) {
+    assert.ok(question.q.length > 0);
+    assert.equal(question.options.length, 4);
+    assert.ok(question.answer >= 0 && question.answer < question.options.length);
+    assert.ok(question.note.length > 0);
   }
 });
