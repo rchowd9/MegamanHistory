@@ -497,6 +497,23 @@ export function getEraVillains(era, gameTitle) {
   return era?.villainsByGame?.[gameTitle] ?? { main: [], side: [] };
 }
 
+export function filterEras(eras, query = "") {
+  const normalizedQuery = query.trim().toLowerCase();
+  if (!normalizedQuery) return eras;
+
+  return eras.filter((era) => {
+    const searchable = [
+      era.code,
+      era.title,
+      era.years,
+      era.shortDesc,
+      era.summary,
+      ...(era.games ?? []).map((game) => `${game.title} ${game.year}`)
+    ].join(" ").toLowerCase();
+    return searchable.includes(normalizedQuery);
+  });
+}
+
 export function validateData(eras = ERAS, quiz = QUIZ) {
   const warnings = [];
   eras.forEach((era) => {

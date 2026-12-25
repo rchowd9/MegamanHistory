@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { ERAS, QUIZ, getMmkbUrl } from "../js/data.js";
+import { ERAS, QUIZ, filterEras, getMmkbUrl } from "../js/data.js";
 
 test("every staged Classic and Mega Man X archive game has its full stage-boss roster", () => {
   const expectedGameCounts = { classic: 14, x: 12 };

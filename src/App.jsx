@@ -1,15 +1,42 @@
-import React, { useEffect, useState } from "react";
-import { ERAS, QUIZ, getMmkbUrl } from "../js/data.js";
+import React, { useEffect, useRef, useState } from "react";
+import { ERAS, QUIZ, filterEras, getMmkbUrl } from "../js/data.js";
 import { playBeep, toggleSfx } from "../js/audio.js";
 
 function ArchiveModal({ era, onClose }) {
+  const closeButtonRef = useRef(null);
+
   useEffect(() => {
     if (!era) return undefined;
+    const previouslyFocused = document.activeElement;
+    closeButtonRef.current?.focus();
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+
     const handleKeyDown = (event) => {
       if (event.key === "Escape") onClose();
+      if (event.key === "Tab") {
+        const modal = document.getElementById("era-modal");
+        const focusable = modal?.querySelectorAll(
+          'button:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])'
+        );
+        if (!focusable?.length) return;
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault();
+          last.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault();
+          first.focus();
+        }
+      }
     };
     window.addEventListener("keydown", handleKeyDown);
-    return () => window.removeEventListener("keydown", handleKeyDown);
+    return () => {
+      window.removeEventListener("keydown", handleKeyDown);
+      document.body.style.overflow = previousOverflow;
+      previouslyFocused?.focus();
+    };
   }, [era, onClose]);
 
   if (!era) return null;
@@ -26,7 +53,7 @@ function ArchiveModal({ era, onClose }) {
       }}
     >
       <div className="modal-content">
-        <button className="modal-close" type="button" aria-label="Close modal" onClick={onClose}>
+        <button ref={closeButtonRef} className="modal-close" type="button" aria-label="Close modal" onClick={onClose}>
           X
         </button>
         <div className="modal-badge">ARCHIVE // {era.code}</div>
@@ -228,10 +255,23 @@ function TriviaQuiz() {
 }
 
 export default function App() {
-  const [exploredEras, setExploredEras] = useState(() => new Set());
+  const [exploredEras, setExploredEras] = useState(() => {
+    try {
+      const saved = JSON.parse(localStorage.getItem("megaman-explored-eras") ?? "[]");
+      const validIds = new Set(ERAS.map((era) => era.id));
+      return new Set(Array.isArray(saved) ? saved.filter((id) => validIds.has(id)) : []);
+    } catch {
+      return new Set();
+    }
+  });
   const [selectedEra, setSelectedEra] = useState(null);
   const [crtEnabled, setCrtEnabled] = useState(true);
   const [sfxEnabled, setSfxEnabled] = useState(true);
+  const [eraQuery, setEraQuery] = useState("");
+
+  useEffect(() => {
+    localStorage.setItem("megaman-explored-eras", JSON.stringify([...exploredEras]));
+  }, [exploredEras]);
 
   function openEra(era) {
     playBeep(660, 0.1);
@@ -252,6 +292,13 @@ export default function App() {
   function changeSfx() {
     setSfxEnabled(toggleSfx());
   }
+
+  function resetProgress() {
+    setExploredEras(new Set());
+    playBeep(240, 0.08, "square");
+  }
+
+  const filteredEras = filterEras(ERAS, eraQuery);
 
   return (
     <>
@@ -279,6 +326,11 @@ export default function App() {
           <button id="toggle-sfx" className="hud-btn" type="button" onClick={changeSfx}>
             SFX: {sfxEnabled ? "ON" : "OFF"}
           </button>
+          {exploredEras.size > 0 && (
+            <button className="hud-btn reset-progress" type="button" onClick={resetProgress}>
+              RESET
+            </button>
+          )}
         </div>
       </header>
 
@@ -292,8 +344,24 @@ export default function App() {
         </section>
         <section className="stage-select-section" aria-label="Era Stage Select">
           <h2 className="section-heading">STAGE SELECT</h2>
+          <div className="era-search">
+            <label htmlFor="era-search-input">SEARCH ARCHIVES</label>
+            <input
+              id="era-search-input"
+              type="search"
+              value={eraQuery}
+              onChange={(event) => setEraQuery(event.target.value)}
+              placeholder="Era, game, year..."
+              autoComplete="off"
+            />
+            {eraQuery && (
+              <button type="button" onClick={() => setEraQuery("")}>
+                CLEAR
+              </button>
+            )}
+          </div>
           <div className="era-grid" id="era-grid">
-            {ERAS.map((era) => (
+            {filteredEras.map((era) => (
               <button
                 type="button"
                 className={`era-card${exploredEras.has(era.id) ? " explored" : ""}`}
@@ -308,6 +376,11 @@ export default function App() {
               </button>
             ))}
           </div>
+          {filteredEras.length === 0 && (
+            <p className="no-results" role="status">
+              NO ARCHIVES FOUND FOR &quot;{eraQuery}&quot;
+            </p>
+          )}
         </section>
         <TriviaQuiz />
       </main>
