@@ -98,3 +98,16 @@ test("the expanded quiz remains internally consistent", () => {
     assert.ok(question.note.length > 0);
   }
 });
+
+test("era filtering matches titles, systems, and games", () => {
+  assert.deepEqual(
+    filterEras(ERAS, "battle network").map((era) => era.id),
+    ["bn"]
+  );
+  assert.deepEqual(
+    filterEras(ERAS, "Mega Man X8").map((era) => era.id),
+    ["x"]
+  );
+  assert.equal(filterEras(ERAS, "").length, ERAS.length);
+  assert.equal(filterEras(ERAS, "not-a-real-era").length, 0);
+});
