@@ -3,7 +3,7 @@ import test from "node:test";
 import { ERAS, QUIZ, filterEras, getMmkbUrl } from "../js/data.js";
 
 test("every staged Classic and Mega Man X archive game has its full stage-boss roster", () => {
-  const expectedGameCounts = { classic: 14, x: 12 };
+  const expectedGameCounts = { classic: 15, x: 12 };
   const expectedBossCounts = { classic: 8, x: 8 };
 
   const classic = ERAS.find((entry) => entry.id === "classic");
@@ -25,7 +25,12 @@ test("every staged Classic and Mega Man X archive game has its full stage-boss r
       const bosses = era.bossesByGame[game.title];
       if (!bosses) continue;
       assert.ok(bosses, `Missing boss roster for ${game.title}`);
-      assert.equal(bosses.length, game.title === "Mega Man" ? 6 : expectedBossCounts[eraId]);
+      const expectedBossCount = game.title === "Mega Man"
+        ? 6
+        : game.title === "Mega Man: The Wily Wars"
+          ? 3
+          : expectedBossCounts[eraId];
+      assert.equal(bosses.length, expectedBossCount);
       assert.ok(bosses.every((boss) => boss.trim().length > 0));
       assert.equal(new Set(bosses).size, bosses.length, `Duplicate boss in ${game.title}`);
     }
@@ -36,6 +41,18 @@ test("every staged Classic and Mega Man X archive game has its full stage-boss r
       `Unexpected game roster in ${era.title}`
     );
   }
+});
+
+test("the Classic archive includes Wily Wars and its Wily Tower villains", () => {
+  const classic = ERAS.find((entry) => entry.id === "classic");
+  assert.ok(classic, "Missing Classic era");
+  const wilyWars = classic.games.find((game) => game.title === "Mega Man: The Wily Wars");
+  assert.ok(wilyWars, "Missing Wily Wars game");
+  assert.match(wilyWars.year, /1994/);
+  assert.deepEqual(classic.bossesByGame[wilyWars.title], ["Buster Rod G", "Mega Water S", "Hyper Storm H"]);
+  assert.deepEqual(classic.villainsByGame[wilyWars.title].main, ["Dr. Wily"]);
+  assert.ok(classic.villainsByGame["Mega Man 2"].side.includes("Boobeam Trap"));
+  assert.ok(classic.villainsByGame["Mega Man 11"].side.includes("Wily Machine 11"));
 });
 
 test("every archive game has main and side villain entries", () => {
