@@ -383,6 +383,28 @@ export const ERAS = [
         "Comet Woman",
         "Yoku Man"
       ],
+
+      "Mega Man Rock Force": [
+        "Crypt Man",
+        "Pulse Man",
+        "Virus Man",
+        "Boom Man",
+        "Photon Man",
+        "Shock Man",
+        "Circuit Man",
+        "Charade Man",
+        "Terror Man",
+        "Thrill Man",
+        "Plague Man",
+        "War Man",
+        "Thermo Man",
+        "Power Man",
+        "Port Man",
+        "Flare Man",
+        "Death Man",
+        "Fish Man",
+        "Polar Man"
+      ]
     },
     villainsByGame: {},
     protagonist: "HERO: MEGA MAN",
