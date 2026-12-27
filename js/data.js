@@ -406,7 +406,28 @@ export const ERAS = [
         "Polar Man"
       ]
     },
-    villainsByGame: {},
+    villainsByGame: {
+      "Mega Man Unlimited": {
+        main: ["Dr. Wily"],
+        side: ["Forkift", "Platypressor", "Laser Devil", "Yoku Man"]
+      },
+      "Mega Man Rock Force": {
+        main: ["Justice Man"],
+        side: [
+          "Terror Man",
+          "Thrill Man",
+          "Plague Man",
+          "War Man",
+          "Thermo Man",
+          "Power Man",
+          "Port Man",
+          "Flare Man",
+          "Death Man",
+          "Fish Man",
+          "Polar Man"
+        ]
+      }
+    },
     protagonist: "HERO: MEGA MAN",
     system: "ORIGIN: FAN PROJECTS"
   }
