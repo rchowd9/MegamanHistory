@@ -61,6 +61,10 @@ test("every archive game has main and side villain entries", () => {
 
     for (const game of era.games) {
       const villains = era.villainsByGame[game.title];
+      if (game.canon === false) {
+        assert.equal(villains, undefined, `Non-canon fan game should not use the official villain archive: ${game.title}`);
+        continue;
+      }
       assert.ok(villains, `Missing villains for ${game.title}`);
       assert.ok(Array.isArray(villains.main) && villains.main.length > 0, `Missing main villain for ${game.title}`);
       assert.ok(Array.isArray(villains.side), `Missing side villains for ${game.title}`);
@@ -72,9 +76,26 @@ test("every archive game has main and side villain entries", () => {
 
     assert.deepEqual(
       Object.keys(era.villainsByGame).sort(),
-      era.games.map((game) => game.title).sort(),
+      era.games.filter((game) => game.canon !== false).map((game) => game.title).sort(),
       `Unexpected or missing villain archive in ${era.title}`
     );
+  }
+});
+
+test("the fan-game archive is separate from canon and contains no duplicate titles", () => {
+  const fanGames = ERAS.find((entry) => entry.id === "fan-games");
+  assert.ok(fanGames, "Missing fan-game archive");
+  assert.equal(fanGames.referenceUrl, "https://megamanfanon.fandom.com/wiki/Mega_Man_Fanon_Wiki");
+  assert.deepEqual(
+    fanGames.games.map((game) => game.title),
+    ["Mega Man Unlimited", "Mega Man Rock Force"]
+  );
+  assert.ok(fanGames.games.every((game) => game.canon === false));
+  assert.ok(fanGames.games.every((game) => !fanGames.villainsByGame[game.title]));
+
+  for (const era of ERAS) {
+    const titles = era.games.map((game) => game.title.toLocaleLowerCase());
+    assert.equal(new Set(titles).size, titles.length, `Duplicate game title in ${era.title}`);
   }
 });
 
@@ -96,9 +117,11 @@ test("the Game Boy World archive lists all five handheld games", () => {
 
 test("every era and game provides a Mega Man Knowledge Base reference", () => {
   for (const era of ERAS) {
-    assert.ok(era.mmkbUrl?.startsWith("https://megaman.fandom.com/wiki/"), `Missing MMKB reference for ${era.title}`);
+    const eraUrl = era.mmkbUrl ?? era.referenceUrl;
+    assert.ok(eraUrl?.startsWith("https://"), `Missing reference for ${era.title}`);
 
     for (const game of era.games) {
+      if (game.canon === false) continue;
       const gameUrl = getMmkbUrl(game.title);
       assert.ok(gameUrl.startsWith("https://megaman.fandom.com/wiki/"), `Missing MMKB reference for ${game.title}`);
       assert.ok(gameUrl.includes("_") || !game.title.includes(" "), `Invalid MMKB URL for ${game.title}`);

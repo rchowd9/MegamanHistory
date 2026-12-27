@@ -339,6 +339,42 @@ export const ERAS = [
     },
     protagonist: "HERO: MEGA MAN (ROCK)",
     system: "ORIGIN: GAME BOY"
+  },
+  {
+    id: "fan-games",
+    code: "FAN",
+    title: "Non-Canon Fan Games",
+    referenceUrl: "https://megamanfanon.fandom.com/wiki/Mega_Man_Fanon_Wiki",
+    referenceLabel: "Mega Man Fanon Wiki",
+    years: "2013 – 2017",
+    shortDesc: "Fan-made adventures inspired by the Blue Bomber, outside official canon.",
+    summary:
+      "These independent fan projects pay tribute to Mega Man's classic action-platforming formula. They are community-created, non-canon games and are listed separately from Capcom's official series.",
+    highlights: [
+      "Mega Man Unlimited is a fan-made NES-style platformer released in 2013.",
+      "Mega Man Rock Force is a fan-made classic-style platformer released in 2017.",
+      "These games are community projects and are not part of official Mega Man canon."
+    ],
+    games: [
+      {
+        title: "Mega Man Unlimited",
+        year: "2013",
+        canon: false,
+        summary:
+          "A fan-made platformer inspired by the NES-era games, with original stages, Robot Masters, and weapons. Its retro presentation and demanding action make it a standalone tribute rather than an official series entry."
+      },
+      {
+        title: "Mega Man Rock Force",
+        year: "2017",
+        canon: false,
+        summary:
+          "A fan-made classic-style platformer featuring original Robot Masters and stages. It is an independent community project, separate from the official Mega Man timeline."
+      }
+    ],
+    bossesByGame: {},
+    villainsByGame: {},
+    protagonist: "HERO: MEGA MAN",
+    system: "ORIGIN: FAN PROJECTS"
   }
 ];
 

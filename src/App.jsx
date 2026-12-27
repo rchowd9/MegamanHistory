@@ -59,14 +59,16 @@ function ArchiveModal({ era, onClose }) {
         <div className="modal-badge">ARCHIVE // {era.code}</div>
         <h2 id="modal-title" className="modal-title">{era.title}</h2>
         <p className="modal-years">{era.years}</p>
-        <a
-          className="mmkb-era-link"
-          href={era.mmkbUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Reference: Mega Man Knowledge Base
-        </a>
+        {(era.mmkbUrl || era.referenceUrl) && (
+          <a
+            className="mmkb-era-link"
+            href={era.mmkbUrl ?? era.referenceUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Reference: {era.referenceLabel ?? "Mega Man Knowledge Base"}
+          </a>
+        )}
         <p className="modal-summary">{era.summary}</p>
 
         <div className="modal-details">
@@ -91,15 +93,19 @@ function ArchiveModal({ era, onClose }) {
                 <h4>
                   {game.title} ({game.year})
                   {" "}
-                  <a
-                    className="mmkb-game-link"
-                    href={getMmkbUrl(game.title)}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`Read ${game.title} on the Mega Man Knowledge Base`}
-                  >
-                    [MMKB]
-                  </a>
+                  {game.canon === false ? (
+                    <span className="mmkb-game-link">[NON-CANON]</span>
+                  ) : (
+                    <a
+                      className="mmkb-game-link"
+                      href={getMmkbUrl(game.title)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Read ${game.title} on the Mega Man Knowledge Base`}
+                    >
+                      [MMKB]
+                    </a>
+                  )}
                 </h4>
                 <p>{game.summary}</p>
                 {bosses && (
