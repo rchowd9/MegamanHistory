@@ -371,7 +371,19 @@ export const ERAS = [
           "A fan-made classic-style platformer featuring original Robot Masters and stages. It is an independent community project, separate from the official Mega Man timeline."
       }
     ],
-    bossesByGame: {},
+    bossesByGame: {
+      "Mega Man Unlimited": [
+        "Nail Man",
+        "Tank Man",
+        "Jet Man",
+        "Glue Man",
+        "Trinitro Man",
+        "Rainbow Man",
+        "Yo-Yo Man",
+        "Comet Woman",
+        "Yoku Man"
+      ],
+    },
     villainsByGame: {},
     protagonist: "HERO: MEGA MAN",
     system: "ORIGIN: FAN PROJECTS"
