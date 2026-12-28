@@ -85,6 +85,7 @@ test("every archive game has main and side villain entries", () => {
 test("the fan-game archive is separate from canon and contains no duplicate titles", () => {
   const fanGames = ERAS.find((entry) => entry.id === "fan-games");
   assert.ok(fanGames, "Missing fan-game archive");
+  assert.equal(fanGames.bossLabel, "ROBOT MASTERS");
   assert.equal(fanGames.referenceUrl, "https://megamanfanon.fandom.com/wiki/Mega_Man_Fanon_Wiki");
   assert.deepEqual(
     fanGames.games.map((game) => game.title),

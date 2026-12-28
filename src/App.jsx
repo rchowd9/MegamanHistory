@@ -87,7 +87,7 @@ function ArchiveModal({ era, onClose }) {
           {era.games.map((game) => {
             const bosses = era.bossesByGame?.[game.title];
             const villains = era.villainsByGame?.[game.title];
-            const bossGroup = era.id === "classic" ? "ROBOT MASTERS" : "MAVERICKS";
+            const bossGroup = era.bossLabel;
             return (
               <article className="game-summary" key={game.title}>
                 <h4>
