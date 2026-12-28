@@ -5,6 +5,7 @@ export function getMmkbUrl(title) {
   return `${MMKB_BASE_URL}${encodeURIComponent(pageTitle).replace(/%3A/g, ":").replace(/%2F/g, "/")}`;
 }
 
+export const MMFANON_BASE_URL = "https://megamanfanon.fandom.com/wiki/";
 export const ROCK_FORCE_URL = "https://megamanfanon.fandom.com/wiki/Mega_Man_Rock_Force";
 
 export function getMmfanonUrl(title) {
