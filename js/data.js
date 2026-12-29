@@ -611,15 +611,6 @@ export const QUIZ = [
   }
 ];
 
-export function normalizeEras(eras = ERAS) {
-  return eras.map((era) => ({
-    ...era,
-    games: Array.isArray(era.games) ? era.games : [],
-    bossesByGame: era.bossesByGame ?? {},
-    villainsByGame: era.villainsByGame ?? {}
-  }));
-}
-
 export function getEraBosses(era, gameTitle) {
   return era?.bossesByGame?.[gameTitle] ?? [];
 }
