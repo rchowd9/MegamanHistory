@@ -234,6 +234,32 @@ export const ERAS = [
       "Mega Man Zero 3": { main: ["Omega", "Dr. Weil"], side: ["Copy X MK.II", "Dark Elf", "Eight Gentle Judges"] },
       "Mega Man Zero 4": { main: ["Dr. Weil"], side: ["Craft", "Ragnarok", "Einherjar Eight Warriors"] }
     },
+    groupsByGame: {
+      "Mega Man Zero 3": {
+        "Eight Gentle Judges": [
+          "Blizzack Staggroff",
+          "Childre Inarabitta",
+          "Blazin' Flizard",
+          "Deathtank Bitaran",
+          "Tretista Kelverian",
+          "Cubit Foxtar",
+          "Volteel Biblio",
+          "Hellbat Schilt"
+        ]
+      },
+      "Mega Man Zero 4": {
+        "Einherjar Eight Warriors": [
+          "Sol Titanion",
+          "Pegasolta Eclair",
+          "Fenri Lunaedge",
+          "Tech Kraken",
+          "Popla Cocapetri",
+          "Mino Magnion",
+          "Heat Genblem",
+          "Noble Mandrago"
+        ]
+      }
+    },
     protagonist: "HERO: ZERO",
     system: "ORIGIN: GBA"
   },
@@ -642,4 +668,18 @@ export function validateData(eras = ERAS, quiz = QUIZ) {
   });
 
   return warnings;
+}
+
+export function normalizeEras(eras = ERAS) {
+  return eras.map((era) => ({
+    ...era,
+    games: Array.isArray(era.games) ? era.games : [],
+    bossesByGame: era.bossesByGame ?? {},
+    villainsByGame: era.villainsByGame ?? {},
+    groupsByGame: era.groupsByGame ?? {}
+  }));
+}
+
+export function getEraGroups(era, gameTitle) {
+  return era?.groupsByGame?.[gameTitle] ?? {};
 }
