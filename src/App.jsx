@@ -142,21 +142,6 @@ function ArchiveModal({ era, onClose }) {
                           >
                             {villain}
                           </a>
-                          {villainGroups[villain] && (
-                            <div className="roster-list villain-group-members">
-                              {villainGroups[villain].map((member) => (
-                                <a
-                                  className="roster-chip villain-chip"
-                                  href={getMmkbUrl(member)}
-                                  target="_blank"
-                                  rel="noopener noreferrer"
-                                  key={member}
-                                >
-                                  {member}
-                                </a>
-                              ))}
-                            </div>
-                          )}
                         ))}
                       </div>
                     </div>
@@ -165,15 +150,31 @@ function ArchiveModal({ era, onClose }) {
                         <h5>SIDE VILLAINS</h5>
                         <div className="roster-list">
                           {villains.side.map((villain) => (
-                            <a
-                              className="roster-chip villain-chip"
-                              href={getMmkbUrl(villain)}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              key={villain}
-                            >
-                              {villain}
-                            </a>
+                            <React.Fragment key={villain}>
+                              <a
+                                className="roster-chip villain-chip"
+                                href={getMmkbUrl(villain)}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                              >
+                                {villain}
+                              </a>
+                              {villainGroups[villain] && (
+                                <div className="roster-list villain-group-members">
+                                  {villainGroups[villain].map((member) => (
+                                    <a
+                                      className="roster-chip villain-chip"
+                                      href={getMmkbUrl(member)}
+                                      target="_blank"
+                                      rel="noopener noreferrer"
+                                      key={member}
+                                    >
+                                      {member}
+                                    </a>
+                                  ))}
+                                </div>
+                              )}
+                            </React.Fragment>
                           ))}
                         </div>
                       </div>
