@@ -446,6 +446,11 @@
   border-color: #9f466e;
 }
 
+.villain-group-members {
+  flex-basis: 100%;
+  margin-left: 1rem;
+}
+
 .main-villain {
   border-color: #ffdf58;
   color: #ffdf58;

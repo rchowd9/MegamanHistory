@@ -3,7 +3,7 @@ import test from "node:test";
 import { ERAS, QUIZ, filterEras, getMmkbUrl } from "../js/data.js";
 
 test("every staged Classic and Mega Man X archive game has its full stage-boss roster", () => {
-  const expectedGameCounts = { classic: 15, x: 12 };
+  const expectedGameCounts = { classic: 16, x: 12 };
   const expectedBossCounts = { classic: 8, x: 8 };
 
   const classic = ERAS.find((entry) => entry.id === "classic");
@@ -53,6 +53,40 @@ test("the Classic archive includes Wily Wars and its Wily Tower villains", () =>
   assert.deepEqual(classic.villainsByGame[wilyWars.title].main, ["Dr. Wily"]);
   assert.ok(classic.villainsByGame["Mega Man 2"].side.includes("Boobeam Trap"));
   assert.ok(classic.villainsByGame["Mega Man 11"].side.includes("Wily Machine 11"));
+});
+
+test("the Classic archive includes Super Adventure Rockman and its antagonists", () => {
+  const classic = ERAS.find((entry) => entry.id === "classic");
+  assert.ok(classic, "Missing Classic era");
+  const game = classic.games.find((entry) => entry.title === "Super Adventure Rockman");
+  assert.ok(game, "Missing Super Adventure Rockman");
+  assert.equal(game.year, "1995");
+  assert.deepEqual(classic.villainsByGame[game.title], { main: ["Ra Moon"], side: ["Dr. Wily"] });
+});
+
+test("Mega Man Zero group villains include their individual members", () => {
+  const zero = ERAS.find((entry) => entry.id === "zero");
+  assert.ok(zero, "Missing Mega Man Zero era");
+  assert.deepEqual(zero.groupsByGame["Mega Man Zero 3"]["Eight Gentle Judges"], [
+    "Blizzack Staggroff",
+    "Childre Inarabitta",
+    "Blazin' Flizard",
+    "Deathtank Bitaran",
+    "Tretista Kelverian",
+    "Cubit Foxtar",
+    "Volteel Biblio",
+    "Hellbat Schilt"
+  ]);
+  assert.deepEqual(zero.groupsByGame["Mega Man Zero 4"]["Einherjar Eight Warriors"], [
+    "Sol Titanion",
+    "Pegasolta Eclair",
+    "Fenri Lunaedge",
+    "Tech Kraken",
+    "Popla Cocapetri",
+    "Mino Magnion",
+    "Heat Genblem",
+    "Noble Mandrago"
+  ]);
 });
 
 test("every archive game has main and side villain entries", () => {

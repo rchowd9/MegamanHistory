@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
-import { ERAS, QUIZ, filterEras, getMmkbUrl } from "../js/data.js";
+import { ERAS, QUIZ, filterEras, getEraGroups, getMmkbUrl } from "../js/data.js";
 import { playBeep, toggleSfx } from "../js/audio.js";
 
 function ArchiveModal({ era, onClose }) {
@@ -87,6 +87,7 @@ function ArchiveModal({ era, onClose }) {
           {era.games.map((game) => {
             const bosses = era.bossesByGame?.[game.title];
             const villains = era.villainsByGame?.[game.title];
+            const villainGroups = getEraGroups(era, game.title);
             const bossGroup = era.bossLabel;
             return (
               <article className="game-summary" key={game.title}>
@@ -141,6 +142,21 @@ function ArchiveModal({ era, onClose }) {
                           >
                             {villain}
                           </a>
+                          {villainGroups[villain] && (
+                            <div className="roster-list villain-group-members">
+                              {villainGroups[villain].map((member) => (
+                                <a
+                                  className="roster-chip villain-chip"
+                                  href={getMmkbUrl(member)}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  key={member}
+                                >
+                                  {member}
+                                </a>
+                              ))}
+                            </div>
+                          )}
                         ))}
                       </div>
                     </div>
