@@ -7,6 +7,7 @@ export function getMmkbUrl(title) {
 
 export const MMFANON_BASE_URL = "https://megamanfanon.fandom.com/wiki/";
 export const ROCK_FORCE_URL = "https://megamanfanon.fandom.com/wiki/Mega_Man_Rock_Force";
+export const UNLIMITED_URL = "https://megamanfanon.fandom.com/wiki/Mega_Man_Unlimited";
 
 export function getMmfanonUrl(title) {
   const pageTitle = title.replace(/ /g, "_");
@@ -407,6 +408,7 @@ export const ERAS = [
         title: "Mega Man Unlimited",
         year: "2013",
         canon: false,
+        referenceUrl: UNLIMITED_URL,
         summary:
           "A fan-made platformer inspired by the NES-era games, with original stages, Robot Masters, and weapons. Its retro presentation and demanding action make it a standalone tribute rather than an official series entry."
       },
@@ -414,6 +416,7 @@ export const ERAS = [
         title: "Mega Man Rock Force",
         year: "2017",
         canon: false,
+        referenceUrl: ROCK_FORCE_URL,
         summary:
           "A fan-made classic-style platformer featuring original Robot Masters and stages. It is an independent community project, separate from the official Mega Man timeline."
       }
