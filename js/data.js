@@ -256,7 +256,7 @@ export const ERAS = [
           "Fenri Lunaedge",
           "Tech Kraken",
           "Popla Cocapetri",
-          "Mino Magnion",
+          "Mino Magnus",
           "Heat Genblem",
           "Noble Mandrago"
         ]
