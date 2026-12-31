@@ -242,7 +242,7 @@ export const ERAS = [
           "Blizzack Staggroff",
           "Childre Inarabitta",
           "Blazin' Flizard",
-          "Deathtank Bitaran",
+          "Deathtanz Mantisk",
           "Tretista Kelverian",
           "Cubit Foxtar",
           "Volteel Biblio",
