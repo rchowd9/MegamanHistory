@@ -13,6 +13,14 @@ export function getMmfanonUrl(title) {
   return `${MMFANON_BASE_URL}${encodeURIComponent(pageTitle).replace(/%3A/g, ":").replace(/%2F/g, "/")}`;
 }
 
+export function isNonCanon(era, game = null) {
+  return era?.id === "fan-games" || game?.canon === false;
+}
+
+export function getBossWikiUrl(era, bossName, game = null) {
+  return isNonCanon(era, game) ? getMmfanonUrl(bossName) : getMmkbUrl(bossName);
+}
+
 export const ERAS = [
   {
     id: "classic",
@@ -422,7 +430,6 @@ export const ERAS = [
         "Comet Woman",
         "Yoku Man"
       ],
-
       "Mega Man Rock Force": [
         "Crypt Man",
         "Pulse Man",
@@ -613,12 +620,26 @@ export const QUIZ = [
   }
 ];
 
+export function normalizeEras(eras = ERAS) {
+  return eras.map((era) => ({
+    ...era,
+    games: Array.isArray(era.games) ? era.games : [],
+    bossesByGame: era.bossesByGame ?? {},
+    villainsByGame: era.villainsByGame ?? {},
+    groupsByGame: era.groupsByGame ?? {}
+  }));
+}
+
 export function getEraBosses(era, gameTitle) {
   return era?.bossesByGame?.[gameTitle] ?? [];
 }
 
 export function getEraVillains(era, gameTitle) {
   return era?.villainsByGame?.[gameTitle] ?? { main: [], side: [] };
+}
+
+export function getEraGroups(era, gameTitle) {
+  return era?.groupsByGame?.[gameTitle] ?? {};
 }
 
 export function filterEras(eras, query = "") {
@@ -633,7 +654,9 @@ export function filterEras(eras, query = "") {
       era.shortDesc,
       era.summary,
       ...(era.games ?? []).map((game) => `${game.title} ${game.year}`)
-    ].join(" ").toLowerCase();
+    ]
+      .join(" ")
+      .toLowerCase();
     return searchable.includes(normalizedQuery);
   });
 }
@@ -652,6 +675,11 @@ export function validateData(eras = ERAS, quiz = QUIZ) {
         warnings.push(`[${era.id}] bossesByGame has unknown game "${title}"`);
       }
     });
+    Object.keys(era.groupsByGame ?? {}).forEach((title) => {
+      if (!gameTitles.has(title)) {
+        warnings.push(`[${era.id}] groupsByGame has unknown game "${title}"`);
+      }
+    });
   });
 
   quiz.forEach((item, idx) => {
@@ -661,18 +689,4 @@ export function validateData(eras = ERAS, quiz = QUIZ) {
   });
 
   return warnings;
-}
-
-export function normalizeEras(eras = ERAS) {
-  return eras.map((era) => ({
-    ...era,
-    games: Array.isArray(era.games) ? era.games : [],
-    bossesByGame: era.bossesByGame ?? {},
-    villainsByGame: era.villainsByGame ?? {},
-    groupsByGame: era.groupsByGame ?? {}
-  }));
-}
-
-export function getEraGroups(era, gameTitle) {
-  return era?.groupsByGame?.[gameTitle] ?? {};
 }
