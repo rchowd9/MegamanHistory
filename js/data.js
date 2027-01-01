@@ -673,6 +673,32 @@ export function getEraGroups(era, gameTitle) {
   return era?.groupsByGame?.[gameTitle] ?? {};
 }
 
+export function getMinorVillainsByEra(era) {
+  if (!era) return [];
+
+  return (era.games ?? []).flatMap((game) => {
+    if (game.canon === false) return [];
+    const villains = getEraVillains(era, game.title);
+    if (!villains.side.length) return [];
+
+    const groups = getEraGroups(era, game.title);
+    return [{
+      game: game.title,
+      year: game.year,
+      eraId: era.id,
+      eraTitle: era.title,
+      villains: villains.side.map((name) => ({
+        name,
+        members: groups[name] ?? []
+      }))
+    }];
+  });
+}
+
+export function getAllMinorVillains(eras = ERAS) {
+  return eras.flatMap((era) => getMinorVillainsByEra(era));
+}
+
 export function filterEras(eras, query = "") {
   const normalizedQuery = query.trim().toLowerCase();
   if (!normalizedQuery) return eras;

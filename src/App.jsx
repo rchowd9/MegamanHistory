@@ -1,5 +1,12 @@
 import React, { useEffect, useRef, useState } from "react";
-import { ERAS, QUIZ, filterEras, getEraGroups, getMmkbUrl } from "../js/data.js";
+import {
+  ERAS,
+  QUIZ,
+  filterEras,
+  getAllMinorVillains,
+  getEraGroups,
+  getMmkbUrl
+} from "../js/data.js";
 import { playBeep, toggleSfx } from "../js/audio.js";
 
 function ArchiveModal({ era, onClose }) {
