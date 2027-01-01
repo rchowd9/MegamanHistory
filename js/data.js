@@ -13,7 +13,10 @@ function getFanGameUrl(name) {
   if (official) return undefined;
 
   const fanEra = ERAS.find((era) => era.id === "fan-games");
-  return fanEra.games.find((game) => namesIn(fanEra, game.title).includes(name))?.referenceUrl;
+  const game = fanEra.games.find((g) => namesIn(fanEra, g.title).includes(name));
+  if (!game) return undefined;
+  // The game title goes to the game page; each character gets its own page
+  return name === game.title ? game.referenceUrl : getMmfanonUrl(name);
 }
 
 export function getMmkbUrl(title) {
