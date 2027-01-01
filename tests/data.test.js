@@ -1,6 +1,26 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { ERAS, QUIZ, filterEras, getMmkbUrl } from "../js/data.js";
+import {
+  ERAS,
+  QUIZ,
+  filterEras,
+  getAllMinorVillains,
+  getMmkbUrl,
+  getMinorVillainsByEra
+} from "../js/data.js";
+
+test("minor villain archive derives side villains only from canon games", () => {
+  const classic = ERAS.find((entry) => entry.id === "classic");
+  const entries = getMinorVillainsByEra(classic);
+  assert.ok(entries.length > 0);
+  assert.ok(entries.every((entry) => entry.eraId === "classic"));
+  assert.ok(entries.every((entry) => entry.villains.length > 0));
+  assert.equal(entries.some((entry) => entry.game === "Mega Man & Bass: Challenger from the Future"), true);
+
+  const allEntries = getAllMinorVillains(ERAS);
+  assert.ok(allEntries.length > 0);
+  assert.equal(allEntries.some((entry) => entry.game === "Mega Man Unlimited"), false);
+});
 
 test("every staged Classic and Mega Man X archive game has its full stage-boss roster", () => {
   const expectedGameCounts = { classic: 16, x: 12 };
