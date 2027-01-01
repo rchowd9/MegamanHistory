@@ -1,6 +1,25 @@
 export const MMKB_BASE_URL = "https://megaman.fandom.com/wiki/";
 
+// Fan game page for a fan-only character, or undefined for official names
+function getFanGameUrl(name) {
+  const namesIn = (era, title) => [
+    title,
+    ...(era.bossesByGame[title] ?? []),
+    ...(era.villainsByGame[title]?.main ?? []),
+    ...(era.villainsByGame[title]?.side ?? [])
+  ];
+  const official = ERAS.filter((era) => era.id !== "fan-games")
+    .some((era) => era.games.some((game) => namesIn(era, game.title).includes(name)));
+  if (official) return undefined;
+
+  const fanEra = ERAS.find((era) => era.id === "fan-games");
+  return fanEra.games.find((game) => namesIn(fanEra, game.title).includes(name))?.referenceUrl;
+}
+
 export function getMmkbUrl(title) {
+  const fanUrl = getFanGameUrl(title);
+  if (fanUrl) return fanUrl;
+
   const pageTitle = title.replace(/ /g, "_");
   return `${MMKB_BASE_URL}${encodeURIComponent(pageTitle).replace(/%3A/g, ":").replace(/%2F/g, "/")}`;
 }
@@ -19,7 +38,7 @@ export function isNonCanon(era, game = null) {
 }
 
 export function getBossWikiUrl(era, bossName, game = null) {
-  return isNonCanon(era, game) ? getMmfanonUrl(bossName) : getMmkbUrl(bossName);
+  return getMmkbUrl(bossName);
 }
 
 export const ERAS = [
