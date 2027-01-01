@@ -15,8 +15,14 @@ function getFanGameUrl(name) {
   const fanEra = ERAS.find((era) => era.id === "fan-games");
   const game = fanEra.games.find((g) => namesIn(fanEra, g.title).includes(name));
   if (!game) return undefined;
-  // The game title goes to the game page; each character gets its own page
-  return name === game.title ? game.referenceUrl : getMmfanonUrl(name);
+  // Robot Masters have their own pages, named like "Crypt Man (Rock Force)"
+  if (name !== game.title && fanEra.bossesByGame[game.title].includes(name)) {
+    // Nail Man's page has no game name in its address
+    if (name === "Nail Man") return getMmfanonUrl(name);
+    return getMmfanonUrl(`${name} (${game.title.replace("Mega Man ", "")})`);
+  }
+  // The game itself, and villains that are not Robot Masters, use the game page
+  return game.referenceUrl;
 }
 
 export function getMmkbUrl(title) {
