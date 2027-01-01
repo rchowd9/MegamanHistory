@@ -131,6 +131,22 @@ body {
   .era-search label {
     grid-column: 1 / -1;
   }
+
+  .page-nav {
+    flex-direction: column;
+  }
+
+  .page-nav button {
+    width: 100%;
+  }
+
+  .villain-filter-bar {
+    grid-template-columns: 1fr;
+  }
+
+  .minor-villains-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -202,6 +202,133 @@ function ArchiveModal({ era, onClose }) {
   );
 }
 
+function MinorVillainsPage({ eras }) {
+  const [eraFilter, setEraFilter] = useState("all");
+  const [villainQuery, setVillainQuery] = useState("");
+  const archive = getAllMinorVillains(eras);
+  const normalizedQuery = villainQuery.trim().toLowerCase();
+
+  const filteredArchive = archive
+    .filter((entry) => eraFilter === "all" || entry.eraId === eraFilter)
+    .map((entry) => ({
+      ...entry,
+      villains: entry.villains.filter((villain) => {
+        if (!normalizedQuery) return true;
+        return [
+          villain.name,
+          ...villain.members,
+          entry.game,
+          entry.year,
+          entry.eraTitle
+        ].join(" ").toLowerCase().includes(normalizedQuery);
+      }))
+    }))
+    .filter((entry) => entry.villains.length > 0);
+
+  const villainCount = filteredArchive.reduce(
+    (count, entry) => count + entry.villains.length,
+    0
+  );
+
+  return (
+    <section className="minor-villains-page" aria-label="Minor Villains">
+      <h2 className="section-heading">MINOR VILLAINS // SIDE ARCHIVE</h2>
+      <p className="minor-villains-intro">
+        Supporting antagonists, rival operators, henchmen, machines, and viruses from across the Mega Man games.
+      </p>
+      <div className="villain-filter-bar">
+        <div className="villain-era-select">
+          <label htmlFor="villain-era-filter">SERIES</label>
+          <select
+            id="villain-era-filter"
+            value={eraFilter}
+            onChange={(event) => setEraFilter(event.target.value)}
+          >
+            <option value="all">All Series</option>
+            {eras.map((era) => (
+              <option value={era.id} key={era.id}>{era.title}</option>
+            ))}
+          </select>
+        </div>
+        <div className="villain-search">
+          <label htmlFor="villain-search-input">SEARCH VILLAINS</label>
+          <input
+            id="villain-search-input"
+            type="search"
+            value={villainQuery}
+            onChange={(event) => setVillainQuery(event.target.value)}
+            placeholder="Name, game, series..."
+            autoComplete="off"
+          />
+        </div>
+        {(eraFilter !== "all" || villainQuery) && (
+          <button
+            className="villain-clear-btn"
+            type="button"
+            onClick={() => {
+              setEraFilter("all");
+              setVillainQuery("");
+            }}
+          >
+            CLEAR
+          </button>
+        )}
+      </div>
+      <p className="villain-result-count" role="status">
+        {villainCount} SIDE {villainCount === 1 ? "VILLAIN" : "VILLAINS"} FOUND
+      </p>
+      {filteredArchive.length > 0 ? (
+        <div className="minor-villains-grid">
+          {filteredArchive.map((entry) => (
+            <article className="minor-villain-game" key={`${entry.eraId}-${entry.game}`}>
+              <header className="minor-villain-game-header">
+                <div>
+                  <span className="minor-villain-era">{entry.eraTitle}</span>
+                  <h3>{entry.game}</h3>
+                </div>
+                <span className="minor-villain-year">{entry.year}</span>
+              </header>
+              <div className="minor-villain-roster">
+                {entry.villains.map((villain) => (
+                  <div className="minor-villain-entry" key={villain.name}>
+                    <a
+                      className="minor-villain-chip"
+                      href={getMmkbUrl(villain.name)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {villain.name}
+                    </a>
+                    {villain.members.length > 0 && (
+                      <div className="minor-villain-members" aria-label={`${villain.name} members`}>
+                        {villain.members.map((member) => (
+                          <a
+                            className="minor-villain-member"
+                            href={getMmkbUrl(member)}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            key={member}
+                          >
+                            {member}
+                          </a>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                ))}
+              </div>
+            </article>
+          ))}
+        </div>
+      ) : (
+        <p className="no-results" role="status">
+          NO SIDE VILLAINS FOUND FOR &quot;{villainQuery}&quot;
+        </p>
+      )}
+    </section>
+  );
+}
+
 function TriviaQuiz() {
   const [questionIndex, setQuestionIndex] = useState(0);
   const [score, setScore] = useState(0);
@@ -298,6 +425,7 @@ export default function App() {
   const [crtEnabled, setCrtEnabled] = useState(true);
   const [sfxEnabled, setSfxEnabled] = useState(true);
   const [eraQuery, setEraQuery] = useState("");
+  const [activePage, setActivePage] = useState("archives");
 
   useEffect(() => {
     localStorage.setItem("megaman-explored-eras", JSON.stringify([...exploredEras]));
@@ -365,54 +493,78 @@ export default function App() {
       </header>
 
       <main className="container">
-        <section className="intro-panel">
-          <p>
-            From 1987 to the modern era, Capcom&apos;s Blue Bomber has evolved across multiple timelines.
-            Select an era from the <strong>Stage Select</strong> grid below to inspect its history,
-            key releases, and legacy.
-          </p>
-        </section>
-        <section className="stage-select-section" aria-label="Era Stage Select">
-          <h2 className="section-heading">STAGE SELECT</h2>
-          <div className="era-search">
-            <label htmlFor="era-search-input">SEARCH ARCHIVES</label>
-            <input
-              id="era-search-input"
-              type="search"
-              value={eraQuery}
-              onChange={(event) => setEraQuery(event.target.value)}
-              placeholder="Era, game, year..."
-              autoComplete="off"
-            />
-            {eraQuery && (
-              <button type="button" onClick={() => setEraQuery("")}>
-                CLEAR
-              </button>
-            )}
-          </div>
-          <div className="era-grid" id="era-grid">
-            {filteredEras.map((era) => (
-              <button
-                type="button"
-                className={`era-card${exploredEras.has(era.id) ? " explored" : ""}`}
-                key={era.id}
-                onMouseEnter={() => playBeep(440, 0.04)}
-                onClick={() => openEra(era)}
-              >
-                <div className="era-icon">{era.code}</div>
-                <h3>{era.title}</h3>
-                <p className="era-years">{era.years}</p>
-                <p className="era-desc">{era.shortDesc}</p>
-              </button>
-            ))}
-          </div>
-          {filteredEras.length === 0 && (
-            <p className="no-results" role="status">
-              NO ARCHIVES FOUND FOR &quot;{eraQuery}&quot;
-            </p>
-          )}
-        </section>
-        <TriviaQuiz />
+        <nav className="page-nav" aria-label="Archive pages">
+          <button
+            type="button"
+            className={activePage === "archives" ? "active" : ""}
+            aria-current={activePage === "archives" ? "page" : undefined}
+            onClick={() => setActivePage("archives")}
+          >
+            ERA ARCHIVES
+          </button>
+          <button
+            type="button"
+            className={activePage === "villains" ? "active" : ""}
+            aria-current={activePage === "villains" ? "page" : undefined}
+            onClick={() => setActivePage("villains")}
+          >
+            MINOR VILLAINS
+          </button>
+        </nav>
+        {activePage === "villains" ? (
+          <MinorVillainsPage eras={ERAS} />
+        ) : (
+          <>
+            <section className="intro-panel">
+              <p>
+                From 1987 to the modern era, Capcom&apos;s Blue Bomber has evolved across multiple timelines.
+                Select an era from the <strong>Stage Select</strong> grid below to inspect its history,
+                key releases, and legacy.
+              </p>
+            </section>
+            <section className="stage-select-section" aria-label="Era Stage Select">
+              <h2 className="section-heading">STAGE SELECT</h2>
+              <div className="era-search">
+                <label htmlFor="era-search-input">SEARCH ARCHIVES</label>
+                <input
+                  id="era-search-input"
+                  type="search"
+                  value={eraQuery}
+                  onChange={(event) => setEraQuery(event.target.value)}
+                  placeholder="Era, game, year..."
+                  autoComplete="off"
+                />
+                {eraQuery && (
+                  <button type="button" onClick={() => setEraQuery("")}>
+                    CLEAR
+                  </button>
+                )}
+              </div>
+              <div className="era-grid" id="era-grid">
+                {filteredEras.map((era) => (
+                  <button
+                    type="button"
+                    className={`era-card${exploredEras.has(era.id) ? " explored" : ""}`}
+                    key={era.id}
+                    onMouseEnter={() => playBeep(440, 0.04)}
+                    onClick={() => openEra(era)}
+                  >
+                    <div className="era-icon">{era.code}</div>
+                    <h3>{era.title}</h3>
+                    <p className="era-years">{era.years}</p>
+                    <p className="era-desc">{era.shortDesc}</p>
+                  </button>
+                ))}
+              </div>
+              {filteredEras.length === 0 && (
+                <p className="no-results" role="status">
+                  NO ARCHIVES FOUND FOR &quot;{eraQuery}&quot;
+                </p>
+              )}
+            </section>
+            <TriviaQuiz />
+          </>
+        )}
       </main>
       <footer className="site-footer">
         <p>READY! &bull; React, CSS &amp; JavaScript</p>

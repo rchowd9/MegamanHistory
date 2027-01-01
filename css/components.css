@@ -111,6 +111,185 @@
   text-shadow: 2px 2px 0 #000;
 }
 
+.page-nav {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.page-nav button {
+  font-family: var(--font-pixel);
+  font-size: 0.62rem;
+  padding: 0.75rem 1rem;
+  background: #07122b;
+  color: var(--text-muted);
+  border: 2px solid var(--border-blue);
+  cursor: pointer;
+}
+
+.page-nav button.active,
+.page-nav button:hover,
+.page-nav button:focus-visible {
+  color: #07122b;
+  background: var(--accent-yellow);
+  border-color: var(--accent-yellow);
+}
+
+.minor-villains-intro {
+  max-width: 760px;
+  margin: -0.7rem auto 1.25rem;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.villain-filter-bar {
+  display: grid;
+  grid-template-columns: minmax(180px, 260px) minmax(220px, 420px) auto;
+  justify-content: center;
+  align-items: end;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.villain-era-select,
+.villain-search {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.villain-era-select label,
+.villain-search label {
+  font-family: var(--font-pixel);
+  font-size: 0.55rem;
+  color: var(--accent-yellow);
+}
+
+.villain-filter-bar select,
+.villain-filter-bar input {
+  width: 100%;
+  min-height: 42px;
+  padding: 0.6rem 0.75rem;
+  background: #07122b;
+  color: var(--text-main);
+  border: 2px solid var(--border-blue);
+  font-family: var(--font-retro);
+  font-size: 1.2rem;
+}
+
+.villain-filter-bar select:focus,
+.villain-filter-bar input:focus {
+  outline: 2px solid var(--border-cyan);
+  outline-offset: 2px;
+}
+
+.villain-clear-btn {
+  min-height: 42px;
+  padding: 0.55rem 0.75rem;
+  background: #102a63;
+  color: var(--text-main);
+  border: 2px solid var(--border-cyan);
+  font-family: var(--font-pixel);
+  font-size: 0.55rem;
+  cursor: pointer;
+}
+
+.villain-result-count {
+  margin: 0 0 1rem;
+  text-align: center;
+  color: var(--border-cyan);
+  font-family: var(--font-pixel);
+  font-size: 0.55rem;
+}
+
+.minor-villains-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.minor-villain-game {
+  background: var(--panel-bg);
+  border: 3px solid var(--border-blue);
+  padding: 1rem;
+  box-shadow: inset 0 0 16px rgba(0, 229, 255, 0.05);
+}
+
+.minor-villain-game-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: start;
+  padding-bottom: 0.75rem;
+  margin-bottom: 0.75rem;
+  border-bottom: 2px dashed rgba(0, 229, 255, 0.35);
+}
+
+.minor-villain-era {
+  display: block;
+  color: var(--border-cyan);
+  font-family: var(--font-pixel);
+  font-size: 0.48rem;
+  margin-bottom: 0.45rem;
+}
+
+.minor-villain-game h3 {
+  color: var(--accent-yellow);
+  font-family: var(--font-pixel);
+  font-size: 0.68rem;
+  line-height: 1.5;
+}
+
+.minor-villain-year {
+  color: var(--text-muted);
+  white-space: nowrap;
+  font-size: 1.05rem;
+}
+
+.minor-villain-roster {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.minor-villain-entry {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.minor-villain-chip,
+.minor-villain-member {
+  display: inline-block;
+  text-decoration: none;
+  border: 1px solid #9f466e;
+  background: #07122b;
+  color: var(--text-main);
+  transition: border-color 0.12s ease, color 0.12s ease;
+}
+
+.minor-villain-chip {
+  padding: 0.4rem 0.55rem;
+}
+
+.minor-villain-member {
+  margin-right: 0.35rem;
+  padding: 0.25rem 0.45rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.minor-villain-chip:hover,
+.minor-villain-chip:focus-visible,
+.minor-villain-member:hover,
+.minor-villain-member:focus-visible {
+  color: var(--accent-yellow);
+  border-color: var(--accent-yellow);
+}
+
+.minor-villain-members {
+  margin-left: 0.35rem;
+}
+
 /* Stage Select Grid */
 .era-grid {
   display: grid;
